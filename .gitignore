@@ -18,12 +18,12 @@ playwright-report/
 *.log
 .claude/settings.local.json
 # Raw supplied files; optimised copies live in public/assets
-Assets/
+/Assets/
 # Raw supplied artwork; optimised copies live in public/assets
-Aa-static/
+/Aa-static/
 # Supplied original; the working copy is src/assets-source/logo/app-icon.png
 /512x512 SPIN DOST LOGO ICON.png
 # Supplied originals; optimised copies live in public/assets/games
-icons/
+/icons/
 # Local review captures
 docs/screenshots/
