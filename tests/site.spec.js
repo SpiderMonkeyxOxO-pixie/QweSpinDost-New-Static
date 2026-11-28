@@ -1,0 +1,343 @@
+import { test, expect } from '@playwright/test';
+import { readFileSync, readdirSync } from 'node:fs';
+
+const site = JSON.parse(readFileSync(new URL('../src/content/site.json', import.meta.url), 'utf8'));
+const legal = JSON.parse(readFileSync(new URL('../src/content/legal.json', import.meta.url), 'utf8'));
+const paths = [...Object.values(site.pages).map((p) => p.path), ...legal.pages.map((p) => `/${p.slug}/`)];
+const guideDir = new URL('../src/content/game-pages/', import.meta.url);
+const guides = readdirSync(guideDir).map((f) => ({ ...JSON.parse(readFileSync(new URL(f, guideDir), 'utf8')), slug: f.slice(0, -5) }));
+// A few guides for the per-width layout checks: the longest name, each optional block and an unidentified game.
+const sample = [...new Set([
+  [...guides].sort((a, b) => b.name.length - a.name.length)[0],
+  guides.find((g) => g.steps?.length), guides.find((g) => g.layout), guides.find((g) => g.terms?.length), guides.find((g) => g.status !== 'verified'),
+].filter(Boolean).map((g) => `/${g.slug}`))];
+const widths = [320, 360, 390, 430, 768, 1024, 1440, 1920];
+
+for (const width of widths) {
+  test(`no overflow or small targets at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: width < 768 ? 800 : 900 });
+    for (const path of [...paths, ...sample]) {
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      const report = await page.evaluate(() => {
+        const doc = document.documentElement;
+        // Inline links inside sentences are exempt from the target-size rule.
+        const targets = [...document.querySelectorAll('a, button, input, textarea, summary')]
+          .filter((el) => !el.closest('p, .skip') && el.getClientRects().length)
+          .map((el) => ({ el: el.outerHTML.slice(0, 80), box: (el.closest('.news-card h3') ? el.closest('.news-card') : el).getBoundingClientRect() }))
+          .filter(({ box }) => box.height < 43.5 || box.width < 43.5)
+          .map(({ el, box }) => `${el} ${Math.round(box.width)}x${Math.round(box.height)}`);
+        return { overflow: doc.scrollWidth - doc.clientWidth, targets };
+      });
+      expect(report.overflow, `${path} overflow`).toBeLessThanOrEqual(0);
+      expect(report.targets, `${path} targets`).toEqual([]);
+    }
+  });
+}
+
+test('pages are noindex, have one h1, sized images and no external or failed requests', async ({ page }) => {
+  const problems = [];
+  page.on('console', (m) => m.type() === 'error' && problems.push(m.text()));
+  page.on('pageerror', (e) => problems.push(e.message));
+  page.on('request', (r) => !r.url().startsWith('http://127.0.0.1:4173') && problems.push(`external ${r.url()}`));
+  page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`));
+  for (const path of paths) {
+    await page.goto(path, { waitUntil: 'networkidle' });
+    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex,nofollow');
+    await expect(page.locator('h1')).toHaveCount(1);
+    if (path === '/404.html') await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
+    else await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', site.productionOrigin + path);
+    expect(await page.locator('img:not([alt]), img:not([width]), img:not([height])').count()).toBe(0);
+    JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+  }
+  expect(problems).toEqual([]);
+});
+
+test('every internal link and anchor resolves', async ({ page, request }) => {
+  const links = new Set();
+  for (const path of paths) {
+    await page.goto(path);
+    for (const href of await page.locator('a[href^="/"]').evaluateAll((a) => a.map((x) => x.getAttribute('href')))) links.add(href);
+  }
+  for (const href of links) {
+    const [path, hash] = href.split('#');
+    const response = await request.get(path || '/', { headers: { accept: 'text/html' } });
+    expect(response.status(), href).toBe(200);
+    if (hash) expect(await response.text(), href).toContain(`id="${hash}"`);
+  }
+});
+
+test('mobile menu opens, closes with Escape and returns focus', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  const opener = page.locator('[data-menu-open]');
+  await opener.click();
+  await expect(page.locator('#menu')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#menu')).toBeHidden();
+  await expect(opener).toBeFocused();
+});
+
+test('search query is rendered as text, not markup', async ({ page }) => {
+  await page.goto('/search/?q=' + encodeURIComponent('<img src=x onerror=alert(1)>'));
+  await expect(page.locator('[data-search-status]')).toContainText('<img src=x');
+  await expect(page.locator('[data-search-status] img')).toHaveCount(0);
+});
+
+test('unknown address returns the 404 page', async ({ page }) => {
+  const response = await page.goto('/does-not-exist/');
+  expect(response.status()).toBe(404);
+  await expect(page.locator('h1')).toHaveText('Page not found');
+});
+
+test('every game guide has unique metadata, matching schema, a home button and no download button', async ({ page }) => {
+  test.setTimeout(180_000);
+  const titles = new Set();
+  const descriptions = new Set();
+  const problems = [];
+  page.on('console', (m) => m.type() === 'error' && problems.push(m.text()));
+  page.on('pageerror', (e) => problems.push(e.message));
+  page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`));
+  for (const guide of guides) {
+    await page.goto(`/${guide.slug}`);
+    const indexed = guide.status === 'verified' && !guide.duplicateOf;
+    await expect(page.locator('h1')).toHaveText(guide.name);
+    await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', `${site.productionOrigin}/${guide.duplicateOf ?? guide.slug}`);
+    await expect(page.getByRole('link', { name: 'Visit home' })).toHaveAttribute('href', '/');
+    await expect(page.getByRole('button', { name: /download/i })).toHaveCount(0);
+    titles.add(await page.title());
+    descriptions.add(await page.locator('meta[name=description]').getAttribute('content'));
+    const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+    const faq = graph.find((n) => n['@type'] === 'FAQPage');
+    expect(Boolean(faq), guide.slug).toBe(indexed);
+    if (faq) {
+      const visible = await page.locator('.game-article summary').allTextContents();
+      expect(faq.mainEntity.map((q) => q.name), guide.slug).toEqual(visible);
+    }
+    expect(JSON.stringify(graph)).not.toMatch(/aggregateRating|"offers"|downloadUrl/);
+  }
+  expect(titles.size).toBe(guides.length);
+  expect(descriptions.size).toBe(guides.length);
+  expect(problems).toEqual([]);
+});
+
+test('banner moves with its arrows and stays still under reduced motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  const track = page.locator('.banner__track');
+  const left = () => track.evaluate((el) => el.scrollLeft);
+  await expect(page.getByRole('button', { name: 'Play slides' })).toBeVisible();
+  await page.getByRole('button', { name: 'Next slide' }).click();
+  await expect.poll(left).toBeGreaterThan(300);
+});
+
+test('catalogue lists every game once, and its cards open the guides', async ({ page }) => {
+  await page.goto('/games/');
+  await expect(page.locator('.card')).toHaveCount(guides.filter((g) => !g.duplicateOf).length);
+  const first = page.locator('.card a').first();
+  const href = await first.getAttribute('href');
+  await first.click();
+  await expect(page).toHaveURL(new RegExp(`${href}$`));
+});
+
+test('inquiry form requires an email and question, then offers the message to an email app', async ({ page }) => {
+  await page.goto('/');
+  const form = page.locator('[data-inquiry]');
+  await form.getByRole('button', { name: 'Submit' }).click();
+  expect(await form.evaluate((el) => el.checkValidity())).toBe(false);
+  await expect(page.locator('a[href="https://t.me/SpindostOfficialAgent"]')).toBeVisible();
+  await expect(page.locator('a[href="mailto:SpindostOfficialAgent@gmail.com"]')).toBeVisible();
+  await form.getByLabel('Email (required)').fill('visitor@example.com');
+  await form.getByLabel('Your question (required)').fill('Hello');
+  await form.getByRole('button', { name: 'Submit' }).click();
+  await expect(form.getByRole('status')).toContainText('email app should open');
+});
+
+test('homepage news and the blog share one post list, and each card opens its article', async ({ page }) => {
+  const posts = JSON.parse(readFileSync(new URL('../src/content/posts.json', import.meta.url), 'utf8'));
+  await page.goto('/');
+  await expect(page.locator('.news .news-card')).toHaveCount(Math.min(3, posts.length));
+  await page.goto('/blog/');
+  await expect(page.locator('.news-card')).toHaveCount(posts.length);
+  for (const post of posts) {
+    await page.goto(`/blog/${post.slug}/`);
+    await expect(page.locator('h1')).toHaveText(post.title);
+    if (post.placeholder) await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex,nofollow');
+  }
+  await page.goto('/blog/');
+  // The title link covers the whole card, so click the picture by position.
+  const box = await page.locator('.news-card img').first().boundingBox();
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await expect(page).toHaveURL(/\/blog\/[a-z0-9-]+\/$/);
+});
+
+test('content pops in and out while scrolling, and nothing is hidden under reduced motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  const heading = page.locator('.news h2');
+  const centre = () => heading.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+  await expect(heading).toHaveCSS('opacity', '0');
+  await centre();
+  await expect(heading).toHaveCSS('opacity', '1');
+  await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+  await expect(heading).toHaveCSS('opacity', '0'); // out again once it has left
+  await centre();
+  await expect(heading).toHaveCSS('opacity', '1'); // and back in
+  // The very end of the page is never left blank.
+  await page.evaluate(() => scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
+  await expect(page.locator('.inquiry__form')).toHaveCSS('opacity', '1');
+  // The form has its own highlight, and typing in it works while animation is on.
+  await page.locator('.inquiry__form').evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+  await expect(page.locator('.inquiry__form')).toHaveCSS('animation-name', 'form-glow');
+  await page.getByLabel('Name').fill('Visitor');
+  await expect(page.locator('.inquiry__form')).toHaveCSS('opacity', '1');
+
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await expect(page.locator('.reveal')).toHaveCount(0);
+});
+
+test('social bar shows every icon, fits the screen, and links only the addresses supplied', async ({ page }) => {
+  const social = JSON.parse(readFileSync(new URL('../src/content/social.json', import.meta.url), 'utf8'));
+  for (const width of [320, 390, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    await expect(page.locator('.social img')).toHaveCount(social.length);
+    await expect(page.locator('.social a')).toHaveCount(social.filter((s) => s.url).length);
+    expect(await page.locator('.social a').evaluateAll((els) => els.map((el) => el.getAttribute('href')))).toEqual(social.map((x) => x.url));
+    for (const link of await page.locator('.social a').all()) {
+      const target = await link.boundingBox();
+      expect(target.width).toBeGreaterThanOrEqual(43.5);
+      expect(target.x).toBeGreaterThanOrEqual(0);
+      expect(target.x + target.width).toBeLessThanOrEqual(width + 1);
+      await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+    const box = await page.locator('.social').boundingBox();
+    expect(box.x + box.width).toBeLessThanOrEqual(width + 1);
+    expect(box.y + box.height).toBeLessThanOrEqual(801);
+  }
+});
+
+test('new games carousel shows every card and moves with its arrows on phone and desktop', async ({ page }) => {
+  const games = JSON.parse(readFileSync(new URL('../src/content/new-games.json', import.meta.url), 'utf8'));
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    await expect(page.locator('.poster img')).toHaveCount(games.length);
+    await page.getByRole('button', { name: 'Next games' }).click();
+    await expect.poll(() => page.locator('.posters__track').evaluate((el) => el.scrollLeft)).toBeGreaterThan(100);
+    await page.getByRole('button', { name: 'Previous games' }).click();
+    await expect.poll(() => page.locator('.posters__track').evaluate((el) => el.scrollLeft)).toBeLessThan(4);
+  }
+});
+
+test('new games carousel moves by itself and stops when paused', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  const track = page.locator('.posters__track');
+  const left = () => track.evaluate((el) => el.scrollLeft);
+  await track.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+  await expect.poll(left, { timeout: 9000 }).toBeGreaterThan(100);
+  const light = page.locator('.poster__light').first();
+  expect(await light.evaluate((el) => getComputedStyle(el, '::before').maskImage)).toContain('/assets/new-games/');
+  expect(await light.evaluate((el) => getComputedStyle(el, '::before').animationPlayState)).toBe('running');
+  await page.getByRole('button', { name: 'Pause carousel' }).click();
+  await page.waitForTimeout(1200); // let the current slide finish
+  expect(await light.evaluate((el) => getComputedStyle(el, '::before').animationPlayState)).toBe('paused');
+  const stopped = await left();
+  await page.waitForTimeout(3500);
+  expect(await left()).toBe(stopped);
+});
+
+test('glitter twinkles, stops with the artwork pause button and sits behind no text', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  const star = page.locator('.welcome__glitter i').first();
+  await expect(star).toHaveCSS('animation-play-state', 'running');
+  await page.locator('.welcome__pause').click();
+  await expect(star).toHaveCSS('animation-play-state', 'paused');
+  await expect(page.locator('.welcome > div:not(.welcome__art)')).toHaveCSS('z-index', '1');
+});
+
+test('hero shows the headline, an inactive download button and the app strip without overlap', async ({ page }) => {
+  const hero = JSON.parse(readFileSync(new URL('../src/content/hero.json', import.meta.url), 'utf8'));
+  const errors = [];
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  for (const width of [320, 390, 768, 900, 1024, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    await expect(page.locator('h1')).toHaveText(hero.headline.join(' '));
+    const button = page.getByRole('button', { name: 'Download Android App' });
+    await expect(button).toBeDisabled();
+    const box = await button.boundingBox();
+    expect(box.height).toBeGreaterThanOrEqual(60);
+    // Centred on phones and tablets, and a modest logo in the header.
+    if (width < 900) expect(Math.abs(box.x + box.width / 2 - width / 2), `${width} centre`).toBeLessThan(2);
+    const logo = await page.locator('.site-header .brand img').boundingBox();
+    expect(logo.width, `${width} logo`).toBeLessThanOrEqual(44);
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual(width);
+    // Wording and strip stay inside the hero, clear of the slide controls.
+    const banner = await page.locator('.banner').boundingBox();
+    const copy = await page.locator('.hero-copy').boundingBox();
+    const controls = await page.locator('.banner__controls').boundingBox();
+    expect(copy.y, `${width} top`).toBeGreaterThanOrEqual(banner.y);
+    expect(copy.y + copy.height, `${width} bottom`).toBeLessThanOrEqual(banner.y + banner.height + 1);
+    const overlaps = copy.x < controls.x + controls.width && controls.x < copy.x + copy.width && copy.y < controls.y + controls.height && controls.y < copy.y + copy.height;
+    expect(overlaps, `${width} controls`).toBe(false);
+  }
+  expect(errors).toEqual([]);
+});
+
+test('buttons share one style and the blog is labelled Blogs', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  for (const path of ['/', '/games/', '/contact/']) {
+    await page.goto(path);
+    for (const button of await page.locator('main .button, .site-header .button, .card__action').all()) {
+      await expect(button).toHaveCSS('color', 'rgb(255, 255, 255)');
+      await expect(button).toHaveCSS('border-top-color', 'rgb(244, 182, 50)');
+    }
+  }
+  await page.goto('/');
+  await expect(page.locator('.site-nav a[href="/blog/"]')).toHaveText('Blogs');
+  await expect(page.locator('.news h2')).toHaveText('Blogs');
+});
+
+test('about page has no placeholders and schema that matches its visible text', async ({ page }) => {
+  await page.goto('/about/');
+  await expect(page.locator('main .pending')).toHaveCount(0);
+  const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+  const node = (type) => graph.find((n) => n['@type'] === type);
+  expect(node('AboutPage')).toBeTruthy();
+  expect(node('Organization').foundingDate).toBe('2017');
+  expect(node('BreadcrumbList')).toBeTruthy();
+  expect(node('FAQPage').mainEntity.map((q) => q.name)).toEqual(await page.locator('.about-article summary').allTextContents());
+  await expect(page.locator('.about-answer')).toHaveText(node('Organization').description);
+  await expect(page.locator('.about-stats dd')).toHaveCount(3);
+  expect((await page.locator('meta[name=description]').getAttribute('content')).length).toBeLessThanOrEqual(160);
+});
+
+test('FAQ and contact pages answer without placeholders, with matching markup', async ({ page }) => {
+  await page.goto('/faq/');
+  await expect(page.locator('main .pending')).toHaveCount(0);
+  const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
+  expect(graph.find((n) => n['@type'] === 'FAQPage').mainEntity.map((q) => q.name)).toEqual(await page.locator('.faq-list summary').allTextContents());
+  await expect(page.locator('main')).toContainText('not related to Yono SBI');
+  await page.goto('/contact/');
+  await expect(page.locator('main .pending')).toHaveCount(0);
+  await expect(page.locator('main a[href="mailto:spindostcontact@gmail.com"]')).toBeVisible();
+  await page.goto('/');
+  await expect(page.locator('.appstrip__os')).toContainText('Coming soon on');
+});
+
+test('policy pages are linked from the footer and the privacy claim holds: no cookies or stored data', async ({ page, context }) => {
+  await page.goto('/');
+  for (const item of legal.pages) await expect(page.locator(`.site-footer a[href="/${item.slug}/"]`)).toHaveCount(1);
+  for (const path of ['/', '/contact/', '/privacy-policy/', '/search/']) await page.goto(path);
+  expect(await context.cookies()).toEqual([]);
+  expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
+});
+

@@ -1,0 +1,116 @@
+{
+  "slug": "Aviatrix",
+  "name": "Aviatrix",
+  "status": "verified",
+  "provider": "Aviatrix",
+  "providerUrl": "https://aviatrix.bet",
+  "released": "2022-10-06",
+  "category": "Crash game",
+  "primaryQuery": "What is the Aviatrix crash game and what are its NFT aircraft?",
+  "angle": "Centres on the ownable, upgradeable plane and the conflicting RTP reporting.",
+  "title": "Aviatrix: the crash game built around NFT planes",
+  "description": "Aviatrix is a 2022 crash game from the studio of the same name, with customisable NFT aircraft. What is listed, and where sources disagree.",
+  "answer": "A customisable plane that exists as an NFT is what sets Aviatrix apart. It is a crash game released in 2022 by a studio of the same name: a multiplier rises during a flight, and a bet is lost if the aircraft goes down before it is cashed out.",
+  "facts": [
+    [
+      "Developer",
+      "Aviatrix"
+    ],
+    [
+      "Release",
+      "6 October 2022 (SlotCatalog)"
+    ],
+    [
+      "Game type",
+      "Crash game with NFT aircraft"
+    ],
+    [
+      "Listed maximum win",
+      "10,000x the bet"
+    ],
+    [
+      "Bets per round",
+      "Up to two"
+    ],
+    [
+      "Minimum cash-out (listed)",
+      "1.01x"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What makes the plane in Aviatrix different?",
+      "paragraphs": [
+        "In most crash games the aircraft is only an animation. Aviatrix treats it as something a player keeps: planes can be customised with skins and levelled up, and they are represented as NFTs. SlotCatalog says the plane-building mode is limited to real-money play and mentions a marketplace for trading planes.",
+        "An NFT or a levelled-up plane does not make the crash point predictable. Digital items can also lose value or become unusable if a service changes, a risk separate from the game round itself."
+      ],
+      "list": []
+    },
+    {
+      "heading": "How is a flight structured?",
+      "paragraphs": [
+        "SlotCatalog describes a five-second window for bets, using one or both bet consoles, followed by take-off. The multiplier climbs until the aircraft explodes. A crash can occur at 1x, which means a round may end before any cash-out is possible. Autoplay is available, and LCB notes a history of previous bets with the last 20 results.",
+        "Rounds are described as provably fair, so completed results can be verified. They remain random, and no strategy changes the odds."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What RTP does Aviatrix have?",
+      "paragraphs": [
+        "The sources do not agree. SlotCatalog lists 97%, while LCB says the developer does not disclose an official figure and that 97% is merely typical of crash games. Treat the number as unconfirmed and check the rules shown by the operator, which can also set its own maximum bet.",
+        "SlotCatalog lists a 10,000x maximum with an absolute cap of 250,000 euros."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Where does Aviatrix sit among the studio's other products?",
+      "paragraphs": [
+        "The official site presents the crash game as part of a connected set of titles that share a profile, loyalty points, progression and leaderboards, naming products such as Plinko and Fortunes. Tournaments and a loyalty programme are also listed. Despite the similar name and aviation theme, Aviatrix is not Spribe's Aviator; it comes from a different developer."
+      ],
+      "list": []
+    }
+  ],
+  "terms": [
+    {
+      "term": "NFT aircraft",
+      "meaning": "A plane recorded as a non-fungible token that can be customised and upgraded."
+    },
+    {
+      "term": "Provably fair",
+      "meaning": "Round results can be checked after the fact."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Aviatrix the same as Aviator?",
+      "a": "No. Aviatrix is made by the studio Aviatrix, while the Aviator title is associated with Spribe."
+    },
+    {
+      "q": "Do upgraded planes improve the odds?",
+      "a": "No source consulted says so. Crash points are random and cosmetic or level changes should not be read as an edge."
+    },
+    {
+      "q": "Which month did Aviatrix launch?",
+      "a": "SlotCatalog dates it to 6 October 2022, and industry press announced it that month."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aviatrix official site",
+      "url": "https://aviatrix.bet/"
+    },
+    {
+      "title": "SlotCatalog: Aviatrix",
+      "url": "https://slotcatalog.com/en/slots/Aviatrix"
+    },
+    {
+      "title": "LCB: Aviatrix",
+      "url": "https://lcb.org/games/aviatrix"
+    },
+    {
+      "title": "European Gaming: Aviatrix announces NFT online game",
+      "url": "https://europeangaming.eu/portal/latest-news/2022/10/20/123333/aviatrix-announces-the-release-of-an-nft-online-game-with-a-unique-loyalty-program/"
+    }
+  ],
+  "notes": "RTP is disputed between sources. NFT/crypto and play-to-earn language on the developer site was deliberately not repeated as a benefit. The European Gaming article was seen in search results only (403 on fetch)."
+}

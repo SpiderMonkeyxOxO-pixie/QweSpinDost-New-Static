@@ -1,0 +1,31 @@
+<section class="inquiry" id="contact" aria-labelledby="inquiry-title">
+  <div class="wrap inquiry__grid">
+    <div>
+      <h2 id="inquiry-title">Contact Us</h2>
+      <p class="inquiry__sub">Ask us about becoming an Agent.</p>
+      <p>Send your inquiry with the form, by email, or on Telegram by scanning the code. Agent enquiries are for adults only.</p>
+      <div class="inquiry__scan">
+      <figure class="inquiry__qr">
+        <a href="https://t.me/SpindostOfficialAgent" rel="noopener"><img src="/assets/social/telegram-agent-qr.png" width="370" height="370" alt="QR code that opens Telegram for @SpindostOfficialAgent" loading="lazy"></a>
+        <figcaption>@SpindostOfficialAgent</figcaption>
+      </figure>
+        <div class="scan-me" aria-hidden="true">
+          <span>Scan me!</span>
+          <svg viewBox="0 0 110 90" focusable="false">
+            <path class="scan-me__line" pathLength="1" d="M92 6 C108 34 88 62 62 55 C40 49 46 24 62 30 C78 36 66 74 12 70"/>
+            <path class="scan-me__head" pathLength="1" d="M26 58 L10 70 L26 82"/>
+          </svg>
+        </div>
+      </div>
+      <a class="inquiry__mail" href="mailto:SpindostOfficialAgent@gmail.com"><svg aria-hidden="true"><use href="#i-contact"/></svg>SpindostOfficialAgent@gmail.com</a>
+    </div>
+    <form class="inquiry__form" data-inquiry hidden>
+      <div class="field"><svg aria-hidden="true"><use href="#i-user"/></svg><label class="visually-hidden" for="inq-name">Name</label><input id="inq-name" name="name" autocomplete="name" maxlength="80" placeholder="Name"></div>
+      <div class="field"><svg aria-hidden="true"><use href="#i-company"/></svg><label class="visually-hidden" for="inq-company">Company</label><input id="inq-company" name="company" autocomplete="organization" maxlength="80" placeholder="Company"></div>
+      <div class="field field--wide"><svg aria-hidden="true"><use href="#i-contact"/></svg><label class="visually-hidden" for="inq-email">Email (required)</label><input id="inq-email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="Email*" required></div>
+      <div class="field field--wide field--area"><svg aria-hidden="true"><use href="#i-faq"/></svg><label class="visually-hidden" for="inq-message">Your question (required)</label><textarea id="inq-message" name="message" rows="8" maxlength="1200" placeholder="Your Question*" required></textarea></div>
+      <button class="button button--gold" type="submit">Submit</button>
+      <p class="inquiry__note" role="status">Submit opens your email app with the message ready to send. Nothing is stored on this website.</p>
+    </form>
+  </div>
+</section>

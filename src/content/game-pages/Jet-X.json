@@ -1,0 +1,134 @@
+{
+  "slug": "Jet-X",
+  "name": "JetX",
+  "status": "verified",
+  "provider": "SmartSoft Gaming",
+  "category": "Crash game",
+  "title": "JetX by SmartSoft Gaming: how the crash round works",
+  "description": "JetX is SmartSoft Gaming's crash game from 2018: a multiplier climbs with the plane, and a bet is lost unless collected before the crash.",
+  "answer": "JetX is a crash game by SmartSoft Gaming, first launched in 2018. A plane takes off while a multiplier climbs. A player who collects before the plane explodes receives the stake times the multiplier at that moment; otherwise the stake is lost. A September 2026 update allows up to four simultaneous bets.",
+  "primaryQuery": "How does JetX by SmartSoft Gaming work?",
+  "angle": "Round sequence plus what the September 2026 rebuild changed",
+  "facts": [
+    [
+      "Developer",
+      "SmartSoft Gaming"
+    ],
+    [
+      "Game type",
+      "Crash game"
+    ],
+    [
+      "Original release",
+      "2018"
+    ],
+    [
+      "Bets per round",
+      "Up to 4 in the 2026 version"
+    ],
+    [
+      "Reels and paylines",
+      "None"
+    ],
+    [
+      "RTP (third-party listings)",
+      "97% to 98.9%"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "The single decision in each round",
+      "paragraphs": [
+        "Everything turns on when, or whether, the collect button is pressed. Waiting longer means a higher multiplier is on offer, but the flight can end at any instant and takes any uncollected stake with it.",
+        "The crash point is random. Earlier rounds, however they appear in the history panel, do not show when the next flight will end, and no betting pattern changes that."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What the 2026 version changed",
+      "paragraphs": [
+        "SmartSoft announced a rebuilt edition on 14 September 2026. The developer describes these changes:"
+      ],
+      "list": [
+        "Up to four bets per round, where older descriptions give two",
+        "Expanded autoplay and automatic cash-out settings",
+        "A larger, centred multiplier display",
+        "Live player data and round history",
+        "Moderated chat",
+        "A lighter build that the company says loads 60% faster"
+      ]
+    },
+    {
+      "heading": "Return figures and operator differences",
+      "paragraphs": [
+        "No return to player figure for JetX was found on the developer's pages. Third-party listings give 97% in some places and 98.9% in others. Check the rules inside the version in use.",
+        "An older review also describes a randomly triggered jackpot, and the developer mentions jackpot and promotional tools for operators. Whether they are switched on depends on where the game is run."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Points to keep in mind",
+      "paragraphs": [
+        "Rounds repeat quickly, and automatic betting can spend a balance fast. JetX is a gambling game for adults. An automatic cash-out fixes a target in advance but cannot make the plane reach it."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who developed JetX?",
+      "a": "SmartSoft Gaming, a Malta-registered business-to-business supplier licensed by the Malta Gaming Authority."
+    },
+    {
+      "q": "Can the JetX crash point be predicted?",
+      "a": "No. Each round's result is random, and past rounds do not indicate the next one."
+    },
+    {
+      "q": "How many bets can be placed in one JetX round?",
+      "a": "Up to four in the updated 2026 version. Older versions and descriptions mention two."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JetX, SmartSoft Gaming",
+      "url": "https://www.smartsoftgaming.com/games/jetx"
+    },
+    {
+      "title": "New Era of JetX announcement, SmartSoft Gaming",
+      "url": "https://www.smartsoftgaming.com/news/new-era-of-jetx-next-level-performance-and-engagement-built-to-drive-operator-growth"
+    },
+    {
+      "title": "Propel X and company information, SmartSoft Gaming",
+      "url": "https://www.smartsoftgaming.com/games/propel-x"
+    },
+    {
+      "title": "Introducing JetX, iGaming Business",
+      "url": "https://igamingbusiness.com/casino-games/revolutionising-crash-games-smartsoft-gaming/"
+    },
+    {
+      "title": "JetX review, LCB",
+      "url": "https://lcb.org/games/jetx"
+    },
+    {
+      "title": "JetX, SiGMA World",
+      "url": "https://sigma.world/play/games/smartsoft-gaming/jetx/"
+    }
+  ],
+  "notes": "JetX is a SmartSoft trademark. RTP not found on developer pages. Max multiplier omitted: not clearly sourced for JetX.",
+  "released": "2018",
+  "providerUrl": "https://www.smartsoftgaming.com/",
+  "steps": [
+    {
+      "title": "Stake",
+      "text": "Place one or more bets before the plane takes off."
+    },
+    {
+      "title": "Climb",
+      "text": "The multiplier rises while the plane stays in the air."
+    },
+    {
+      "title": "Collect or lose",
+      "text": "Collecting locks in the current multiplier; any bet still open when the plane explodes is lost."
+    }
+  ]
+}

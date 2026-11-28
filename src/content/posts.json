@@ -1,0 +1,5 @@
+[
+  { "slug": "first-post", "placeholder": true, "title": "Your first blog headline goes here", "category": "Article", "date": "", "image": "/assets/blog/placeholder-1.webp", "excerpt": "", "body": [] },
+  { "slug": "second-post", "placeholder": true, "title": "Your second blog headline goes here", "category": "Interview", "date": "", "image": "/assets/blog/placeholder-2.webp", "excerpt": "", "body": [] },
+  { "slug": "third-post", "placeholder": true, "title": "Your third blog headline goes here", "category": "Update", "date": "", "image": "/assets/blog/placeholder-3.webp", "excerpt": "", "body": [] }
+]

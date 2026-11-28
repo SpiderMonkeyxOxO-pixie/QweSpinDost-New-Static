@@ -1,0 +1,70 @@
+{
+  "slug": "Mythic-Deep",
+  "name": "Mythic Deep",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Does the Mythic Deep sea-queen artwork show what kind of game it is?",
+  "angle": "Inventory of the picture and an explicit list of what it cannot answer; no genre forced.",
+  "title": "Mythic Deep: a sea-queen icon, format unknown",
+  "description": "Crown, bubbles and shell jewellery give Mythic Deep a sea-queen look. Artwork alone cannot say whether it is a reel slot or something else.",
+  "answer": "Mythic Deep is a title whose icon suggests a sea-queen fantasy: a woman with long purple hair, a gold crown and shell earrings, surrounded by blue water and bubbles. The picture does not reveal a game type, and searches for the exact name found no developer page or established database entry.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Mythic Deep"
+    ],
+    [
+      "Artwork",
+      "Purple-haired woman with crown and shell earrings underwater"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Taking inventory of the picture",
+      "paragraphs": [
+        "A calm face looks straight ahead. Violet hair drifts to both sides, a gold crown with a blue stone rests on top, and scallop shells hang from the ears. Her gown is blue with gold detail. Rising bubbles and shafts of light place the scene below the surface. The title is set in white and gold across the lower part."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Mermaid, goddess or queen?",
+      "paragraphs": [
+        "Viewers may call her a mermaid, but no tail or scales are visible within the crop. Sea goddess and underwater queen fit just as well. The icon gives her no name, and we found no story text that would choose among these readings. The word Mythic invites legend, while Deep points to the ocean floor, but neither is attached to a known tale. Reading a plot into two words would only add invention to a page meant to separate what is seen from what is supposed."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Questions the art leaves open",
+      "paragraphs": [
+        "An ocean setting is shared by reel games, arcade shooters, puzzles and adventures alike, and nothing here tilts the balance. There are no weapons, fish targets, cards, tiles or symbols laid out in a grid. Rather than force a genre, this page leaves it blank."
+      ],
+      "list": [
+        "Who developed and published it.",
+        "How a round or level proceeds.",
+        "Whether money is staked; if so, it would be for adults only.",
+        "When it appeared and on which devices."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the woman on the icon drawn as a mermaid?",
+      "a": "The framing stops well above where a tail would show, so the picture neither confirms nor rules it out."
+    },
+    {
+      "q": "Is it the same as other mermaid slots?",
+      "a": "We found no link. Sea royalty is a popular theme, and sharing it does not make two products one."
+    },
+    {
+      "q": "Why keep a page with so little confirmed?",
+      "a": "It records plainly what is visible and what is missing, so that a reader is not misled by details borrowed from another title."
+    }
+  ],
+  "sources": [],
+  "notes": "No reliable source found for this title; may be an exclusive or renamed game. Confirm with the supplier or consider dropping the page."
+}

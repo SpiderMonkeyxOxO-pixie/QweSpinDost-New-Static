@@ -1,0 +1,110 @@
+{
+  "slug": "Money-Coming",
+  "name": "Money Coming",
+  "status": "verified",
+  "provider": "JILI (TaDa Gaming)",
+  "category": "Slot",
+  "primaryQuery": "How do the number reels pay in the original Money Coming?",
+  "angle": "Reads the machine as number building on one line, with the fourth reel as the thing to understand; excludes sequels.",
+  "title": "Money Coming by JILI: number reels and special reel",
+  "description": "The original Money Coming from JILI and TaDa Gaming has three number reels, one payline and a fourth special reel. Rules and figures.",
+  "answer": "Money Coming is a slot from JILI, also presented under the TaDa Gaming name. Three reels on a single payline show digits that together form the payout figure, while a fourth special reel can add a multiplier, a respin or a Lucky Wheel. The developer lists a 10,000x maximum.",
+  "facts": [
+    [
+      "Developer",
+      "JILI / TaDa Gaming"
+    ],
+    [
+      "Game type",
+      "Classic-style slot"
+    ],
+    [
+      "Main reels",
+      "3 number reels"
+    ],
+    [
+      "Extra reel",
+      "1 special reel"
+    ],
+    [
+      "Paylines",
+      "1"
+    ],
+    [
+      "Maximum multiplier",
+      "10,000x"
+    ],
+    [
+      "Volatility",
+      "Low to medium (developer listing)"
+    ],
+    [
+      "RTP",
+      "96.08% to 97.5%, depending on source"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Digits instead of fruit",
+      "paragraphs": [
+        "Most slots ask you to match pictures. Money Coming shows numbers: 10, 5, 1, 0 and 00. The symbols on the single line are read as parts of one figure, and they do not have to match each other. SlotCatalog gives the example of 10 on the first reel with 00 on the third producing 1,000x.",
+        "That makes the screen unusually quick to read. SlotCatalog also reports that parts of the machine, including the third reel, are only active from certain stake levels, so the rules panel matters more than the simple look suggests."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What the fourth reel can do",
+      "paragraphs": [
+        "The reel on the right never forms part of the number. It changes what happens to a result on the other three."
+      ],
+      "list": [
+        "Multiplier: 2x, 5x or 10x applied to a result on the main reels, with the 10x tied to higher stakes.",
+        "Respin: spins the active number reels again, with no guarantee of a result.",
+        "Lucky Wheel: opened when a regular result lands together with a scatter on the special reel; it always shows a prize value."
+      ]
+    },
+    {
+      "heading": "Why do sources disagree about Money Coming?",
+      "paragraphs": [
+        "Databases give different RTP figures: TaDa Gaming's demo listing shows 96.08%, SlotCatalog 97% and SlotsLaunch 97.5%. Release dates differ too, with SlotCatalog giving November 2021 and the JILI and SlotsLaunch listings pointing to December 2023.",
+        "When comparing figures, check that the title on the page matches exactly. There are also separate titles with similar names, such as Money Coming 2, Money Coming Expanded Bets and Money Coming 30000. Their layouts and figures are their own and are not described here.",
+        "Results are random. A higher stake changes which parts of the machine are switched on, not anyone's ability to predict or influence what lands. The game is for adults."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Money Coming need three matching symbols?",
+      "a": "No. The number symbols are combined into a value and do not need to be identical."
+    },
+    {
+      "q": "Where does Money Coming's line run?",
+      "a": "Across the three number reels. There is only one."
+    },
+    {
+      "q": "Is the special reel multiplier applied on every spin?",
+      "a": "No. It matters only when a multiplier lands alongside a result on the main reels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JILI Games: Money Coming",
+      "url": "https://jiligames.com/PlusIntro/51?showGame=true"
+    },
+    {
+      "title": "TaDa Gaming: Money Coming demo page",
+      "url": "https://tadagaming.com/PlusIntro/51"
+    },
+    {
+      "title": "SlotCatalog: Money Coming",
+      "url": "https://slotcatalog.com/en/slots/Money-Coming"
+    },
+    {
+      "title": "SlotsLaunch: Money Coming",
+      "url": "https://slotslaunch.com/tada-gaming/money-coming"
+    }
+  ],
+  "providerUrl": "https://jiligames.com/",
+  "notes": "Release date conflicts (2021-11-17 vs 2023-12), so 'released' omitted. PokerListings describes a 5x3, 243-ways game under this name, which contradicts all other sources and was disregarded. Row count not stated reliably (SlotCatalog tags 3-3), so layout omitted. Developer pages could not be read directly; their data came from search results."
+}

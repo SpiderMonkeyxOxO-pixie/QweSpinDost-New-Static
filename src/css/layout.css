@@ -1,0 +1,11 @@
+/* Page composition, mobile first. */
+.wrap { width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+main { overflow-x: clip; }
+.band { padding-block: var(--section); background: var(--tint); }
+.welcome { display: grid; gap: 1.5rem; align-items: center; padding-block: var(--section) 2rem; }
+.newest { padding-block: var(--section); }
+.page > .wrap, .page > article { margin-bottom: var(--section); }
+.page-narrow { max-width: 52rem; }
+@media (min-width: 900px) {
+  .welcome { grid-template-columns: 2fr 3fr; gap: 4rem; }
+}

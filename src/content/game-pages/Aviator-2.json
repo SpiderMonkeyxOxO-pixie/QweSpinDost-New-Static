@@ -1,0 +1,72 @@
+{
+  "slug": "Aviator-2",
+  "name": "Aviator 2",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is Aviator 2 an official sequel to Spribe's Aviator?",
+  "angle": "Sequel question first, then general crash-format background told as the life of one round.",
+  "title": "Aviator 2: is it a Spribe sequel?",
+  "description": "Aviator 2 shows a cartoon reptile in a vintage plane. We found no evidence that it is a Spribe sequel, and its maker is unconfirmed.",
+  "answer": "Aviator 2 is a title whose icon shows a green cartoon reptile in sunglasses and a straw hat, sitting in a vintage propeller plane over a desert. We found no source showing that Spribe released it as a sequel to Aviator, and its developer could not be confirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Aviator 2"
+    ],
+    [
+      "Artwork",
+      "Green reptile pilot, vintage plane, desert rocks"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Sequel, or borrowed name?",
+      "paragraphs": [
+        "A number after a famous title reads like an official follow-up. Here the visible evidence points no further than the name. There is no Spribe label, the lettering is white and gold, unlike the red script on Spribe's Aviator artwork, and a cartoon animal takes the cockpit. Our searches found no Spribe announcement of a numbered sequel."
+      ],
+      "list": []
+    },
+    {
+      "heading": "If it is a crash game, a round would look like this",
+      "paragraphs": [
+        "A plane and this name suggest the crash format, but the following is general background that may not describe Aviator 2 at all.",
+        "A round typically opens with a short window for placing a stake. A multiplier then starts at 1.00 and climbs while an aircraft or similar object moves on screen. At any moment the player may cash out, locking in the stake times the current number. The round ends at an unpredictable point; anyone still in loses that stake. Then a fresh round begins.",
+        "The end point is generated randomly, so earlier rounds do not indicate the next one, and waiting longer raises both the possible return and the chance of losing everything staked. Real-money crash games are for adults only."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Details we leave blank",
+      "paragraphs": [
+        "Return percentage, maximum multiplier, bet limits and fairness testing are all set by a particular operator and studio. With neither confirmed, no figure appears here."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the lettering match Spribe's Aviator artwork?",
+      "a": "The two look different in both colour and style, and this icon carries no maker's mark of any kind."
+    },
+    {
+      "q": "Do Aviator rules carry over to Aviator 2?",
+      "a": "They should not be assumed to. Similar names can sit on products with separate mathematics, limits and operators."
+    },
+    {
+      "q": "Why a reptile in a straw hat?",
+      "a": "No explanation was found. It reads as a holiday-style mascot, and it tells us nothing about how rounds are decided."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Aviator (Spribe)",
+      "url": "https://slotcatalog.com/en/slots/Aviator"
+    }
+  ],
+  "notes": "Not treated as the same game as Aviator / Aviator-by-Spribe (different art, no branding). An unofficial-looking review site mentions an 'Aviator 2 - Sky Elite' by Gemini Gaming, but its art does not match and it was not cited. Name borrows the disputed AVIATOR mark."
+}

@@ -1,0 +1,84 @@
+{
+  "effective": "2026-11-28",
+  "pages": [
+    {
+      "slug": "privacy-policy",
+      "label": "Privacy policy",
+      "title": "Privacy Policy | SpinDost",
+      "description": "What information this SpinDost website handles, why, who receives it and how to ask for it to be corrected or deleted.",
+      "intro": "This policy explains how the SpinDost website (spindost.com) handles personal information. SpinDost is a brand of Yono Tech Co. Ltd. It covers this website only. An Android app is in development and will need its own privacy notice.",
+      "sections": [
+        ["What this website collects", ["The website does not ask you to create an account, take payments or run advertising or analytics trackers, and it does not set cookies of its own.", "Like most websites, the server that hosts it may record technical details of each visit, such as your IP address, browser type, the page requested and the time, to deliver pages and protect the service."]],
+        ["When you contact us", ["The inquiry form does not send anything to the website or store it. It opens your own email app with your message filled in, and nothing reaches us until you press send.", "If you email us, we receive your email address and whatever you choose to include, and use it to read and answer your message. Our addresses are Gmail accounts, so Google processes that email under its own privacy terms."]],
+        ["Other services you may choose to use", ["Links and icons for Telegram, WhatsApp, Facebook, Instagram, X, YouTube and Pinterest take you to those services, some through spindostchannel.com. The Telegram QR code does the same. Their own privacy policies apply once you leave this website."]],
+        ["How we share information", ["We do not sell personal information. We share it only with providers who help us run the website or handle email, or where the law requires it."]],
+        ["How long we keep it", ["We keep messages for as long as needed to deal with your request and to meet legal duties, and then delete them."]],
+        ["Your choices", ["You can ask us what we hold about you, ask us to correct or delete it, or object to our using it. Email spindostcontact@gmail.com. We may need to confirm that the request is yours. You may also have the right to complain to a data protection authority where you live."]],
+        ["Children", ["This website is meant for adults aged 18 and over. We do not knowingly collect information from anyone younger. If you believe a child has contacted us, tell us and we will delete the message."]],
+        ["Changes", ["If this policy changes, the new version will appear on this page with a new date."]]
+      ],
+      "missing": "Registered company address and the name of the hosting provider"
+    },
+    {
+      "slug": "terms-of-use",
+      "label": "Terms of use",
+      "title": "Terms of Use | SpinDost",
+      "description": "The terms that apply when you use the SpinDost website, including age limits, content use, offers and responsibility.",
+      "intro": "These terms apply to your use of the SpinDost website (spindost.com), run under the SpinDost brand of Yono Tech Co. Ltd. By using the website you agree to them. If you do not agree, please do not use it.",
+      "sections": [
+        ["Who may use this website", ["You must be at least 18 years old, or older if the law where you live requires it.", "You are responsible for making sure that your use of this website, and of anything it describes, is lawful where you are. Some places restrict or ban online money games."]],
+        ["What the website is", ["It provides information: game guides, blog articles and ways to contact us. This website itself does not accept wagers, deposits or payments."]],
+        ["Offers, referrals and agent enquiries", ["The website mentions offers such as a sign-in bonus, referrals, promo codes and partnerships. A mention is not a binding offer. Any offer is subject to its own written terms, eligibility rules and applicable law, and none apply until those terms are published.", "Sending an agent enquiry does not create an agency, employment or partnership relationship."]],
+        ["Content and trademarks", ["Text and design on this website belong to SpinDost or are used with their owners' rights. You may read and link to pages for personal use. Please do not copy or republish them without permission.", "Game names, artwork and trademarks belong to their respective owners. Describing a game does not mean its owner endorses or partners with SpinDost."]],
+        ["Acceptable use", ["Do not try to break, overload or gain unauthorised access to the website, copy it in bulk, spread harmful code, or use it for anything unlawful."]],
+        ["Links to other websites", ["We link to services and sources we do not control. We are not responsible for their content or practices."]],
+        ["No warranty and limits on liability", ["The website is provided as it is. We try to keep it accurate and available, but we do not promise that it is complete, current or free of errors.", "To the extent the law allows, we are not liable for loss arising from your use of the website or reliance on its content. Nothing here limits rights that the law does not allow to be limited."]],
+        ["Changes and contact", ["We may update these terms; the date on this page shows the latest version. Questions go to spindostcontact@gmail.com."]]
+      ],
+      "missing": "Governing law, courts with jurisdiction and registered company address"
+    },
+    {
+      "slug": "disclaimer",
+      "label": "Disclaimer",
+      "title": "Disclaimer | SpinDost",
+      "description": "Limits of the information on SpinDost: game facts, third-party names, chance-based games, Yono network and no affiliation with banks.",
+      "intro": "Please read this before relying on anything published on the SpinDost website.",
+      "sections": [
+        ["Information only", ["Game guides and articles are general information. They are not financial, legal or professional advice."]],
+        ["Accuracy of game details", ["Details such as developer, rules, return to player and maximum win come from studios, game listings and trade reporting. They can be wrong, out of date or different between operators. Check the game's own information screen.", "Some games have not been identified. Their pages say so and offer only what can be seen, with general background labelled as general."]],
+        ["Chance and money", ["Outcomes in games of chance are random. No guide, pattern or system can predict or improve them, and nothing here promises winnings or income."]],
+        ["Third parties", ["Game names, artwork, logos and trademarks belong to their owners. Mentioning them does not show affiliation, sponsorship or endorsement."]],
+        ["Yono network and banks", ["SpinDost is part of the Yono network. It is not related to Yono SBI, the State Bank of India or any other bank or banking institution."]],
+        ["App availability", ["An Android app is in development and is not available to download from this website. Be cautious of any file or site claiming to be the SpinDost app."]]
+      ]
+    },
+    {
+      "slug": "dmca",
+      "label": "DMCA",
+      "title": "DMCA and Copyright Notices | SpinDost",
+      "description": "How to report content on SpinDost that you believe infringes your copyright, what to include and how a counter-notice works.",
+      "intro": "SpinDost respects the rights of creators. If you believe material on this website infringes your copyright, tell us and we will review it. This page follows the notice procedure of the United States Digital Millennium Copyright Act.",
+      "sections": [
+        ["How to send a notice", ["Email spindostcontact@gmail.com with the subject line DMCA Notice and include all of the following."], ["Your physical or electronic signature.", "A description of the copyrighted work you say has been infringed.", "The exact page address of the material you want removed.", "Your name, postal address, telephone number and email address.", "A statement that you have a good faith belief that the use is not authorised by the copyright owner, its agent or the law.", "A statement that your notice is accurate and, under penalty of perjury, that you are the owner or authorised to act for the owner."]],
+        ["What happens next", ["We review notices, may remove or disable access to the material, and may tell the person who supplied it, including by passing on your notice."]],
+        ["Counter-notice", ["If your material was removed and you believe this was a mistake or misidentification, email us with your signature, the material and where it appeared, a statement under penalty of perjury that you believe it was removed in error, your contact details and your consent to the jurisdiction of the appropriate court. We may restore the material as the law permits."]],
+        ["Misuse and other complaints", ["Knowingly false claims can carry legal liability. For trademark or other complaints, use the same email address and describe your right and the page concerned."]]
+      ]
+    },
+    {
+      "slug": "responsible-use",
+      "label": "Age and responsible use",
+      "title": "Age and Responsible Use Notice | SpinDost",
+      "description": "SpinDost is for adults aged 18 and over. Practical ways to stay in control, warning signs to watch for and how to protect children.",
+      "intro": "This website and everything it describes is for adults aged 18 and over. Games of chance are entertainment with a real risk of losing money. They are not a source of income.",
+      "sections": [
+        ["Age requirement", ["Do not use this website if you are under 18, or under the legal age where you live."]],
+        ["Check the law where you are", ["Rules differ between countries and states, and some prohibit online money games. Where something is not allowed, do not take part."]],
+        ["Staying in control", ["A few habits help."], ["Decide on a money limit and a time limit before you start, and stop when you reach either one.", "Never play with money meant for rent, food, bills or debts, and do not borrow to play.", "Do not chase losses.", "Take breaks, and do not play when upset or after drinking."]],
+        ["Warning signs", ["Consider getting help if any of these sound familiar."], ["You spend more time or money than you meant to.", "You hide your playing or feel guilty about it.", "You borrow, sell things or miss payments because of it.", "It affects your sleep, work or relationships."]],
+        ["Getting help", ["Stop, talk to someone you trust and contact a doctor, counsellor or a local support service for problem gambling. If you feel at immediate risk of harming yourself, contact emergency services now."]],
+        ["Protecting children", ["Keep devices and payment methods secure, use parental controls and never let anyone under 18 use your accounts."]]
+      ]
+    }
+  ]
+}

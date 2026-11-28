@@ -1,0 +1,107 @@
+{
+  "name": "SpinDost",
+  "alternateName": "Spin Dost",
+  "productionOrigin": "https://spindost.com",
+  "locale": "en_IN",
+  "ogImage": "/assets/social/og-default.png",
+  "nav": [
+    {
+      "label": "Games",
+      "href": "/games/"
+    },
+    {
+      "label": "Blogs",
+      "href": "/blog/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq/"
+    }
+  ],
+  "pages": {
+    "index.html": {
+      "path": "/",
+      "title": "Spin Dost | SpinDost game guides",
+      "description": "SpinDost (Spin Dost) game guides: what each title is, how it works and who made it, with sources listed.",
+      "crumbs": []
+    },
+    "pages/about/index.html": {
+      "path": "/about/",
+      "title": "About SpinDost (Spin Dost): who we are",
+      "description": "About Spin Dost: the SPIN DOST brand launched in 2017, what this website offers, how our game guides are researched and how to reach us.",
+      "crumbs": [
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "pages/blog/index.html": {
+      "path": "/blog/",
+      "title": "SpinDost blogs and articles",
+      "description": "Latest articles, interviews and updates published by SpinDost.",
+      "crumbs": [
+        [
+          "Blogs",
+          "/blog/"
+        ]
+      ]
+    },
+    "pages/search/index.html": {
+      "path": "/search/",
+      "title": "Search | SpinDost",
+      "description": "Search the SpinDost website.",
+      "crumbs": [
+        [
+          "Search",
+          "/search/"
+        ]
+      ],
+      "sitemap": false
+    },
+    "pages/faq/index.html": {
+      "path": "/faq/",
+      "title": "SpinDost FAQ: app, support and Yono network",
+      "description": "Answers about SpinDost (Spin Dost): what it is, the Android app status, its link to the Yono network and how to contact support.",
+      "crumbs": [
+        [
+          "FAQ",
+          "/faq/"
+        ]
+      ]
+    },
+    "pages/contact/index.html": {
+      "path": "/contact/",
+      "title": "Contact SpinDost support",
+      "description": "Email SpinDost support at spindostcontact@gmail.com and allow 48 hours for a reply. Live customer support is coming soon.",
+      "crumbs": [
+        [
+          "Contact",
+          "/contact/"
+        ]
+      ]
+    },
+    "pages/404.html": {
+      "path": "/404.html",
+      "title": "Page not found | SpinDost",
+      "description": "The requested page could not be found.",
+      "crumbs": [],
+      "sitemap": false
+    },
+    "pages/games/index.html": {
+      "path": "/games/",
+      "title": "All game guides by category | SpinDost",
+      "description": "Browse SpinDost game guides by category: slots, fishing and shooting games, crash games and more.",
+      "crumbs": [
+        [
+          "Games",
+          "/games/"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "Zeppelin",
+  "name": "Zeppelin",
+  "status": "verified",
+  "provider": "BETSOLUTIONS",
+  "category": "Crash game",
+  "primaryQuery": "How does the Zeppelin crash game by BetSolutions work?",
+  "angle": "Explains the airship round as a sequence and separates developer documentation from review claims.",
+  "title": "Zeppelin by BetSolutions: the airship crash game",
+  "description": "Zeppelin is a BetSolutions crash game where a multiplier climbs while an airship flies. See the round order, stated RTP and limits.",
+  "answer": "Zeppelin is a crash game by BETSOLUTIONS. Instead of spinning reels, a multiplier starts at 1.00 and rises while an airship is in flight. A participant can cash out at any moment before the flight ends; anyone still in when it ends loses the stake for that round.",
+  "facts": [
+    [
+      "Developer",
+      "BETSOLUTIONS"
+    ],
+    [
+      "Game type",
+      "Crash game"
+    ],
+    [
+      "Multiplier",
+      "From 1.00, no stated upper limit"
+    ],
+    [
+      "RTP (developer documentation)",
+      "97%, may differ by operator"
+    ],
+    [
+      "Fairness",
+      "Listed by developer as provably fair"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "One flight, start to finish",
+      "paragraphs": [
+        "There are no symbols or paylines to read. The whole round is a single rising number, and the only decision is when, if at all, to take it. The point where the flight ends is not known in advance, and a round can finish very early."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What the developer documents",
+      "paragraphs": [
+        "BETSOLUTIONS lists Zeppelin among its provably fair games and mentions network chat, fast play and a responsive design. Its API documentation gives a 97% return figure and includes records for multiplier history, a jackpot and free bets that operators can issue.",
+        "The public pages we read do not explain how a round's result can be verified, nor the jackpot rules. Review sites make differing claims about both, and about release year, so we leave them out."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What surrounds the round on screen",
+      "paragraphs": [
+        "The developer's API documentation shows operators can retrieve recent multiplier history and ranked player statistics, alongside current and past jackpot records. The official site also mentions a chat between players.",
+        "CrashGambler reports that it could not confirm automatic cash-out or two stakes per round from published rules. SlotCatalog describes the game as built in JavaScript and HTML5, so it runs in a web browser. Chat messages or other people's cash-out points carry no information about when a flight will end."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Do past rounds help predict the next one?",
+      "paragraphs": [
+        "No. A history list shows what already happened and is no guide to the next flight. No cash-out habit removes the house edge implied by a return below 100%. Zeppelin is a gambling product for adults, and availability depends on local law."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What drives a Zeppelin round in place of reels?",
+      "a": "A rising multiplier. It is a crash game, not a reel slot."
+    },
+    {
+      "q": "Is there a maximum multiplier in Zeppelin?",
+      "a": "The developer describes the range as running from 1.00 to infinity. We found no published payout limit rules."
+    },
+    {
+      "q": "Does Zeppelin share a developer with Aviator?",
+      "a": "No. Both are crash games, but Zeppelin comes from BETSOLUTIONS."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BETSOLUTIONS official site",
+      "url": "https://betsolutions.com/"
+    },
+    {
+      "title": "BETSOLUTIONS Casino API documentation",
+      "url": "https://docs.betsolutions.com/"
+    },
+    {
+      "title": "CrashGambler: Zeppelin",
+      "url": "https://www.crashgambler.com/games/zeppelin/"
+    },
+    {
+      "title": "SlotCatalog: Zeppelin",
+      "url": "https://slotcatalog.com/en/slots/zeppelin"
+    }
+  ],
+  "notes": "Matched to BetSolutions by name and golden airship; the exact icon art was not found on the developer site, so confirm the provider. Release year conflicts, omitted.",
+  "providerUrl": "https://betsolutions.com/",
+  "steps": [
+    {
+      "title": "Place a stake",
+      "text": "A bet is entered before the round begins."
+    },
+    {
+      "title": "Flight and multiplier",
+      "text": "The airship takes off and the figure climbs from 1.00."
+    },
+    {
+      "title": "Cash out or lose",
+      "text": "Cashing out fixes the multiplier; if the flight ends first, the stake is lost."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Multiplier",
+      "meaning": "The rising number applied to a stake if it is cashed out in time."
+    },
+    {
+      "term": "Provably fair",
+      "meaning": "A label for systems meant to let results be checked cryptographically after a round."
+    }
+  ]
+}

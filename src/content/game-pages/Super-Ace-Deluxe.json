@@ -1,0 +1,123 @@
+{
+  "slug": "Super-Ace-Deluxe",
+  "name": "Super Ace Deluxe",
+  "status": "verified",
+  "provider": "JILI",
+  "category": "Slot",
+  "primaryQuery": "What is new in Super Ace Deluxe by JILI?",
+  "angle": "Explains only the Deluxe additions: the Star Card, a longer multiplier ladder and a higher stated cap.",
+  "title": "Super Ace Deluxe by JILI: Star Card explained",
+  "description": "Super Ace Deluxe is JILI's 2024 card slot. Read how its Star Card creates golden symbols and how far its multipliers climb.",
+  "answer": "Super Ace Deluxe is a card-themed online slot from JILI, also listed under TaDa Gaming, released in 2024. It plays on five reels and four rows with 1,024 ways. Its headline addition is the Star Card, which can create golden symbols between cascades, alongside multipliers that reach 20x in free spins.",
+  "facts": [
+    [
+      "Developer",
+      "JILI (also listed as TaDa Gaming)"
+    ],
+    [
+      "Release",
+      "2024"
+    ],
+    [
+      "Reels and rows",
+      "5 x 4"
+    ],
+    [
+      "Ways",
+      "1,024"
+    ],
+    [
+      "Volatility",
+      "Medium"
+    ],
+    [
+      "Max win (as listed)",
+      "10,000x stake"
+    ],
+    [
+      "RTP",
+      "Not published in the sources used"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "From Star Card to Joker",
+      "paragraphs": [
+        "The Deluxe version adds a step before the familiar golden card flip. A Star Card may activate on the second, third or fourth consecutive win of a spin, and SlotCatalog says it is guaranteed from the fifth cascade. It turns some newly arrived symbols on reels two to four golden.",
+        "A golden symbol removed by a win becomes a Joker wild. A Big Joker can then copy itself into one to four more positions on reels two to five."
+      ],
+      "list": []
+    },
+    {
+      "heading": "A longer multiplier ladder",
+      "paragraphs": [
+        "Base game multipliers step through 1x, 2x, 3x, 5x and 10x, with 10x applying from the fifth consecutive cascade, then reset after the spin. Free spins use 2x, 4x, 6x, 10x and 20x. Three scatters give 10 free spins and further scatters add 5."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What stays on the table",
+      "paragraphs": [
+        "The paying symbols are Ace, King, Queen and Jack, followed by the four card suits at lower values. SlotCatalog reports that these symbols and their payouts match the earlier Super Ace, so the difference lies in the features rather than the paytable.",
+        "Wilds stand in for the regular symbols but not for the scatter, and carry no payout of their own. The same listing mentions turbo spin and autoplay controls and says JILI's games are tested for random number generation by BMM Testlabs and GLI."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Why you may see conflicting RTP numbers",
+      "paragraphs": [
+        "Review sites quote differing figures for Deluxe, but SlotCatalog says the provider has not disclosed one and that it cannot be certain it matches the earlier Super Ace. We do not state one. The listed 10,000x cap is a ceiling, not an expected result. Outcomes are random, and this is a gambling game for adults."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Super Ace Deluxe just a reskin of Super Ace?",
+      "a": "No. It is listed as a separate title with a Star Card, longer multiplier ladders and a higher maximum."
+    },
+    {
+      "q": "Which 2024 date is listed for the Deluxe version?",
+      "a": "3 August 2024, according to SlotCatalog and Clash of Slots."
+    },
+    {
+      "q": "Can the Star Card be triggered on purpose?",
+      "a": "No. When it activates is decided by the game, not by the player."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Super Ace Deluxe",
+      "url": "https://slotcatalog.com/en/slots/super-ace-deluxe"
+    },
+    {
+      "title": "JILI Games: Super Ace Deluxe",
+      "url": "https://jiligames.com/PlusIntro/403?showGame=false"
+    },
+    {
+      "title": "Clash of Slots: Super Ace Deluxe",
+      "url": "https://clashofslots.com/slots/tada-gaming/super-ace-deluxe/"
+    }
+  ],
+  "notes": "JILI and TaDa Gaming are related brands; sources credit either. The JILI page confirms only the name and provider.",
+  "released": "2024",
+  "providerUrl": "https://jiligames.com/",
+  "layout": {
+    "reels": 5,
+    "rows": 4
+  },
+  "steps": [
+    {
+      "title": "Cascade",
+      "text": "A winning combination is removed and new symbols fall in."
+    },
+    {
+      "title": "Star Card",
+      "text": "On later cascades it can turn new symbols on reels two to four golden."
+    },
+    {
+      "title": "Joker",
+      "text": "A golden symbol that is part of a win is replaced by a Joker wild."
+    }
+  ]
+}

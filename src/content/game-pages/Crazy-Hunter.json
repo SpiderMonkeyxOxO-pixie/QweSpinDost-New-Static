@@ -1,0 +1,114 @@
+{
+  "slug": "Crazy-Hunter",
+  "name": "Crazy Hunter",
+  "status": "verified",
+  "provider": "JILI",
+  "category": "Shooting arcade game",
+  "title": "Shooting the towers in JILI's Crazy Hunter",
+  "description": "Crazy Hunter is a JILI shooting game where each cannon shot is a bet against monsters on rotating towers. Targets, bonus modes and listed RTP.",
+  "answer": "Crazy Hunter is a 2021 shooting arcade game from JILI, not a reel slot. A cannon fires at monsters standing on a ring of towers, and each shot costs the selected bet. Bringing a tower down pays a prize, and some kills open bonus features such as an Ice Dragon battle.",
+  "primaryQuery": "How does the Crazy Hunter tower shooting game by JILI work?",
+  "angle": "Treats it as a shooter: cost per shot, tower tiers and side modes.",
+  "facts": [
+    [
+      "Developer",
+      "JILI"
+    ],
+    [
+      "Game type",
+      "Shooting arcade game"
+    ],
+    [
+      "Release",
+      "7 November 2021"
+    ],
+    [
+      "RTP (listed)",
+      "97%"
+    ],
+    [
+      "Volatility (listed)",
+      "Medium"
+    ],
+    [
+      "Maximum win (listed)",
+      "2,000x bet"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What happens each time you fire?",
+      "paragraphs": [
+        "Six towers rotate in front of the cannon, with one in the line of fire. Every shot is a separate wager. There is no fixed number of hits needed: SlotCatalog's review says even the strongest target can fall to a single shot, although tougher monsters generally take more.",
+        "A Next button removes the targeted tower from the circle for anyone who would rather aim at another. Autoplay keeps firing, which also means stakes are spent continuously until it is stopped."
+      ]
+    },
+    {
+      "heading": "How much do the different towers pay?",
+      "paragraphs": [
+        "The review gives base and extra ranges by target, as multiples of the bet."
+      ],
+      "list": [
+        "Wooden towers: 1x to 4x, extra 2x to 20x",
+        "Stone towers: 2x to 12x, extra 4x to 60x",
+        "Magic towers: 5x to 30x, extra 10x to 150x",
+        "Queen: 10x to 30x, extra 15x to 150x",
+        "King: 20x to 40x, extra 25x to 200x"
+      ]
+    },
+    {
+      "heading": "What are the side modes?",
+      "paragraphs": [
+        "The Ice Dragon Trial is a 60-second encounter in which falling ice pillars can add multipliers. Gold Treasure Hold is a chest on a golden tower that either pays directly or opens a Treasure Vault. A random Golden Boar game offers a hammer to break a piggy bank.",
+        "Cannon Mode raises the cost of each shot and gives a stronger cannon with a chance of stray hits on neighbouring monsters. An energy bar filled by shooting unlocks a Mayhem Missile."
+      ]
+    },
+    {
+      "heading": "Does aiming skill change the return?",
+      "paragraphs": [
+        "The listed return to player is 97% and the maximum 2,000 times the bet; operators may configure limits differently. Choosing a target changes the possible prize range, but whether a shot succeeds is decided by the game's random system. No aiming or timing method gives an edge. Adults only."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Crazy Hunter spin any reels?",
+      "a": "No. It has no reels or paylines; it is a shooting game where each shot is a bet."
+    },
+    {
+      "q": "How many kinds of target are there?",
+      "a": "SlotCatalog counts 13 monsters, including the Ice Dragon and the Gold Treasure Hold."
+    },
+    {
+      "q": "Can you skip a tower in Crazy Hunter?",
+      "a": "Yes. The Next button removes the tower currently in your sights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Crazy Hunter (JILI)",
+      "url": "https://slotcatalog.com/en/slots/Crazy-Hunter"
+    },
+    {
+      "title": "JILI: Crazy Hunter",
+      "url": "https://jiligames.com/PlusIntro/92?showGame=true"
+    }
+  ],
+  "notes": "Medium confidence on identity: title, cannon and castle-tower theme match JILI's game, but the icon art (skeleton with bomb) differs from JILI's thumbnail seen on SlotCatalog (a red-haired crowned girl). Owner should confirm. SlotCatalog mentions a later JILI sequel. Fact check: JILI's page resolves under this title but only the title was readable; a search summary suggested it shows a 2023.12 publish date, unconfirmed, against SlotCatalog's 7 November 2021.",
+  "released": "2021-11-07",
+  "providerUrl": "https://jiligames.com",
+  "terms": [
+    {
+      "term": "Cannon Mode",
+      "meaning": "Optional mode that costs more per shot and strengthens the cannon."
+    },
+    {
+      "term": "Gold Treasure Hold",
+      "meaning": "A golden chest target that can lead to the Treasure Vault."
+    },
+    {
+      "term": "Mayhem Missile",
+      "meaning": "A single powerful free shot unlocked by a full energy bar."
+    }
+  ]
+}

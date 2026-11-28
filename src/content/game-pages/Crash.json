@@ -1,0 +1,71 @@
+{
+  "slug": "Crash",
+  "name": "Crash",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "title": "A game called just Crash: why the maker is unclear",
+  "description": "Crash names both this rocket icon and a whole game format, which leaves too little to trace one studio, its rules or any return figure.",
+  "answer": "Crash is both this entry's whole title and the name of a format many studios use. The icon adds a white and red rocket with the Earth in its porthole, a gold coin and bold lettering, none of which has been matched to a particular developer.",
+  "primaryQuery": "Why can't a game titled only Crash be traced to one studio?",
+  "angle": "The one-word title problem, plus general background on why past rounds do not predict the next one.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Crash"
+    ],
+    [
+      "Artwork",
+      "Rocket with an Earth porthole, gold coin, starry sky"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "One word is too little to search with",
+      "paragraphs": [
+        "Type the title into a search box and the results are about a whole category, about software failures and about unrelated releases. A game name normally narrows things down; this one widens them. Rockets are equally common in the category, and we saw no source placing this exact drawing beside a studio's name."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Not to be read as Crash X",
+      "paragraphs": [
+        "Turbo Games publishes a title called Crash X, whose artwork carries an X and a Space Adventure banner. This icon has neither, so its limits and percentages are not borrowed here. What it does show is a porthole framing a blue globe, an orange exhaust flame and a night sky scattered with stars."
+      ],
+      "list": []
+    },
+    {
+      "heading": "General point about the format: the history strip",
+      "paragraphs": [
+        "What follows concerns crash-style games broadly and may not reflect this one. Many show a row of recent end multipliers above the play area. It is easy to read it as a pattern: several low results in a row can feel like a high one is due.",
+        "In a properly random game each round is generated independently, so the strip is a record and not a forecast. Raising a stake after losses does not change the distribution of outcomes; it only changes how much is exposed. An automatic cash-out setting, where offered, fixes your exit point but cannot move the point where the round ends. Money versions are strictly for adults, and the sensible assumption is that any stake can be lost."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is this Crash the same game as Crash X?",
+      "a": "The lettering and design differ, and we found nothing showing they are one product."
+    },
+    {
+      "q": "Why is no multiplier limit quoted here?",
+      "a": "A ceiling is chosen by whoever builds and runs a specific game. With the builder unknown, there is no limit to report."
+    },
+    {
+      "q": "Does the coin on the icon indicate cryptocurrency?",
+      "a": "It is a plain gold disc beside the rocket. Nothing on the artwork states which currencies, if any, are involved."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turbo Games: Crash X",
+      "url": "https://turbogames.io/games/crash-x"
+    }
+  ],
+  "notes": "Identity unconfirmed (generic title). Not marked duplicateOf Crash-X: icons differ and sameness is unproven."
+}

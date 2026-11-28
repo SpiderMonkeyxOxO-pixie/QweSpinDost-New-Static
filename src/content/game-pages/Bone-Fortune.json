@@ -1,0 +1,122 @@
+{
+  "slug": "Bone-Fortune",
+  "name": "Bone Fortune",
+  "status": "verified",
+  "provider": "TaDa Gaming",
+  "providerUrl": "https://tadagaming.com",
+  "released": "2023-10-27",
+  "category": "Slot",
+  "primaryQuery": "How does the Wild Respin work in Bone Fortune?",
+  "angle": "Built around the descending sticky wild, its splitting behaviour and the climbing free-spin multiplier.",
+  "title": "Bone Fortune: the falling Wild Respin explained",
+  "description": "Bone Fortune is a Day of the Dead themed 5x3 slot by TaDa Gaming. Its sticky wild steps down the reels, triggering a run of respins.",
+  "answer": "Themed on the Day of the Dead, Bone Fortune is a 2023 video slot credited to TaDa Gaming. It uses five reels, three rows and 20 fixed paylines. Its signature feature is a wild that sticks, moves down one row per respin and leaves when it drops off the grid.",
+  "facts": [
+    [
+      "Developer",
+      "TaDa Gaming"
+    ],
+    [
+      "Release",
+      "27 October 2023"
+    ],
+    [
+      "Grid",
+      "5x3, 20 fixed paylines"
+    ],
+    [
+      "RTP (listed by SlotCatalog)",
+      "97.11%, may differ between operators"
+    ],
+    [
+      "Volatility",
+      "Low to medium"
+    ],
+    [
+      "Maximum win (listed)",
+      "2,000x the bet"
+    ],
+    [
+      "Hit frequency (listed)",
+      "30.18%"
+    ]
+  ],
+  "layout": {
+    "reels": 5,
+    "rows": 3
+  },
+  "sections": [
+    {
+      "heading": "Why does the wild in Bone Fortune keep moving?",
+      "paragraphs": [
+        "A wild that lands does not vanish after one spin. It stays on the grid and grants one, two or three respins, depending on the row where it arrived, because the row decides how many steps remain before it falls off the bottom. Wins gathered along the way go into a pot that is paid when the sequence ends.",
+        "SlotCatalog adds that after its first step the wild can expand over the whole reel and then break into single-position wilds."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What changes in free spins?",
+      "paragraphs": [
+        "Marigold scatters open the free spins: three give 5, four give 8 and five give 12. Within them, wild respins carry a multiplier that starts at x1 and gains one for each consecutive respin. The source reports no upper limit on that multiplier, although the game's overall listed maximum is 2,000x, and the multiplier resets between free spins. Scatters are inactive during the feature."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What are the ordinary rules?",
+      "paragraphs": [
+        "Line wins need three to five matching symbols counted from the leftmost reel. Quick spin, turbo and autoplay controls are listed, and there is no bonus buy. SlotCatalog gives a stake range of 0.10 to 100 and notes that casinos may set other limits.",
+        "The skeleton and marigold styling is decoration. Spins are random, the listed RTP is a long-run average, and no strategy changes the odds. The game is for adults only."
+      ],
+      "list": []
+    }
+  ],
+  "steps": [
+    {
+      "title": "Wild lands",
+      "text": "The wild sticks in place and sets a number of respins based on its row."
+    },
+    {
+      "title": "Respin",
+      "text": "Each respin moves it one position down, and it may expand and split after the first move."
+    },
+    {
+      "title": "Wild leaves",
+      "text": "Once it drops off the grid the sequence ends and the collected pot is paid."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Wild Respin",
+      "meaning": "The respin sequence started by a wild that sticks and moves downward."
+    },
+    {
+      "term": "Marigold scatter",
+      "meaning": "The symbol that triggers free spins when three or more appear."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do all listings credit Bone Fortune to one studio?",
+      "a": "SlotCatalog credits TaDa Gaming. Some listings attribute it to JILI instead."
+    },
+    {
+      "q": "What do the marigold scatters award?",
+      "a": "5, 8 or 12 for three, four or five marigold scatters."
+    },
+    {
+      "q": "Can you buy the bonus in Bone Fortune?",
+      "a": "No bonus buy is listed for this title."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Bone Fortune",
+      "url": "https://slotcatalog.com/en/slots/Bone-Fortune"
+    },
+    {
+      "title": "LCB: Jili slot listing",
+      "url": "https://lcb.org/games/slots/jili"
+    }
+  ],
+  "notes": "Developer attribution conflicts: SlotCatalog says TaDa Gaming; LCB's JILI provider page mentions Bone Fortune in its review text. No official game page found."
+}

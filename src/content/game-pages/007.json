@@ -1,0 +1,71 @@
+{
+  "slug": "007",
+  "name": "007",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is the 007 game icon an officially licensed James Bond product?",
+  "angle": "Licensing angle: what a spy-styled icon can and cannot show, and where a real licence would be visible.",
+  "title": "007 icon: is it a licensed James Bond game?",
+  "description": "Spy styling and a pistol-shaped 007 invite a James Bond reading. We found nothing showing a licence, and no studio listing that matches the icon.",
+  "answer": "The 007 game icon, showing a cartoon man in a dark suit beside gold numerals drawn like a pistol, has not been shown to be an official James Bond product. No developer, release or rules could be identified for it, so even the type of game is unconfirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "007"
+    ],
+    [
+      "Artwork",
+      "Man in a dark suit and tie, gold numerals with a gun shape, blue control-room backdrop"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Spy shorthand is not a licence",
+      "paragraphs": [
+        "The number and spy styling are widely associated with the James Bond film and book franchise. An icon, however, is only a picture. It is not evidence of permission, endorsement or any business relationship with the people who hold those rights, and we found nothing establishing such a connection here.",
+        "The cartoon man is not identified on the artwork either. He wears a dark jacket, white shirt and tie, which is enough to suggest an agent without naming anyone."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Where a real licence would normally show",
+      "paragraphs": [
+        "As general background, officially licensed entertainment products tend to say so in writing. The points below are ordinary places to look, not findings about this title."
+      ],
+      "list": [
+        "A copyright or trademark line naming the rights holder on the opening screen.",
+        "A studio name in the help or about screen that can be checked independently.",
+        "An announcement from that studio describing the tie-in."
+      ]
+    },
+    {
+      "heading": "What kind of game is it?",
+      "paragraphs": [
+        "The icon does not say. A suited character could front reels, a card table, an action game or something else entirely, and choosing one would be invention. For that reason this page offers no genre explanation, odds or feature list.",
+        "If the title turns out to involve staking money, it would be for adults only, and a theme borrowed from cinema would have no bearing on how results are decided."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the gun-shaped lettering prove a film connection?",
+      "a": "It does not. Lettering of this kind can be drawn by anyone, so it shows a styling choice and nothing about ownership or approval."
+    },
+    {
+      "q": "Is the man on the icon a particular actor?",
+      "a": "The artwork is a cartoon with no name attached. We make no identification and found no statement linking the drawing to any real person."
+    },
+    {
+      "q": "Why does the page say so little about gameplay?",
+      "a": "Searches turned up no studio listing that matched this picture, and writing rules without one would mean describing a game nobody has shown to exist in that form."
+    }
+  ],
+  "sources": [],
+  "notes": "TRADEMARK RISK: 007 and the gun-shaped numerals imitate James Bond branding, which is a protected mark. Recommend removing the icon or the page unless a licence is documented."
+}

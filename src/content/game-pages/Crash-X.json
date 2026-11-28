@@ -1,0 +1,99 @@
+{
+  "slug": "Crash-X",
+  "name": "Crash X",
+  "status": "verified",
+  "provider": "Turbo Games",
+  "category": "Crash game",
+  "title": "Crash X by Turbo Games: rocket rounds and RTP",
+  "description": "Crash X is Turbo Games' multiplayer crash game from 2021. The shared rocket round, two-bet option, auto cash-out and differing RTP figures.",
+  "answer": "Crash X is a multiplayer crash game released by Turbo Games in March 2021. Everyone in a round follows the same spaceship while a multiplier climbs, and a player must cash out before it crashes; the return is the bet times the multiplier at that moment, otherwise the bet is lost.",
+  "primaryQuery": "How do Crash X rounds work and what RTP is listed?",
+  "angle": "Developer-stated specification, the RTP discrepancy and the Space Adventure artwork banner.",
+  "facts": [
+    [
+      "Developer",
+      "Turbo Games"
+    ],
+    [
+      "Game type",
+      "Multiplayer crash game"
+    ],
+    [
+      "Release",
+      "March 2021"
+    ],
+    [
+      "RTP (developer-stated)",
+      "96%"
+    ],
+    [
+      "Maximum multiplier (developer-stated)",
+      "x999,999"
+    ],
+    [
+      "Volatility (developer-stated)",
+      "Dynamic"
+    ],
+    [
+      "Bets per round",
+      "Up to 2"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Which Crash X is this?",
+      "paragraphs": [
+        "The artwork reading Space Adventure above Crash X, with a white rocket and a large X, matches the thumbnail SlotCatalog shows for the Turbo Games title. Turbo calls it the start of its crash line.",
+        "The details on this page apply to the Turbo Games title only. Products with similar names, including any titled simply Crash, can follow different rules."
+      ]
+    },
+    {
+      "heading": "What controls does a Crash X player have?",
+      "paragraphs": [
+        "Two stakes can be placed in the same round. Each can be cashed out by hand or given its own automatic cash-out value. Autoplay rules can be set up as well, and other participants' cash-outs are visible because the round is shared.",
+        "Automation only carries out a choice made beforehand. A preset multiplier is reached only if the ship has not crashed first, and no setting makes the crash point predictable."
+      ]
+    },
+    {
+      "heading": "Why do sources quote different return figures?",
+      "paragraphs": [
+        "Turbo Games' own page states 96%. SlotCatalog lists 95% and notes that ranges exist. Return settings can vary between operators and versions, so the information panel inside the game is the figure to check.",
+        "The very high multiplier limit is a technical ceiling, not a typical outcome. SlotCatalog also mentions a cash cap on profit, so money limits may apply well before the multiplier limit. Gambling versions are for adults only."
+      ]
+    },
+    {
+      "heading": "How was Crash X reviewed?",
+      "paragraphs": [
+        "SlotCatalog's reviewer liked the visuals and autoplay options but said the game adds nothing to the established crash formula, and was unimpressed by its interface and mathematics.",
+        "That is one reviewer's opinion rather than a measurement. The listed stake range in the version covered runs from 0.10 to 100."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Crash X played alone?",
+      "a": "No. Turbo Games describes it as multiplayer, with everyone flying the same round."
+    },
+    {
+      "q": "Can Crash X cash out automatically?",
+      "a": "Yes. SlotCatalog says each of the two bets can have its own auto cash-out value."
+    },
+    {
+      "q": "How far back does Turbo Games date Crash X?",
+      "a": "Turbo Games dates it to March 2021; SlotCatalog gives 12 March 2021."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turbo Games: Crash X",
+      "url": "https://turbogames.io/games/crash-x"
+    },
+    {
+      "title": "SlotCatalog: Crash X",
+      "url": "https://slotcatalog.com/en/slots/Crash-X"
+    }
+  ],
+  "notes": "Icon matches SlotCatalog's Turbo Games thumbnail. RTP conflict 96% (developer) vs 95% (SlotCatalog). Turbo's current official art is slightly different.",
+  "released": "2021-03-12",
+  "providerUrl": "https://turbogames.io"
+}

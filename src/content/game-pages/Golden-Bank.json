@@ -1,0 +1,100 @@
+{
+  "slug": "Golden-Bank",
+  "name": "Golden Bank",
+  "status": "verified",
+  "provider": "JILI (also published under TaDa Gaming)",
+  "category": "Slot",
+  "title": "Golden Bank by JILI: the 2020 three-reel slot",
+  "description": "Golden Bank is a 2020 JILI slot with three reels, one payline, wild multipliers and a bonus round built on prize pools. Not Golden Bank 2.",
+  "answer": "Golden Bank is a three-reel, single-payline online slot from JILI, also published under the TaDa Gaming name and dating from April 2020. It combines multiplying wild symbols with a bonus game built around growing prize pools. The developer lists a 2000x maximum win. Golden Bank 2 is a separate, later game.",
+  "primaryQuery": "How is the original Golden Bank different from Golden Bank 2?",
+  "angle": "The compact one-line original, its prize-pool bonus and how it differs from the sequel",
+  "facts": [
+    [
+      "Developer",
+      "JILI / TaDa Gaming"
+    ],
+    [
+      "Release",
+      "April 2020"
+    ],
+    [
+      "Reels",
+      "3"
+    ],
+    [
+      "Paylines",
+      "1"
+    ],
+    [
+      "RTP (SlotCatalog listing)",
+      "97%"
+    ],
+    [
+      "Volatility (SlotCatalog listing)",
+      "Medium"
+    ],
+    [
+      "Maximum win (developer listing)",
+      "2000x"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "One line, three reels, and multiplying wilds",
+      "paragraphs": [
+        "The base game is about as compact as a video slot gets. There is a single line to read, so a result is decided by the three symbols that stop on it.",
+        "Wild symbols supply the main variation. SlotCatalog describes values of x2, x3 and x5, with more than one wild able to stack its multiplier on the same win. The developer's listing puts it more simply: winning points are multiplied when wilds appear."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Inside the bonus round",
+      "paragraphs": [
+        "Three bonus symbols open the round, according to SlotCatalog, which also describes a prize pool above each reel.",
+        "According to SlotCatalog, a bonus symbol landing during the round awards the pool above its reel, while a super bonus symbol awards the pools above all three reels. The pools can grow as the round goes on, and extra free spin symbols can lengthen it.",
+        "The developer states there is no limit on the number of prizes or games within the feature. Its overall listed maximum win is still 2000x. The feature list on that page names four elements: free game, multiplier, free spin and prize pool."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Golden Bank or Golden Bank 2?",
+      "paragraphs": [
+        "The two are easy to mix up. Golden Bank 2 is a follow-up with its own developer page, a 10,000x listed maximum and a different bonus structure. Figures published for the sequel should not be applied to the 2020 game described here.",
+        "Bet limits are left out on purpose because the database checked contradicted itself on them. Return figures are theoretical, may vary between operators and do not predict any session. The game is intended for adults, and no pattern of play changes its random results."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Golden Bank read more than one line?",
+      "a": "No. It is a three-reel game with a single line."
+    },
+    {
+      "q": "Is Golden Bank 2 an update of the same game?",
+      "a": "No. It is a separate sequel with its own listing and a higher stated maximum win."
+    },
+    {
+      "q": "What starts the bonus round in Golden Bank?",
+      "a": "SlotCatalog reports that three bonus symbols trigger it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Golden Bank listing, TaDa Gaming",
+      "url": "https://tadagaming.com/PlusIntro/45?showGame=true"
+    },
+    {
+      "title": "Golden Bank, SlotCatalog",
+      "url": "https://slotcatalog.com/en/slots/Golden-Bank"
+    },
+    {
+      "title": "Golden Bank 2 listing, TaDa Gaming",
+      "url": "https://tadagaming.com/PlusIntro/378"
+    }
+  ],
+  "notes": "TaDa pages were seen through search results only (direct fetch returned 404). Bonus-pool detail rests on SlotCatalog. Bet range omitted due to conflict.",
+  "released": "2020-04",
+  "providerUrl": "https://jiligames.com/"
+}

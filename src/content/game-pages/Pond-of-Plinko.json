@@ -1,0 +1,126 @@
+{
+  "slug": "Pond-of-Plinko",
+  "name": "Pond of Plinko",
+  "status": "verified",
+  "provider": "Print Studios",
+  "category": "Slot",
+  "primaryQuery": "What is Pond of Plinko by Print Studios and how does its bonus work?",
+  "angle": "Walks through the two-part bonus (collecting Enhancers, then nine Plinko stages) that sets this slot apart from plain Plinko.",
+  "title": "Pond of Plinko by Print Studios: slot and Plinko bonus",
+  "description": "Pond of Plinko is a 2024 Print Studios slot with a gnome theme, River Prize feature and a staged Plinko bonus. How each part works.",
+  "answer": "Pond of Plinko is a video slot by Print Studios, released in December 2024. It is not a plain Plinko board: it plays as a 5x3, 20-line slot, and pearl scatters open a multi-stage Plinko bonus. The setting is a frosty gnome world beside bubbling hot springs.",
+  "facts": [
+    [
+      "Developer",
+      "Print Studios"
+    ],
+    [
+      "Game type",
+      "Slot with Plinko bonus"
+    ],
+    [
+      "Release",
+      "10 December 2024"
+    ],
+    [
+      "Grid",
+      "5 reels x 3 rows"
+    ],
+    [
+      "Paylines",
+      "20"
+    ],
+    [
+      "RTP (developer-stated)",
+      "96.10% to 96.49%; 96.27% to 96.67% with Bonus Buy"
+    ],
+    [
+      "Volatility (developer-stated)",
+      "10 out of 10"
+    ],
+    [
+      "Maximum multiplier",
+      "30,000x"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "A slot first, a pegboard second",
+      "paragraphs": [
+        "The base game is a line slot. Swirled stones in yellow, green and purple form the lower tier, four gnome characters form the upper tier, and there are no wild symbols. Pearls act as scatters and each one carries a number.",
+        "The title is the third in the studio's gnome Plinko line, following Pine of Plinko and Pine of Plinko 2. Those are separate games with their own rules."
+      ],
+      "list": []
+    },
+    {
+      "heading": "The River Prize in the base game",
+      "paragraphs": [
+        "On any spin, water can flood the reels and reveal prizes listed from 10x to 10,000x. Balls that land in the holes also build a prize meter, which releases its award once full."
+      ],
+      "list": []
+    },
+    {
+      "heading": "From pearls to Plinko stages",
+      "paragraphs": [
+        "At least three scatters are needed to start the bonus, and the numbers printed on them set up the round that comes before the main board. There are six possible Enhancers, among them extra drops, a Golden Ball, bumper buckets, barriers and boosted prize buckets."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Does a Plinko drop involve any skill?",
+      "paragraphs": [
+        "No. Ball paths and scatter outcomes are random, and nothing the player does steers a drop. Optional purchases such as Scatter Boost or a direct bonus buy change cost and how the feature is reached, not control. Lower RTP versions also exist, so figures can differ by operator. The game is for adults."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Pond of Plinko a Plinko game or a slot?",
+      "a": "It is a slot that contains a Plinko-style bonus round."
+    },
+    {
+      "q": "What is the maximum multiplier in Pond of Plinko?",
+      "a": "Print Studios states 30,000x. It is a theoretical ceiling and not a normal result."
+    },
+    {
+      "q": "Are there wild symbols?",
+      "a": "None are listed. The special symbols are the numbered pearl scatters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Print Studios: Pond of Plinko",
+      "url": "https://www.printstudios.com/games/pond-of-plinko"
+    },
+    {
+      "title": "iGamingToday: Pond of Plinko",
+      "url": "https://www.igamingtoday.com/pond-of-plinko/"
+    }
+  ],
+  "released": "2024-12-10",
+  "providerUrl": "https://www.printstudios.com/",
+  "layout": {
+    "reels": 5,
+    "rows": 3
+  },
+  "steps": [
+    {
+      "title": "Land the pearls",
+      "text": "Three or more numbered pearl scatters start the feature; their numbers add up to the pearls available next."
+    },
+    {
+      "title": "Enhancer Game",
+      "text": "Pearls drop into bumpers and fill meters. Each full meter grants one Enhancer."
+    },
+    {
+      "title": "Plinko stages",
+      "text": "Up to nine stages, each beginning with ten drops into 15 prize buckets."
+    },
+    {
+      "title": "Unlock or finish",
+      "text": "Hitting bumpers fills a meter that opens the next stage. The round ends when drops run out with nothing left to unlock."
+    }
+  ],
+  "notes": "Strong match on title and gnome art. Print Studios page metadata showed an inconsistent publish date; the stated release date is 10 Dec 2024."
+}

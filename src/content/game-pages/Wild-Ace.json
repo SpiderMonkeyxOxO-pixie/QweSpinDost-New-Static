@@ -1,0 +1,106 @@
+{
+  "slug": "Wild-Ace",
+  "name": "Wild Ace",
+  "status": "verified",
+  "provider": "TaDa Gaming",
+  "category": "Slot",
+  "primaryQuery": "How do the golden royal cards work in TaDa Gaming's Wild Ace?",
+  "angle": "Centres on rank-by-rank golden royals, the pick game and Ace Showdown.",
+  "title": "Wild Ace by TaDa Gaming: golden royal cards",
+  "description": "Wild Ace is a TaDa Gaming card slot from 2023. See how golden Jacks to Aces turn wild and what the Ace Showdown pick does.",
+  "answer": "Wild Ace is a playing-card themed slot by TaDa Gaming, first listed in early 2023, with five reels, four rows and 1,024 ways to win. Golden Jack, Queen, King and Ace symbols can become wilds through winning streaks, and a two-card pick called Ace Showdown follows free spins.",
+  "facts": [
+    [
+      "Developer",
+      "TaDa Gaming"
+    ],
+    [
+      "Release",
+      "2023"
+    ],
+    [
+      "Reels and rows",
+      "5 x 4"
+    ],
+    [
+      "Ways",
+      "1,024"
+    ],
+    [
+      "RTP",
+      "97% or 95.34% depending on the listing"
+    ],
+    [
+      "Max win",
+      "1,000x or 10,000x depending on the source"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Jack, Queen, King, Ace: each rank has its own threshold",
+      "paragraphs": [
+        "SlotCatalog describes a streak system for the golden royals. Jack, Queen, King and Ace turn wild after 2, 5, 8 and 11 matches respectively, so the higher the rank, the longer the run needed. During free spins those golden wilds carry multipliers of 2x, 3x, 4x and 5x in the same rank order."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Free spins, card picks and Ace Showdown",
+      "paragraphs": [
+        "Three or more casino chip scatters award 8 free spins. SlotCatalog also describes an Aces and Kings pick between two face-down cards, after free spins or a cascade sequence ends, that adds 1 or 3 free spins.",
+        "AboutSlots describes Ace Showdown as a choice of one card from two after free spins end, offering a chance to start them again. The pick is a matter of chance, not skill."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Release history and volatility",
+      "paragraphs": [
+        "AboutSlots dates the game to 27 February 2023 and rates its volatility medium, while SlotCatalog gives 27 March 2023 and low to medium. A later report from Jamma, dated June 2025, also mentions cascading reels, with bonus multipliers and free spins linked to symbols turning wild.",
+        "Wins clear from the reels so that new symbols can drop in, which is what allows the streaks counted by the golden royals.",
+        "AboutSlots also describes a free spins multiplier that stacks up to 5x as cascades continue."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Two sets of published figures",
+      "paragraphs": [
+        "A 2023 database entry and an AboutSlots review give a 1,000x maximum, with return figures of 97% and 95.34% respectively. A June 2025 trade report states 10,000x. These may reflect different versions or markets, so the information screen of the specific game is the figure to check. Results are random, and the title is for adults."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Wild Ace related to Wild Ape #3258?",
+      "a": "No. Wild Ace is a TaDa Gaming card slot; Wild Ape #3258 is a different game from PG Soft."
+    },
+    {
+      "q": "How many free spins does Wild Ace award?",
+      "a": "SlotCatalog lists 8 for three or more scatters, with possible extra spins from card picks."
+    },
+    {
+      "q": "Which golden card is hardest to turn wild?",
+      "a": "The Ace, which needs the longest run of matches in the published description."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Wild Ace",
+      "url": "https://slotcatalog.com/en/slots/Wild-Ace"
+    },
+    {
+      "title": "AboutSlots: Wild Ace",
+      "url": "https://www.aboutslots.com/casino-slots/wild-ace"
+    },
+    {
+      "title": "Jamma: TaDa Gaming plays an exciting hand with Wild Ace",
+      "url": "https://www.jamma.it/cronache/tada-gaming-plays-an-exciting-hand-with-wild-ace-335479"
+    }
+  ],
+  "notes": "Release date, RTP and max win conflict between sources (27 Feb vs 27 Mar 2023; 1,000x vs 10,000x). Check against the version being referenced.",
+  "released": "2023",
+  "providerUrl": "https://tadagaming.com/",
+  "layout": {
+    "reels": 5,
+    "rows": 4
+  }
+}

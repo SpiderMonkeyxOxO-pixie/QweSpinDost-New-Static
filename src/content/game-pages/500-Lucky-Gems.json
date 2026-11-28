@@ -1,0 +1,71 @@
+{
+  "slug": "500-Lucky-Gems",
+  "name": "500 Lucky Gems",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is 500 Lucky Gems the same game as Fortune Gems 500?",
+  "angle": "Name mix-up with a TaDa Gaming title, plus general background on what a number in a gem-themed title can and cannot mean.",
+  "title": "500 Lucky Gems vs Fortune Gems 500: same game?",
+  "description": "The two titles share a number and a word, yet nothing trusted links the golden-mask 500 Lucky Gems icon to TaDa Gaming's Fortune Gems 500.",
+  "answer": "500 Lucky Gems is a title known here only from an icon showing a golden, purple-eyed mask. It has not been shown to be Fortune Gems 500, a TaDa Gaming title. We found no developer page or established database entry for it, leaving its maker, format and rules unconfirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "500 Lucky Gems"
+    ],
+    [
+      "Artwork",
+      "Grinning golden mask with purple eyes and a purple gem, large green 500"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Shared words, separate question",
+      "paragraphs": [
+        "TaDa Gaming released a slot called Fortune Gems 500 in 2025. Both names carry the number and the word Gems, and that overlap is the likely reason a reader might treat them as one. We found no source we trust that links them, so the TaDa specifications stay off this page."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Reading a big number on a title, in general",
+      "paragraphs": [
+        "This is general background and may not describe 500 Lucky Gems. Gem and mask artwork is often used on reel games, and some of those put a large figure in the name to point at a multiplier or a top prize level.",
+        "A headline figure of that sort, where it applies, describes a rare ceiling. It says nothing about how often anything is paid or what an ordinary session looks like. Two figures that matter more, return to player and volatility, are properties of one specific game and have to come from its own rules screen. Outcomes in chance games are random, and games of this kind involving money are for adults only."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What is actually visible",
+      "paragraphs": [
+        "A snarling gold face fills most of the square, with curling horn-like ornaments, purple eyes and a purple stone set in the forehead. Below it sit a green 500 and the words Lucky Gems. No grid, studio logo or rating mark appears."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does the 500 in the title refer to?",
+      "a": "Unknown for this game. It could be a multiplier, a jackpot label or simply branding, and the icon gives no key."
+    },
+    {
+      "q": "Can the Fortune Gems 500 paytable be applied here?",
+      "a": "It should not be. Without a confirmed link, another product's symbol values and return figure could be wrong in every line."
+    },
+    {
+      "q": "What would settle the identity?",
+      "a": "A publisher name inside the game's information screen, matched against that publisher's own listing with the same title and artwork."
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Gaming: TaDa Gaming releases Fortune Gems 500",
+      "url": "https://europeangaming.eu/portal/latest-news/2025/08/07/188649/tada-gaming-releases-fortune-gems-500/"
+    }
+  ],
+  "notes": "Icon art resembles the Fortune Gems family and may be a reskin or renamed copy of TaDa's Fortune Gems 500. Owner should confirm the actual game with the supplier."
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "Archer-2",
+  "name": "Archer 2",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is Archer 2 the same game as Stickman Archer 2?",
+  "angle": "Name collision angle: why a shared phrase and folk-hero styling do not identify the game.",
+  "title": "Archer 2 or Stickman Archer 2? The green-hood icon",
+  "description": "A shared phrase is not a match: the bearded, green-hooded Archer 2 icon has not been linked to the browser game Stickman Archer 2.",
+  "answer": "Archer 2 is a game title whose icon shows a smiling bearded archer in a green hood, a forest and a round target. It has not been shown to be the browser game Stickman Archer 2. Who made this Archer 2, and what its rules are, could not be established.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Archer 2"
+    ],
+    [
+      "Artwork",
+      "Bearded archer in a green hood, forest backdrop, target emblem"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Why the browser game comes up",
+      "paragraphs": [
+        "Stickman Archer 2 contains the same two final elements, a word and a digit, so a search can easily surface it. The resemblance stops there. A stickman title is named for line-figure characters, while this icon has a fully drawn, three-dimensional face with a beard, brows and fabric folds. We therefore do not carry over that game's controls or modes."
+      ],
+      "list": []
+    },
+    {
+      "heading": "The woodland hero look",
+      "paragraphs": [
+        "Green hood, leather shoulder strap, trees and a target: these are long-standing visual cues for the outlaw bowman of English legend. Artists borrow them freely because the story is old and instantly readable.",
+        "That makes the styling weak evidence. Many unrelated products could dress an archer this way, and the icon names no legend, studio or series. It describes a mood, not a mechanic."
+      ],
+      "list": []
+    },
+    {
+      "heading": "How a check could be made",
+      "paragraphs": [
+        "The most dependable route is the game itself rather than its thumbnail. A title screen or help page that states a publisher can be compared with that publisher's catalogue, looking for the same face and lettering. Until both ends agree, this entry stays unidentified. If money is wagered in it, only adults should be involved."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the 2 prove there was an earlier release?",
+      "a": "It does not. The neighbouring icon labelled 1 shows a different character, and no source connects the two as chapters."
+    },
+    {
+      "q": "Do the woodland visuals show how aiming works?",
+      "a": "A backdrop cannot show controls. Whether you aim, tap, spin or do something else has not been established."
+    },
+    {
+      "q": "Is the character officially Robin Hood?",
+      "a": "The artwork never says so. The clothing recalls that legend, but no name for the figure appears and none has been found."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kiz10: Stickman Archer 2",
+      "url": "https://kiz10.com/stickman-archer-2"
+    }
+  ],
+  "notes": "Generic name; unrelated similarly named games are mentioned only to separate them (seen in search results). Confirm identity with the supplier."
+}

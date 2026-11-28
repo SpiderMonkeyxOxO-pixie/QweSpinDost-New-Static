@@ -1,0 +1,137 @@
+{
+  "slug": "Aviator-by-Spribe",
+  "name": "Aviator by Spribe",
+  "status": "verified",
+  "provider": "Spribe",
+  "providerUrl": "https://spribe.co",
+  "released": "2019-02-15",
+  "category": "Crash game",
+  "primaryQuery": "How does Aviator by Spribe work?",
+  "angle": "The reference page for Spribe's round sequence, published figures, interface features and result verification.",
+  "title": "Aviator by Spribe: rounds, figures and features",
+  "description": "Aviator by Spribe is a 2019 crash game with a rising multiplier. See the round sequence, listed RTP, stake limits and interface features.",
+  "answer": "Aviator by Spribe is a crash game released in 2019, with no reels or paylines. A plane takes off, a multiplier climbs from 1x, and a stake is returned multiplied only if it is cashed out before the plane flies away. Otherwise that stake is lost.",
+  "facts": [
+    [
+      "Developer",
+      "Spribe"
+    ],
+    [
+      "Game type",
+      "Crash game"
+    ],
+    [
+      "Release",
+      "15 February 2019 (SlotCatalog)"
+    ],
+    [
+      "RTP (listed by game databases)",
+      "97%, may differ between operators"
+    ],
+    [
+      "Stake range (listed)",
+      "0.10 to 100"
+    ],
+    [
+      "Simultaneous bets",
+      "Up to two"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What happens between take-off and fly-away?",
+      "paragraphs": [
+        "Each Aviator round is a single shared curve. The multiplier starts at 1x when the plane leaves and keeps rising until a random point at which the plane disappears. Everyone in the round sees the same flight, but each person's result depends on whether and when their own bet was cashed out.",
+        "The end point is random. Earlier rounds do not signal the next one, and no timing pattern or strategy changes the odds. Software sold as a predictor of the fly-away point should not be believed."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What is on the Aviator screen besides the plane?",
+      "paragraphs": [
+        "Spribe's design puts a social layer around the multiplier. Game databases describe the following elements:"
+      ],
+      "list": [
+        "Two bet panels, so two stakes can run in one round",
+        "Auto play for a set number of rounds and an optional auto cash-out value",
+        "A live list of other players' bets and cash-outs",
+        "In-game chat with emojis and GIFs",
+        "Statistics and leaderboards",
+        "Operator-side promotions such as free bets dropped into chat and tournaments"
+      ]
+    },
+    {
+      "heading": "How should the 97% figure be read?",
+      "paragraphs": [
+        "SlotCatalog and Casinos.com both list a theoretical return to player of 97%, and SlotCatalog notes that ranges can vary by casino. The number describes the average over a very large volume of play. It does not say what one round or one session will return.",
+        "Neither database gives bonus rounds or free spins for the title. SlotCatalog says the multiplier has no stated ceiling, while Casinos.com also mentions a per-bet payout limit, so the amount that can be paid depends on the rules an operator publishes."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Can an Aviator result be checked afterwards?",
+      "paragraphs": [
+        "SlotCatalog describes Aviator as using a provably fair system in which results come from SHA-512 hashes that players can verify. Verification shows that a finished result matches the data it was generated from. It does not make future results predictable.",
+        "The game's own fairness panel and rules are the authoritative description of the method. Titles with similar names, such as Aviatrix from a different studio, are separate products and none of the figures here apply to them. This page is for adults seeking information about a gambling title."
+      ],
+      "list": []
+    }
+  ],
+  "steps": [
+    {
+      "title": "Betting window",
+      "text": "A stake is placed on one or both panels before take-off, with an auto cash-out value if wanted."
+    },
+    {
+      "title": "Take-off",
+      "text": "The multiplier begins at 1x and rises while the plane is in the air."
+    },
+    {
+      "title": "Cash-out",
+      "text": "A bet cashed out during the flight is paid at the multiplier shown at that moment."
+    },
+    {
+      "title": "Fly-away",
+      "text": "The plane leaves at a random point and any bet still open is lost."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Multiplier",
+      "meaning": "The rising number applied to a stake that is cashed out in time."
+    },
+    {
+      "term": "Provably fair",
+      "meaning": "A method that lets a finished round be checked against cryptographic data."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are there reels behind the plane in Spribe's Aviator?",
+      "a": "No. It is a crash game: there are no reels, symbols or paylines, only a multiplier that stops at a random point."
+    },
+    {
+      "q": "Does Aviator have free spins or a bonus round?",
+      "a": "The game databases consulted describe no free spins, bonus round or bonus buy."
+    },
+    {
+      "q": "Can the fly-away point be predicted?",
+      "a": "No. Outcomes are random and no strategy, history chart or app changes the odds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Aviator (Spribe)",
+      "url": "https://slotcatalog.com/en/slots/Aviator"
+    },
+    {
+      "title": "Casinos.com: Aviator review",
+      "url": "https://www.casinos.com/games/aviator"
+    },
+    {
+      "title": "Spribe official site",
+      "url": "https://spribe.co"
+    }
+  ],
+  "notes": "Primary page for the Spribe title; Aviator.json is marked duplicateOf this slug. spribe.co returned only its page title, so RTP, limits and provably fair details rest on SlotCatalog and Casinos.com, not on Spribe. The AVIATOR name is subject to a trademark dispute with Aviator LLC (covered on the Aviator page); review before publishing either page or using the artwork."
+}

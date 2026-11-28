@@ -1,0 +1,66 @@
+{
+  "slug": "Aeon-Crocodile",
+  "name": "Aeon Crocodile",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is Aeon Crocodile a fish shooting game?",
+  "angle": "Reads the armoured crocodile and gun artwork; general fish-shooting background from the angle of what each shot costs.",
+  "title": "Aeon Crocodile: do the cannons mean fish shooting?",
+  "description": "A blue armoured crocodile and two golden guns hint at an arcade shooter, but no studio record or reliable description backs up that reading.",
+  "answer": "Aeon Crocodile is a game title whose icon shows a blue, mechanically armoured crocodile above a pair of golden guns, imagery common in fish shooting games. That picture alone cannot establish the genre. We found no developer or reliable description, so publisher and rules also remain unconfirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Aeon Crocodile"
+    ],
+    [
+      "Artwork",
+      "Blue crocodile in mechanical armour, two golden guns"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Steel plates and gun barrels",
+      "paragraphs": [
+        "The animal on this icon is part reptile, part machine: open jaws, a long toothed snout and metal fittings along its back. Two weapons cross beneath the lettering. Together they make an arcade shooting game the most natural guess, though it remains a guess drawn from a single picture."
+      ],
+      "list": []
+    },
+    {
+      "heading": "General background: where the money goes in fish shooters",
+      "paragraphs": [
+        "The following describes the genre broadly and may not apply to Aeon Crocodile. In many real-money fish shooting games, every shot has a price taken from the balance, whether or not it hits anything. The player picks a cannon level, which sets that price, and aims at creatures swimming across the screen.",
+        "Bigger targets usually carry bigger multipliers and are harder to bring down. A missed or unsuccessful shot is simply spent. Because firing is quick and often automatic, spending can add up far faster than it feels, which is the main thing to understand about the format. Capture is typically decided by a random process, so accuracy does not guarantee a result. Such games are for adults only."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Crocodile bosses elsewhere",
+      "paragraphs": [
+        "Some fish shooting games from other names feature a crocodile as a large boss target. We found nothing connecting any of them to this title, and a similar reptile should not be used to work out who made it or what it pays."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a crocodile boss in another title identify this one?",
+      "a": "It does not. Animal bosses are widely reused ideas, and a shared species is far too thin to link two products."
+    },
+    {
+      "q": "What does Aeon refer to?",
+      "a": "In ordinary English it means a very long age. Whether the game builds any story around that word is unknown."
+    },
+    {
+      "q": "Can payouts be estimated from similar creature games?",
+      "a": "Estimates borrowed that way would be unreliable. Multipliers and return figures belong to each product's own rules."
+    }
+  ],
+  "sources": [],
+  "notes": "Only exact-name hit was an app lobby page (teenpattiyono.com) listing it under Fishing Games with no provider; treated as unreliable and not cited."
+}

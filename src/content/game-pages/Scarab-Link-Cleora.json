@@ -1,0 +1,122 @@
+{
+  "slug": "Scarab-Link-Cleora",
+  "name": "Scarab Link Cleora",
+  "status": "verified",
+  "provider": "IGT",
+  "category": "Slot",
+  "primaryQuery": "How does the Cleora version of IGT Scarab Link work?",
+  "angle": "Built around the ten-spin frame cycle and the specific Cleora free games setup.",
+  "title": "Scarab Link Cleora by IGT: the 10-spin cycle",
+  "description": "Cleora is one of two themes of IGT's Scarab Link slot. See how gold frames build over ten spins and how its free games start.",
+  "answer": "Scarab Link Cleora is the Cleopatra-styled version of Scarab Link, an Egyptian-themed slot by IGT. Scarabs leave gold frames on reel positions over a cycle of ten spins, and the framed spaces change on the tenth. A separate Link beetle triggers a Hold and Respin round with jackpots.",
+  "facts": [
+    [
+      "Developer",
+      "IGT"
+    ],
+    [
+      "Series",
+      "Scarab Link (Cleora theme)"
+    ],
+    [
+      "Online release",
+      "2021 (month differs by listing)"
+    ],
+    [
+      "Reels",
+      "5"
+    ],
+    [
+      "Paylines",
+      "50"
+    ],
+    [
+      "RTP",
+      "96.25% to 96.5% depending on the listing"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Counting to ten",
+      "paragraphs": [
+        "The base game runs in batches of ten spins. When a scarab lands it leaves a golden frame on that position, and the frames stay until the tenth spin. Online descriptions say the framed positions then turn wild.",
+        "A review of the casino cabinet version describes the tenth spin differently: framed spaces resolve either as wilds or as prizes, and six or more prizes start the hold feature. Land-based and online builds should not be assumed identical."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What sets Cleora apart from its sister theme",
+      "paragraphs": [
+        "Scarab Link comes in Cleora and Nefturi forms. According to Know Your Slots, Cleora's free games bonus gives 10 games with the middle four spaces already framed. Nefturi gives 5 games but starts with reels one, three and five fully framed."
+      ],
+      "list": []
+    },
+    {
+      "heading": "The Link beetle and the respins",
+      "paragraphs": [
+        "Landing Link beetles on reels two, three and four together opens Hold and Respin. The triggering beetles lock, three respins are given, and each new beetle resets the count. Beetles carry credit values or the Mini, Minor and Major jackpots. Filling all 20 positions adds the Grand jackpot."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Jackpot tiers and top picture symbols",
+      "paragraphs": [
+        "SlotCatalog gives the three fixed jackpots as 10x for Mini, 20x for Minor and 40x for Major. The Grand is progressive, and the same listing says it can also be triggered at random during ordinary play.",
+        "VegasSlotsOnline notes that five Cleopatra symbols on a line pay 100 times, with five Eye of Ra or Ankh symbols paying 50 times. SlotCatalog dates the online release to April 2021, first at a single operator and more widely later that month, while VegasSlotsOnline lists February 2021."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Reading the numbers",
+      "paragraphs": [
+        "SlotCatalog shows 96.25% in its summary and 96.5% elsewhere on the same page, noting that 0.25% feeds the progressive jackpot. The setting can differ by operator. Spins are random, and a nearly complete frame cycle does not let anyone steer the result. The game is for adults only."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Cleora part of IGT's Scarab series?",
+      "a": "Yes. IGT makes the series, and Cleora is one theme of Scarab Link."
+    },
+    {
+      "q": "How many free games does the Cleora version give?",
+      "a": "Know Your Slots reports 10 free games with the four middle spaces framed from the start."
+    },
+    {
+      "q": "Is Cleora the same as IGT's Cleopatra slot?",
+      "a": "No. IGT's Cleopatra is a separate title; Cleora is a theme within Scarab Link."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Scarab Link",
+      "url": "https://slotcatalog.com/en/slots/Scarab-Link"
+    },
+    {
+      "title": "VegasSlotsOnline: Scarab Link",
+      "url": "https://www.vegasslotsonline.com/igt/scarab-link/"
+    },
+    {
+      "title": "Know Your Slots: Scarab Link",
+      "url": "https://www.knowyourslots.com/scarab-link-a-slot-sequel-that-ruins-the-original/"
+    }
+  ],
+  "notes": "Scarab Link and Cleopatra artwork are IGT property. SlotCatalog layout field says 5-3 while others indicate 5x4/20 positions; layout block uses 5x4.",
+  "released": "2021",
+  "providerUrl": "https://www.igt.com/",
+  "layout": {
+    "reels": 5,
+    "rows": 4
+  },
+  "terms": [
+    {
+      "term": "Gold frame",
+      "meaning": "A marker left on a position by a scarab; it takes effect on the tenth spin of the cycle."
+    },
+    {
+      "term": "Link beetle",
+      "meaning": "The separate symbol that triggers and fills the Hold and Respin round."
+    }
+  ]
+}

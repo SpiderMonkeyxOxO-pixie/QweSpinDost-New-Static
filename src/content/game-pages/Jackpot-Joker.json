@@ -1,0 +1,129 @@
+{
+  "slug": "Jackpot-Joker",
+  "name": "Jackpot Joker",
+  "status": "verified",
+  "provider": "TaDa Gaming (JILI)",
+  "category": "Slot",
+  "title": "Jackpot Joker by TaDa Gaming: respins and jackpots",
+  "description": "Five paylines, a per-spin multiplier, free respins and four jackpot tiers: how the 2024 Jackpot Joker from TaDa Gaming and JILI is built.",
+  "answer": "Jackpot Joker is a classic-style online slot from TaDa Gaming, also listed by JILI, released in early 2024. It uses three reels, three rows and five paylines, with a Joker wild, a multiplier that can reach x15, free respins and a jackpot minigame with four tiers. It is distinct from Jackpot Joker Fever.",
+  "primaryQuery": "How do respins and jackpot tiers work in Jackpot Joker?",
+  "angle": "Per-spin multiplier, respin options and jackpot tiers, plus the conflicting maximum-win listings",
+  "facts": [
+    [
+      "Developer",
+      "TaDa Gaming / JILI"
+    ],
+    [
+      "Release",
+      "2024"
+    ],
+    [
+      "Grid",
+      "3 reels, 3 rows"
+    ],
+    [
+      "Paylines",
+      "5"
+    ],
+    [
+      "RTP (SlotCatalog listing)",
+      "97.23%"
+    ],
+    [
+      "Volatility",
+      "Medium"
+    ],
+    [
+      "Maximum win",
+      "15,000x (TaDa); 10,000x (JILI)"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "The multiplier sitting above the reels",
+      "paragraphs": [
+        "Each spin comes with a value of x1, x2, x3, x5, x10 or x15, shown by an element above the grid. It applies to line wins and to jackpot prizes, on ordinary spins and during free respins.",
+        "The Joker itself is the wild: it substitutes for other symbols and is the top line symbol. Symbols often land stacked."
+      ],
+      "list": []
+    },
+    {
+      "heading": "When does a respin happen?",
+      "paragraphs": [
+        "Respins are tied to particular combinations. SlotCatalog describes two: two neighbouring reels filled with the same symbol on a spin without a win, or three matching reels made up of one wild and two different symbols. The multiplier stays locked for the free respin. A paid option called Extra Buy offers a further respin at ten times the locked multiplier value when the game presents it.",
+        "An Extra Bet setting is also listed. It raises the base stake by 50% and removes the x1 level from the multiplier. It is a different price for a different spread of outcomes, not a way to tilt results."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Four jackpot tiers",
+      "paragraphs": [
+        "Jackpot scatter symbols open a minigame; SlotCatalog says a full grid of them is needed. The ranges it lists, as multiples of the bet, are:"
+      ],
+      "list": [
+        "Minor: 5x to 10x",
+        "Major: 15x to 30x",
+        "Grand: 50x to 200x",
+        "Joker Jackpot: 1,000x"
+      ]
+    },
+    {
+      "heading": "Why two maximum-win figures circulate",
+      "paragraphs": [
+        "TaDa's demo listing gives 15,000x and February 2024, while JILI's page gives 10,000x and March 2024. The sources do not explain the gap, so the rules screen of the exact version opened is the thing to rely on.",
+        "Jackpot Joker Fever shares part of the name but is its own release with a different layout. Return to player is a theoretical long-run measure that operators can configure, and results are random. For adults only."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What shape is the Jackpot Joker grid?",
+      "a": "Three by three, with five paylines."
+    },
+    {
+      "q": "Is Jackpot Joker the same as Jackpot Joker Fever?",
+      "a": "No. Fever is a separate 2025 title."
+    },
+    {
+      "q": "What does Extra Bet do in Jackpot Joker?",
+      "a": "It costs 50% more per spin and removes the x1 multiplier level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jackpot Joker, TaDa Gaming",
+      "url": "https://tadagaming.com/PlusIntro/301"
+    },
+    {
+      "title": "Jackpot Joker, JILI Games",
+      "url": "https://jiligames.com/PlusIntro/301?showGame=true"
+    },
+    {
+      "title": "Jackpot Joker, SlotCatalog",
+      "url": "https://slotcatalog.com/es/slots/Jackpot-Joker-TaDa-Gaming"
+    },
+    {
+      "title": "Jackpot Joker FEVER, TaDa Gaming",
+      "url": "https://tadagaming.com/PlusIntro/605?showGame=true"
+    }
+  ],
+  "notes": "JILI and TaDa listings disagree on max win and date; the JILI listing summary also mentioned a 3x5 layout, which conflicts with SlotCatalog's 3x3. Jackpot trigger (full grid vs three symbols) also varies by source. Icon file has a chat bubble (a help greeting) baked over the artwork: replace the image.",
+  "released": "2024",
+  "providerUrl": "https://tadagaming.com/",
+  "layout": {
+    "reels": 3,
+    "rows": 3
+  },
+  "terms": [
+    {
+      "term": "Extra Buy",
+      "meaning": "A paid additional respin offered in certain situations."
+    },
+    {
+      "term": "Joker Jackpot",
+      "meaning": "The top tier of the jackpot minigame."
+    }
+  ]
+}

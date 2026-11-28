@@ -1,0 +1,30 @@
+/* Design tokens. Map these to theme.json when the site becomes a WordPress theme. */
+@font-face { font-family: "Instrument Sans"; font-weight: 400; font-display: swap; src: url("/assets/fonts/instrument-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-weight: 700; font-display: swap; src: url("/assets/fonts/instrument-sans-700.woff2") format("woff2"); }
+
+:root {
+  --white: #ffffff;
+  --tint: #f2f7f4;
+  --line: #d8e5de;
+  --ink: #0f2219;
+  --ink-soft: #4a6156;
+  --green: #046353;
+  --green-deep: #04382a;
+  --gold: #f4b632;
+  --gold-hover: #ffc94f;
+
+  --font: "Instrument Sans", system-ui, sans-serif;
+  --step-small: 0.875rem;
+  --step-lead: 1.1875rem;
+  --step-h2: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --step-h1: clamp(2.125rem, 1.5rem + 2.8vw, 3.5rem);
+
+  --wrap: 75rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section: clamp(3rem, 1.5rem + 5vw, 5.5rem);
+  --radius: 1rem;
+  --shadow: 0 10px 28px rgb(4 56 42 / 0.12);
+  --tap: 2.75rem;
+  --header-h: 4.5rem;
+}
+@media (min-width: 900px) { :root { --header-h: 6.75rem; } }

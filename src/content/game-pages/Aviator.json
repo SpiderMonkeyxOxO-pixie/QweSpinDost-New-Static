@@ -1,0 +1,106 @@
+{
+  "slug": "Aviator",
+  "name": "Aviator",
+  "status": "verified",
+  "provider": "Spribe",
+  "providerUrl": "https://spribe.co",
+  "category": "Crash game",
+  "primaryQuery": "Who makes the game called Aviator, and who owns the Aviator name?",
+  "angle": "Name-focused page: which studio the title usually refers to, the trademark dispute, and how to tell look-alikes apart.",
+  "duplicateOf": "Aviator-by-Spribe",
+  "title": "Aviator game name: studio and trademark dispute",
+  "description": "The Aviator crash game is associated with Spribe, but the name has been contested in court. Here is what was reported and how titles differ.",
+  "answer": "The name Aviator usually refers to a crash game from the studio Spribe, which game databases date to 2019. That name has been disputed: Spribe and a Georgian company called Aviator LLC have each claimed rights, with court decisions in different countries pointing in different directions.",
+  "facts": [
+    [
+      "Studio usually meant",
+      "Spribe"
+    ],
+    [
+      "Genre",
+      "Crash game"
+    ],
+    [
+      "Other claimant to the name",
+      "Aviator LLC (Georgia)"
+    ],
+    [
+      "Georgia",
+      "Supreme Court upheld a ruling for Aviator LLC, May 2025"
+    ],
+    [
+      "United Kingdom",
+      "Interim injunction for Spribe, 1 August 2025"
+    ],
+    [
+      "UK trial (as reported November 2026)",
+      "Expected October 2027"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Why is the Aviator name contested?",
+      "paragraphs": [
+        "Aviator LLC, based in Georgia, has asserted rights to the Aviator brand against Spribe. CasinoBeats reports that a Georgian court ruled for Aviator LLC in 2024 and that the Supreme Court of Georgia upheld the decision in May 2025. Spribe has rejected those findings and says it remains the sole owner of the game and brand.",
+        "In a separate case, the UK High Court granted Spribe a provisional injunction on 1 August 2025, stopping Aviator LLC from launching or promoting its own crash game in the United Kingdom. CasinoBeats noted that Aviator LLC could still appeal. An interim order is not a final decision on the merits."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Is the dispute finished?",
+      "paragraphs": [
+        "Not on the evidence consulted. On 25 May 2026 a Curacao court removed two Aviator LLC trademark registrations in a default judgment, because the company did not appear.",
+        "NEXT.io reports that on 6 November 2026 the English High Court restricted new launches of the rival game under the disputed branding in Colombia, Romania and Serbia while the case continues, and that the main trial was brought forward to October 2027. The position can differ by country and may have changed since these reports, so none of them settles worldwide ownership."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Which Aviator is this page about?",
+      "paragraphs": [
+        "The icon uses the red script wordmark that also appears on the Spribe-branded Aviator artwork, here with a red biplane and without a studio label. That points to the same title, although an icon alone cannot show which build a particular website runs.",
+        "The practical check is the studio credit inside the game's information or fairness panel. Names such as Aviator 2 or Aviatrix are separate labels and should not be assumed to come from Spribe. The mechanics, figures and features of the Spribe version are described on the Aviator by Spribe page."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What should a reader keep in mind about any Aviator-named game?",
+      "paragraphs": [
+        "A familiar name or plane picture does not prove who built a game or how it was tested. These are gambling products for adults, results are random, and no strategy changes the odds."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is every game called Aviator made by Spribe?",
+      "a": "That cannot be assumed. Aviator LLC has marketed a crash game under the same name, which was the subject of the UK injunction."
+    },
+    {
+      "q": "Did Spribe win the trademark dispute?",
+      "a": "It obtained interim relief in the UK, while the Supreme Court of Georgia upheld a ruling for the other side. The outcome is not uniform."
+    },
+    {
+      "q": "How can the studio of an Aviator game be identified?",
+      "a": "Look for the developer name in the game's rules, information screen or fairness panel rather than relying on the icon."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CasinoBeats: UK High Court sides with Spribe in case against Aviator LLC",
+      "url": "https://casinobeats.com/2025/08/05/uk-high-court-sides-with-games-developer-spribe-in-landmark-ip-case-against-rival-aviator-llc/"
+    },
+    {
+      "title": "Curacao Chronicle: court invalidates Aviator LLC trademarks",
+      "url": "https://www.curacaochronicle.com/post/unknown/curacao-court-invalidates-aviator-llc-trademarks-in-global-battle-with-spribe"
+    },
+    {
+      "title": "NEXT.io: Spribe-Aviator trial date brought forward",
+      "url": "https://next.io/news/regulation/spribe-aviator-showdown-headed-for-earlier-trial-date/"
+    },
+    {
+      "title": "SlotCatalog: Aviator (Spribe)",
+      "url": "https://slotcatalog.com/en/slots/Aviator"
+    }
+  ],
+  "notes": "Same title as Aviator-by-Spribe on the evidence of the identical wordmark (duplicateOf set); the biplane art differs from Spribe's plane, so it could be a clone. Consider canonicalising or noindexing. LEGAL: trademark dispute is live; have the wording checked before publishing. Curacao and November 2026 UK points checked against the opened articles. Brazil and Malta proceedings were also reported but are not covered on the page. Re-check the status before each publish."
+}

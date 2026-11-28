@@ -1,0 +1,75 @@
+{
+  "slug": "Oh-My-Girls",
+  "name": "Oh My Girls!",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is the Oh My Girls! game linked to the K-pop group?",
+  "angle": "Name collisions with a music group and a similarly named game; no genre forced.",
+  "title": "Oh My Girls! game: any link to the K-pop group?",
+  "description": "Searches mostly return the group Oh My Girl, but nothing connects it, or CAT TEAM's similarly named game, with this blonde-portrait icon.",
+  "answer": "Oh My Girls! is a title whose icon shows a smiling cartoon woman with wavy blonde hair on an old-style town street. We found no connection with the South Korean group Oh My Girl or with CAT TEAM's separate game of that name. Its developer and rules are unconfirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Oh My Girls!"
+    ],
+    [
+      "Artwork",
+      "Cartoon woman with wavy blonde hair, sunny town street"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "The group that fills the search results",
+      "paragraphs": [
+        "Looking up the phrase mostly leads to Oh My Girl, a South Korean pop group. This icon is a drawing, carries no music label or member names and uses a plural with an exclamation mark. We have found no licence, partnership or other tie, and the portrait should not be taken to depict anyone real."
+      ],
+      "list": []
+    },
+    {
+      "heading": "A singular namesake",
+      "paragraphs": [
+        "MobyGames records a game called Oh My Girl, credited to CAT TEAM and described as a Japanese-style slot machine title. The missing final letter and the lack of any matching artwork keep it apart from this entry. Its genre, platform and credits therefore stay with that record and are not transferred to the portrait discussed here."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What the portrait offers",
+      "paragraphs": [
+        "She tilts her head and touches her hair, with warm daylight behind her and buildings with pitched roofs and towers further back. The title appears in white on blue and pink blocks, in a rounded, light-hearted style.",
+        "No dice, reels, cards, tiles or score counters appear. The picture sets a cheerful tone without pointing to a genre, and it would be wrong to guess one from a face. For the same reason there is no explanation of mechanics on this page. Should the game prove to involve wagering, it would be for adults only."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is CAT TEAM's Oh My Girl this title under another spelling?",
+      "a": "There is no evidence for that. Similar spelling is the only overlap we have observed."
+    },
+    {
+      "q": "Does the plural mean several characters appear in play?",
+      "a": "Perhaps the name implies it, but only one face is shown and the content of the game has not been seen."
+    },
+    {
+      "q": "Where might a studio name for this one appear?",
+      "a": "On the game's own title or help screen, if it carries one. A thumbnail alone cannot supply it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Oh My Girl (group)",
+      "url": "https://en.wikipedia.org/wiki/Oh_My_Girl"
+    },
+    {
+      "title": "MobyGames: Oh My Girl",
+      "url": "https://mobygames.com/game/192867/oh-my-girl"
+    }
+  ],
+  "notes": "Unidentified. Name is close to the K-pop group OH MY GIRL; confirm licensing before using."
+}

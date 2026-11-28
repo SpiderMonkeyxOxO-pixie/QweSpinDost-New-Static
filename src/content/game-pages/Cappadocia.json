@@ -1,0 +1,104 @@
+{
+  "slug": "Cappadocia",
+  "name": "Cappadocia",
+  "status": "verified",
+  "provider": "SmartSoft Gaming",
+  "category": "Crash game",
+  "title": "Five balloons at once: SmartSoft's Cappadocia",
+  "description": "Cappadocia by SmartSoft Gaming is a single-player crash game with hot air balloons. How up to five balloons run, plus listed RTP and limits.",
+  "answer": "Cappadocia is a crash-style casino game from SmartSoft Gaming, themed on the hot air balloons of the Turkish region of the same name. It is single-player: you start a round when you choose, launch up to five balloons, and try to cash each one out before it bursts.",
+  "primaryQuery": "How does the Cappadocia balloon game by SmartSoft Gaming work?",
+  "angle": "What separates it from shared-round crash games: self-started, single-player, five parallel balloons.",
+  "facts": [
+    [
+      "Developer",
+      "SmartSoft Gaming"
+    ],
+    [
+      "Game type",
+      "Single-player crash game"
+    ],
+    [
+      "Release",
+      "9 July 2021"
+    ],
+    [
+      "Balloons",
+      "Up to 5 at once"
+    ],
+    [
+      "RTP (listed by SlotCatalog)",
+      "97%"
+    ],
+    [
+      "Bet range (listed)",
+      "0.50 to 200"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What makes Cappadocia unlike a shared-round crash game?",
+      "paragraphs": [
+        "In the usual crash format one object flies, everyone connected watches the same round, and players wait for it to begin. SlotCatalog's review describes Cappadocia as a departure from that. Each person plays alone, decides when a round starts, and does not share rounds with other players.",
+        "The review notes that leaderboards still appear, so the screen is not cut off from other activity. Those boards do not mean other people are riding the same balloon."
+      ]
+    },
+    {
+      "heading": "How are the five balloon buttons used?",
+      "paragraphs": [
+        "Five buttons sit at the bottom of the interface, one for each possible balloon. A player can fly a single balloon or keep several in the air together. Once a balloon is launched, its button turns into a Cash Out button.",
+        "Each balloon is settled on its own. Staying aloft longer raises the potential return for that balloon and also the chance that it bursts first, in which case the stake on it is lost. The moment of the burst cannot be known in advance."
+      ]
+    },
+    {
+      "heading": "What do the listed numbers mean?",
+      "paragraphs": [
+        "SlotCatalog gives a theoretical return to player of 97% and a stake range of 0.50 to 200 in dollars, euros or pounds. Operators can set their own limits and published return figures can differ, so the in-game information screen is the better reference.",
+        "A 97% return is a long-run statistical average, not a forecast for one session. Running more balloons at once puts more money at risk in the same moment without changing the odds. Where offered for real money, the game is for adults only."
+      ]
+    },
+    {
+      "heading": "Where does the name come from?",
+      "paragraphs": [
+        "Cappadocia is a region of Turkey known for hot air ballooning. The artwork shows brightly coloured balloons over an open landscape, with the logo drawn in white, cloud-like letters."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you control more than one balloon in Cappadocia?",
+      "a": "Yes. Up to five can be in flight together, each with its own cash-out button."
+    },
+    {
+      "q": "Do you have to wait for a Cappadocia round to start?",
+      "a": "No. According to SlotCatalog's review, you start whenever you like because rounds are not shared."
+    },
+    {
+      "q": "Is there a way to tell when a balloon will burst?",
+      "a": "No. Treat each burst as random; no timing method or button pattern improves the odds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Cappadocia (SmartSoft Gaming)",
+      "url": "https://slotcatalog.com/en/slots/Cappadocia"
+    }
+  ],
+  "notes": "No SmartSoft game page opened (404 on the guessed URL). All specs from SlotCatalog. A x1,000 maximum multiplier seen only in a search summary of a now-removed page was omitted.",
+  "released": "2021-07-09",
+  "providerUrl": "https://www.smartsoftgaming.com",
+  "steps": [
+    {
+      "title": "Choose a stake",
+      "text": "Set an amount within the limits the operator shows."
+    },
+    {
+      "title": "Launch balloons",
+      "text": "Press one or more of the five buttons to send balloons up."
+    },
+    {
+      "title": "Cash out or lose",
+      "text": "Press a balloon's Cash Out button before it bursts; a burst balloon loses its stake."
+    }
+  ]
+}

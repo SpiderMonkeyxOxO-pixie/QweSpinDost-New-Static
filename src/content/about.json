@@ -1,0 +1,59 @@
+{
+  "updated": "2026-11-28",
+  "answer": "SpinDost, also written Spin Dost, is a brand launched in 2017, when SPIN DOST became the first online gaming app from Yono Tech Co. Ltd. This website brings together plain-language game guides, blog articles and ways to reach the team. It is meant for adults aged 18 and over.",
+  "glance": [
+    ["Brand", "SpinDost"],
+    ["Also written", "Spin Dost, SPIN DOST"],
+    ["Launched", "2017"],
+    ["Company", "Yono Tech Co. Ltd."],
+    ["Website", "spindost.com"],
+    ["Audience", "Adults aged 18 and over"]
+  ],
+  "sections": [
+    {
+      "heading": "What does the name Spin Dost mean to us?",
+      "paragraphs": [
+        "In Hindi and Urdu, dost means friend. It is a handy standard to write against. A friend who knows games would not drown you in jargon, would not pretend to know what they don't, and would tell you when something comes down to luck.",
+        "That is the voice we aim for here: short sentences, honest gaps and no big talk."
+      ]
+    },
+    {
+      "heading": "What will you find on this website?",
+      "paragraphs": ["Most visitors come to look something up. The site is arranged so you can do that quickly."],
+      "list": [
+        "Game guides that say what a title is and, where we could establish it, who made it and how a round works.",
+        "A Games page that groups those guides into slots, fishing and shooting games, crash games and more.",
+        "A Blogs section for articles and events.",
+        "Links to our social channels, and a form for people who want to ask about becoming an agent."
+      ]
+    },
+    {
+      "heading": "How do we put a game guide together?",
+      "paragraphs": [
+        "We look for the studio's own material and check it against established game listings and trade reporting. Studio pages are not always available, so many details come from those listings. The links we relied on appear at the foot of the page, so you don't have to take our word for it.",
+        "Figures such as return to player or maximum win often differ between sources and between operators. Where they do, we say so. We don't award star ratings of our own.",
+        "Some titles can't be traced to a maker at all. Those pages say that plainly and stick to what can be seen, plus general background that is labelled as general."
+      ]
+    },
+    {
+      "heading": "What can a guide not do for you?",
+      "paragraphs": [
+        "A guide can explain a rule. It cannot tell you what happens next. Outcomes in games of chance are random, and no pattern, timing or system changes the odds. Treat anyone selling a sure method with suspicion.",
+        "Writing about a game also does not mean its studio works with us or endorses SpinDost. Game names and trademarks belong to their owners."
+      ]
+    },
+    {
+      "heading": "How should you look after yourself?",
+      "paragraphs": [
+        "Games of chance are for adults only, and they are not a way to make money or solve money problems. Decide on a limit for time and spending before you start, and keep to it.",
+        "If playing stops being fun, if you find yourself chasing losses or hiding it from people close to you, stop and talk to someone you trust or a qualified professional."
+      ]
+    }
+  ],
+  "faqs": [
+    { "q": "Are SpinDost and Spin Dost the same?", "a": "Yes. They are the same brand name written with and without a space." },
+    { "q": "Which company is behind SPIN DOST?", "a": "SPIN DOST launched in 2017 as the first online gaming app from Yono Tech Co. Ltd." },
+    { "q": "Does SpinDost make the games described in its guides?", "a": "The guides cover titles credited to other studios. Describing a game does not mean SpinDost made it or has a partnership with its maker." },
+    { "q": "What should I do if I spot a mistake in a guide?", "a": "Email spindostcontact@gmail.com with the page address and what looks wrong, and a source if you have one." }
+  ]
+}

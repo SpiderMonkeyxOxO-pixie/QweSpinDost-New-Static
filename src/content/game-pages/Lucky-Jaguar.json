@@ -1,0 +1,140 @@
+{
+  "slug": "Lucky-Jaguar",
+  "name": "Lucky Jaguar",
+  "status": "verified",
+  "provider": "TaDa Gaming",
+  "category": "Slot",
+  "primaryQuery": "How do the jaguar wilds work in TaDa Gaming's Lucky Jaguar?",
+  "angle": "Centres on the original game's wild-borne multipliers and symbol-lock bonus, and separates it from its two follow-ups.",
+  "title": "Lucky Jaguar's multiplier wilds and sticky bonus",
+  "description": "Lucky Jaguar is a 3x3, five-line slot from TaDa Gaming released in December 2024. How its jaguar wilds and sticky bonus work.",
+  "answer": "Lucky Jaguar is an online slot from TaDa Gaming, released in December 2024. It uses a 3x3 grid with five fixed paylines and an Aztec jungle theme. Its main features are jaguar wilds carrying multipliers, a x10 boost for full-screen combinations and a randomly triggered bonus game.",
+  "facts": [
+    [
+      "Developer",
+      "TaDa Gaming"
+    ],
+    [
+      "Game type",
+      "Video slot"
+    ],
+    [
+      "Release",
+      "11 December 2024"
+    ],
+    [
+      "Grid",
+      "3 reels x 3 rows"
+    ],
+    [
+      "Paylines",
+      "5 fixed"
+    ],
+    [
+      "Maximum multiplier",
+      "4,500x the stake"
+    ],
+    [
+      "Volatility",
+      "Medium"
+    ],
+    [
+      "RTP (database listing)",
+      "97.14%"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "A jaguar in a feathered headdress",
+      "paragraphs": [
+        "The setting draws on Mesoamerican imagery: temple ruins, mountains and thick vegetation, drawn in a cartoon style with fairly realistic detail. A jaguar in Aztec dress and a feathered headdress stands beside the reels and reacts to the action.",
+        "Lower-value symbols include a blue knife, a green urn and a purple statue. A coin, a ring and a treasure chest sit above them. A line counts when matching symbols run across adjacent reels from the left."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Where do the multipliers come from?",
+      "paragraphs": [
+        "The jaguar wild substitutes for paying symbols. It can also arrive carrying its own value, listed from 0.5x up to 50x, which applies when that wild is part of a winning combination.",
+        "A separate x10 marker sits to the right of the reels. It applies only when every symbol on screen belongs to a winning combination, which requires the whole grid to cooperate at once. The 4,500x figure is a ceiling, not a typical result."
+      ],
+      "list": []
+    },
+    {
+      "heading": "The sticky bonus game",
+      "paragraphs": [
+        "The bonus needs no scatter symbols and can start at random on a base-game spin. It behaves like a compact hold-and-respin round."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Is Lucky Jaguar 500 the same game?",
+      "paragraphs": [
+        "No. TaDa Gaming later published Lucky Jaguar 2, which adds a Gold Jaguar Wild, and Lucky Jaguar 500, which has a Super Wild and a different maximum multiplier. The figures on this page describe the first Lucky Jaguar only.",
+        "RTP settings can vary between operators and versions, so the information panel inside a given copy of the game is the thing to check. Every result is random, and no way of playing changes the odds. The game is intended for adults."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Lucky Jaguar have free spins triggered by scatters?",
+      "a": "No scatter trigger is described. Its bonus game starts at random and uses respins with symbols held in place."
+    },
+    {
+      "q": "How does switching on Extra Bet change Lucky Jaguar?",
+      "a": "It raises the cost of a spin by 50%, adds more wilds to the reels and doubles the chance of the bonus game. It is not offered in the UK, according to SlotCatalog."
+    },
+    {
+      "q": "Is 97.14% guaranteed in every version?",
+      "a": "No. It is a database listing, and operators may run other settings. RTP is a long-run average and says nothing about a single session."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AboutSlots: Lucky Jaguar",
+      "url": "https://www.aboutslots.com/casino-slots/lucky-jaguar"
+    },
+    {
+      "title": "SlotCatalog: Lucky Jaguar",
+      "url": "https://slotcatalog.com/en/slots/lucky-jaguar"
+    },
+    {
+      "title": "TaDa Gaming: Lucky Jaguar in Brazil",
+      "url": "https://tadagaming.com/news/content/213"
+    },
+    {
+      "title": "TaDa Gaming: Lucky Jaguar 2 announcement",
+      "url": "https://tadagaming.com/news/content/205"
+    },
+    {
+      "title": "TaDa Gaming: Lucky Jaguar 500 demo page",
+      "url": "https://tadagaming.com/PlusIntro/664"
+    }
+  ],
+  "released": "2024-12-11",
+  "providerUrl": "https://tadagaming.com/",
+  "layout": {
+    "reels": 3,
+    "rows": 3
+  },
+  "steps": [
+    {
+      "title": "Random trigger",
+      "text": "A base-game spin starts the bonus without any scatter requirement."
+    },
+    {
+      "title": "Symbol selection",
+      "text": "One symbol type is chosen. Only that symbol, wilds and blanks can then land."
+    },
+    {
+      "title": "Holding",
+      "text": "Landed symbols lock in place while respins continue."
+    },
+    {
+      "title": "End of round",
+      "text": "The feature stops once no further symbols land or the grid is full, and the total is settled."
+    }
+  ],
+  "notes": "Identity matched on title and the jaguar in a feathered headdress; the icon art may be a redraw, not official TaDa art. A 96.34 RTP figure could not be re-verified and was removed. Developer page for the original returned 404 to fetch."
+}

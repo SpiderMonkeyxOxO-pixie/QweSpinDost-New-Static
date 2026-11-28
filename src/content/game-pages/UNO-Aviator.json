@@ -1,0 +1,66 @@
+{
+  "slug": "UNO-Aviator",
+  "name": "UONO Aviator",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is UONO Aviator linked to UNO or to an Aviator game maker?",
+  "angle": "Lookalike branding warning and general background on what a provably fair claim would need.",
+  "title": "UONO Aviator: UNO or Aviator link? None found",
+  "description": "We found no source tying UONO Aviator to the UNO card game or to an Aviator maker. The red X-marked plane has no traceable publisher.",
+  "answer": "We found no connection between UONO Aviator and either the UNO card game or any Aviator developer. The icon shows a red propeller plane marked with an X above a city at sunset. No developer, official page or database entry for this name turned up, so its operator is unknown.",
+  "facts": [
+    [
+      "Wording on icon",
+      "UONO Aviator"
+    ],
+    [
+      "Artwork",
+      "Red propeller plane marked X, city skyline at sunset, red script lettering"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Familiar on purpose or not, be careful",
+      "paragraphs": [
+        "The plane and red script closely echo a well known crash game design, and UONO is one letter away from a famous card brand. A resemblance of this sort establishes no ownership, licence or approval. It does mean a person could easily believe they were opening something else."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What the searches found",
+      "paragraphs": [
+        "Looking for UONO Aviator and for UNO Aviator produced material about the card game and about a differently named crash game. Neither documents a product with this label. Without that, there is no company to contact, no terms to read and no regulator entry to look up on the strength of the icon."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Provably fair: a general explanation",
+      "paragraphs": [
+        "Some crash games advertise this term. The account below is general and nothing shows this title offers it. The idea is that the server commits to a hidden value before a round, usually by publishing its cryptographic fingerprint, and reveals the value afterwards. A player can then check that the result was fixed in advance and not altered.",
+        "Even a working check has limits. It does not prove who runs the site, whether withdrawals are honoured or whether the activity is legal where you are, and it does not improve anyone's chances. A badge without a way to verify it proves nothing. Real-money play is for adults only, and results are random."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the red plane a safe guide to who operates it?",
+      "a": "It is not. Anyone can draw a similar aircraft, so the operator and its licensing must be checked by other means."
+    },
+    {
+      "q": "Are the rules of UONO Aviator published?",
+      "a": "We located none. How a round ends, what limits apply and whether it was independently tested remain unconfirmed."
+    },
+    {
+      "q": "Why is the spelling UONO and not UNO?",
+      "a": "The icon prints four letters. The reason is not explained anywhere we looked, and the page records the wording as drawn."
+    }
+  ],
+  "sources": [],
+  "notes": "Unverified. Serious trademark/passing-off concern: red plane with X imitates Spribe's Aviator, and UONO resembles Mattel's UNO. Recommend removing or noindexing this page and icon. Slug says UNO; icon says UONO."
+}

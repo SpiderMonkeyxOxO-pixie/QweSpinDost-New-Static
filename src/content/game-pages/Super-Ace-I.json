@@ -1,0 +1,66 @@
+{
+  "slug": "Super-Ace-I",
+  "name": "Ace Super 1",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is Ace Super 1 an official Super Ace release?",
+  "angle": "Wording mismatch with known Super Ace titles, plus general background on jester and ace imagery.",
+  "title": "Ace Super 1: an official Super Ace release?",
+  "description": "The jester hat and coins look like Super Ace artwork, but no developer listing we found uses the wording Ace Super 1 or that numbering.",
+  "answer": "We could not establish that Ace Super 1 is official. The icon reads ACE above Super 1 and shows a red and yellow jester hat, a gold chip and stacked coins. The look resembles slots sold as Super Ace, yet no developer listing we found uses this order or numbering.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Ace Super 1"
+    ],
+    [
+      "Artwork",
+      "Red and yellow jester hat, gold chip, coin stacks, green foliage"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "The words are in an unusual order",
+      "paragraphs": [
+        "Slots known as Super Ace put Super first. Here the small word ACE rides above a large Super, followed by a 1. A reordered, numbered name with no studio logo could be a lobby's own labelling, a regional variant or an imitation. We have no evidence that favours any of these. The small gold chip beside the word ACE and the sunny, leafy backdrop add atmosphere but carry no maker's mark either."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Why a jester suggests cards",
+      "paragraphs": [
+        "General background only, not a description of this title. The belled, three-pointed cap is the usual emblem of the joker in a deck, and the ace is its most recognisable rank. Designers pair them to signal a card theme.",
+        "A card theme frequently turns out to be a reel game, not a table game: the symbols are suits and court cards, but nobody is dealt a hand and no decision about holding or discarding is made. A joker symbol in such designs often acts as a substitute. The familiar deck imagery can make a game seem to reward card sense, when results from spinning symbols are random. Money versions are for adults only."
+      ],
+      "list": []
+    },
+    {
+      "heading": "What to verify",
+      "paragraphs": [
+        "Look inside the game for a publisher's name and a paytable, then confirm that the publisher's own site lists this exact wording. Until both agree, grid size, features and return figures stay unreported."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Super Ace rules be assumed from the similar look?",
+      "a": "Looks can be copied. Rules and mathematics belong to a particular release, so they are not transferred on appearance."
+    },
+    {
+      "q": "How can the publisher be checked?",
+      "a": "The information or help screen inside the game normally names the studio. Rely on that screen over the icon."
+    },
+    {
+      "q": "What does the 1 distinguish it from?",
+      "a": "Presumably from the companion icon marked 2, though whether the two differ in anything beyond artwork is unknown."
+    }
+  ],
+  "sources": [],
+  "notes": "Unverified and possible trademark risk: looks like a reworded imitation of JILI/TaDa Super Ace artwork. Not marked duplicateOf because identity is unconfirmed. Recommend checking the asset's origin."
+}

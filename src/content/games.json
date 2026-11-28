@@ -1,0 +1,705 @@
+{
+  "rightsConfirmed": false,
+  "games": [
+    {
+      "slug": "007",
+      "name": "007",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "500-lucky-gems",
+      "name": "500 Lucky Gems",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "aeon-crocodile",
+      "name": "Aeon Crocodile",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "archer-1",
+      "name": "Archer 1",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "archer-2",
+      "name": "Archer 2",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "archer-3",
+      "name": "Archer 3",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "aviator",
+      "name": "Aviator",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "aviator-2",
+      "name": "Aviator 2",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "aviator-by-spribe",
+      "name": "Aviator (Spribe)",
+      "provider": "Spribe",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "aviatrix",
+      "name": "Aviatrix",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "bison-moon",
+      "name": "Bison Moon",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "bone-fortune",
+      "name": "Bone Fortune",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "boxing-king",
+      "name": "Boxing King",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "brute-force",
+      "name": "Brute Force",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "candy-rush-1",
+      "name": "Candy Rush 1",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "candy-rush-2",
+      "name": "Candy Rush 2",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "cappadocia",
+      "name": "Cappadocia",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "casino-night",
+      "name": "Casino Night",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "catemple",
+      "name": "Catemple",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "coin-volcano",
+      "name": "Coin Volcano",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crash",
+      "name": "Crash",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crash-x",
+      "name": "Crash X",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crazy-hunter",
+      "name": "Crazy Hunter",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crazy-piggies",
+      "name": "Crazy Piggies",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crazy777-i",
+      "name": "Crazy777 I",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "crazy777-ii",
+      "name": "Crazy777 II",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "cricket-x",
+      "name": "Cricket X",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "cursed-crypt",
+      "name": "Cursed Crypt",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "dabanggg",
+      "name": "Dabanggg",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "darkness",
+      "name": "Darkness",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "gates-of-olympus",
+      "name": "Gates of Olympus",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "golden-bank",
+      "name": "Golden Bank",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "jackpot-fishing",
+      "name": "Jackpot Fishing",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "jackpot-joker",
+      "name": "Jackpot Joker",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "jade-empress",
+      "name": "Jade Empress",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "jet-x",
+      "name": "Jet X",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "jungle-giant",
+      "name": "Jungle Giant",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "king-of-olympus",
+      "name": "King of Olympus",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "kitsune-adventure",
+      "name": "Kitsune Adventure",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "kong",
+      "name": "Kong",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "lamp-of-aladdin",
+      "name": "Lamp of Aladdin",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "lion-saga",
+      "name": "Lion Saga",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "lucky-jaguar",
+      "name": "Lucky Jaguar",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "mega-fishing",
+      "name": "Mega Fishing",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "money-bolt-duo",
+      "name": "Money Bolt Duo",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "money-coming",
+      "name": "Money Coming",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "money-mania",
+      "name": "Money Mania",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "mummy",
+      "name": "Mummy",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "mystery-of-the-lamp",
+      "name": "Mystery of the Lamp",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "mythic-deep",
+      "name": "Mythic Deep",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "nightfall-hunting",
+      "name": "Nightfall Hunting",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "ocean-king",
+      "name": "Ocean King",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "ocean-lore-3d",
+      "name": "Ocean Lore 3D",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "oh-my-girls",
+      "name": "Oh My Girls",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "penalty-shootout",
+      "name": "Penalty Shootout",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "pond-of-plinko",
+      "name": "Pond of Plinko",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "prehistoric-octopus",
+      "name": "Prehistoric Octopus",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "real-fishing",
+      "name": "Real Fishing",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "safari-mystery",
+      "name": "Safari Mystery",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "scarab-link-cleora",
+      "name": "Scarab Link Cleora",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "sugar-bang-bang",
+      "name": "Sugar Bang Bang",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "super-ace-deluxe",
+      "name": "Super Ace Deluxe",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "super-ace-i",
+      "name": "Super Ace I",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "super-ace-ii",
+      "name": "Super Ace II",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "symbiote",
+      "name": "Symbiote",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "uno-aviator",
+      "name": "UNO Aviator",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "war-planet",
+      "name": "War Planet",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "wild-ace",
+      "name": "Wild Ace",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "wild-ape",
+      "name": "Wild Ape",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    },
+    {
+      "slug": "zeppelin",
+      "name": "Zeppelin",
+      "provider": "",
+      "category": "",
+      "description": "",
+      "version": "",
+      "size": "",
+      "requires": ""
+    }
+  ]
+}

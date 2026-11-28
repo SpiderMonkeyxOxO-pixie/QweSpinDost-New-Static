@@ -1,0 +1,76 @@
+{
+  "slug": "Ocean-King",
+  "name": "Ocean King",
+  "status": "unverified",
+  "provider": "",
+  "category": "",
+  "primaryQuery": "Is the pirate shark Ocean King from the IGS arcade series?",
+  "angle": "History of the name, and general background on the shared-screen cabinet style of fish games.",
+  "title": "Ocean King pirate shark: IGS arcade or another?",
+  "description": "Ocean King is a name used for an IGS arcade fishing series. The version with a cigar-smoking pirate shark has not been confirmed.",
+  "answer": "Ocean King here is artwork of a grinning shark in a gold-trimmed pirate hat, biting a cigar above bright coral. The name is known from an arcade fish-hunting series by IGS of Taiwan, but whether this icon belongs to that series or another title is not confirmed.",
+  "facts": [
+    [
+      "Wording on icon",
+      "Ocean King"
+    ],
+    [
+      "Artwork",
+      "Shark in a pirate hat with a cigar, coral reef"
+    ],
+    [
+      "Developer",
+      "Not confirmed"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "A name with a history",
+      "paragraphs": [
+        "IGS, an amusement game company founded in Taiwan in 1989, is behind the Ocean King arcade cabinets and their sequels, with US and European distribution from 2013. Separately, JILI and TaDa Gaming list Ocean King Jackpot, a longer title with its own page. Neither fact tells us who drew this shark."
+      ],
+      "list": []
+    },
+    {
+      "heading": "General picture: the table everyone shoots at",
+      "paragraphs": [
+        "The reef-and-predator art suggests a fish shooting game. This description of the genre may not fit the title behind the icon.",
+        "The arcade form is often a wide, flat screen with several seats around it. Each person controls a launcher at their edge and fires into one shared sea. Because the creatures are common property, a fish one player has been hitting can be taken by another's shot. Online versions often keep the shared-room idea, showing other launchers around the border.",
+        "That social layout can make results feel like a contest of reflexes. In money versions, though, whether a hit captures a target is commonly governed by random chance, and every shot has a cost. Adults only."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Reading the icon",
+      "paragraphs": [
+        "The shark wears a captain's costume and holds the cigar in a toothy grin, with gold metalwork nearby and coral along the bottom edge. It looks like a headline character, yet whether it is a target, a mascot or the player's avatar is unknown."
+      ],
+      "list": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who is IGS, the company tied to the arcade name?",
+      "a": "A Taiwanese maker of amusement games, established in 1989, associated with the Ocean King cabinet line."
+    },
+    {
+      "q": "Is it the same as Ocean King Jackpot?",
+      "a": "Not established. The artwork carries no Jackpot wording and no JILI or TaDa mark."
+    },
+    {
+      "q": "Does the pirate shark identify the version?",
+      "a": "It could help once compared with official art. So far no matching image from any publisher has been seen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Highway Games: Ocean King release",
+      "url": "https://www.highwaygames.com/arcade-news/highway-games-announces-exclusive-agency-release-of-ocean-king-3109/"
+    },
+    {
+      "title": "JILI Games: Ocean King Jackpot",
+      "url": "https://jiligames.com/PlusIntro/289?showGame=true"
+    }
+  ],
+  "notes": "Ambiguous: IGS arcade series, TaDa/JILI Ocean King Jackpot, or a third-party game. Possible trademark concern with IGS."
+}

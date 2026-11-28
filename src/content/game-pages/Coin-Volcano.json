@@ -1,0 +1,128 @@
+{
+  "slug": "Coin-Volcano",
+  "name": "Coin Volcano",
+  "status": "verified",
+  "provider": "3 Oaks Gaming",
+  "category": "Slot",
+  "title": "Coin Volcano: a 3 Oaks slot with no pay symbols",
+  "description": "Coin Volcano is a 3 Oaks Hold and Win slot on a 3x3 grid using only special symbols. How the respins start, the fixed jackpots and listed RTP.",
+  "answer": "3 Oaks Gaming released Coin Volcano in August 2023 as a 3x3 Hold and Win slot. Unusually, it has no regular pay symbols and no conventional winning ways: play revolves around special coin symbols, a respin feature triggered from the middle row, and fixed jackpot values.",
+  "primaryQuery": "How do you trigger Hold and Win in Coin Volcano by 3 Oaks?",
+  "angle": "The absence of normal symbols and the middle-row trigger; separates it from 3 Coin Volcanoes.",
+  "facts": [
+    [
+      "Developer",
+      "3 Oaks Gaming"
+    ],
+    [
+      "Game type",
+      "Hold and Win slot"
+    ],
+    [
+      "Release",
+      "1 August 2023 (wide release 10 August)"
+    ],
+    [
+      "Grid",
+      "3 reels, 3 rows"
+    ],
+    [
+      "RTP (listed)",
+      "95.66%"
+    ],
+    [
+      "Volatility (listed)",
+      "Medium"
+    ],
+    [
+      "Maximum win (listed)",
+      "2,551x bet"
+    ],
+    [
+      "Bet range (listed)",
+      "0.10 to 60"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What lands on the reels if there are no ordinary symbols?",
+      "paragraphs": [
+        "Fruit, card ranks and themed picture symbols are all missing. SlotCatalog's review says the game deals only in special symbols and bonus features. The volcano is mostly scenery beside the playing field."
+      ]
+    },
+    {
+      "heading": "How does the respin feature run?",
+      "paragraphs": [
+        "Three special symbols on the middle row start Hold and Win, and Sticky Coins, which stay in place, can help get there. The feature begins with three respins, and the count resets whenever a new symbol lands. It ends when the respins run out or all nine positions are filled.",
+        "Ordinary coins carry values from 1x to 4x the bet. Mystery symbols can turn into other symbols, and the game also includes a Coin Collect mechanic, Volcano Multipliers and an Ultra Bonus Game with more of those multipliers."
+      ]
+    },
+    {
+      "heading": "Which fixed jackpots does Coin Volcano have?",
+      "paragraphs": [
+        "There are four fixed values. Three arrive on jackpot coins, and the largest needs a full board."
+      ],
+      "list": [
+        "Jackpot coins: 10x, 20x or 50x the bet",
+        "Grand Jackpot for filling all nine positions: 500x the bet"
+      ]
+    },
+    {
+      "heading": "Is it the same as 3 Coin Volcanoes?",
+      "paragraphs": [
+        "No. 3 Coin Volcanoes is a later, separate 3 Oaks release from November 2024 with an extended grid. The details on this page apply to the original Coin Volcano only."
+      ]
+    },
+    {
+      "heading": "What should the 95.66% figure be taken to mean?",
+      "paragraphs": [
+        "It is the theoretical return listed by SlotCatalog, a long-run average that can differ between operators and says nothing about a particular session. The reviewer places it below a 96% industry average. Some versions sell direct entry to the features for a multiple of the stake; results remain random either way. Adults only."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Coin Volcano have matching-symbol paylines?",
+      "a": "Not in the usual sense. The review states there are no regular pay symbols and no winning ways to speak of."
+    },
+    {
+      "q": "How does the overall cap compare with the top jackpot?",
+      "a": "SlotCatalog lists 2,551 times the bet overall, with the top fixed jackpot at 500 times."
+    },
+    {
+      "q": "Are there free spins in Coin Volcano?",
+      "a": "None are listed among its features. The bonus play consists of Hold and Win and the Ultra Bonus Game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Coin Volcano",
+      "url": "https://slotcatalog.com/en/slots/Coin-Volcano"
+    },
+    {
+      "title": "SlotCatalog: 3 Coin Volcanoes",
+      "url": "https://slotcatalog.com/en/slots/3-coin-volcanoes"
+    }
+  ],
+  "notes": "Icon art closely matches the 3 Oaks title. The 3 Oaks game page returned no content.",
+  "released": "2023-08-01",
+  "providerUrl": "https://3oaks.com",
+  "layout": {
+    "reels": 3,
+    "rows": 3
+  },
+  "steps": [
+    {
+      "title": "Land the trigger",
+      "text": "Three special symbols on the middle row open Hold and Win."
+    },
+    {
+      "title": "Take respins",
+      "text": "Three respins are given and reset with each new symbol."
+    },
+    {
+      "title": "End of feature",
+      "text": "It stops when the respins are used up or the board is full."
+    }
+  ]
+}

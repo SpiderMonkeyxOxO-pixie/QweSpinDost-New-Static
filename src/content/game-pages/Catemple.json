@@ -1,0 +1,135 @@
+{
+  "slug": "Catemple",
+  "name": "Catemple",
+  "status": "verified",
+  "provider": "ELK Studios",
+  "category": "Slot",
+  "title": "How the Catemple Collect Zone works",
+  "description": "Catemple is a 2024 ELK Studios slot with a 5x7 grid, pay-anywhere wins and a bottom-row Collect Zone. Features, listed RTP and maximum win.",
+  "answer": "Catemple is an online slot from ELK Studios with an Ancient Egyptian cat theme, released in November 2024. It has no paylines: matching symbols count anywhere on a grid of five reels and seven rows, winning symbols cascade away, and special items act when they reach the Collect Zone at the bottom.",
+  "primaryQuery": "What is the Collect Zone in the Catemple slot by ELK Studios?",
+  "angle": "Organised around the Collect Zone, with a glossary of the seven mystery reveals.",
+  "facts": [
+    [
+      "Developer",
+      "ELK Studios"
+    ],
+    [
+      "Game type",
+      "Video slot with cascading wins"
+    ],
+    [
+      "Release",
+      "21 November 2024 (exclusive from 11 November)"
+    ],
+    [
+      "Grid",
+      "5 reels, 7 rows"
+    ],
+    [
+      "Wins",
+      "Pay anywhere, no paylines"
+    ],
+    [
+      "RTP (listed)",
+      "94%"
+    ],
+    [
+      "Maximum win",
+      "10,000x stake, capped at 1,000,000 euros"
+    ],
+    [
+      "Bet range (listed)",
+      "0.20 to 100"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Why does the bottom row of Catemple matter?",
+      "paragraphs": [
+        "The lowest row is the Collect Zone. Gold coins that fall into it reveal a cash value and are removed, and multiplier coins arriving there add to a multiplier that applies to all wins, coin values included. In the base game that multiplier goes back to x1 each round.",
+        "Everything gets there through cascades. Winning symbols and collected items leave the grid, the symbols above drop and new ones fill the gaps. The sequence continues for as long as it keeps producing something to remove."
+      ]
+    },
+    {
+      "heading": "How are wins counted without paylines?",
+      "paragraphs": [
+        "Position does not matter. Enough copies of the same symbol anywhere in view form a win, with the paying counts running from 7 up to 15 or more. SlotCatalog's review observes that symbol values are generally low."
+      ]
+    },
+    {
+      "heading": "When do free spins and the Super Bonus start?",
+      "paragraphs": [
+        "Bonus symbols collected during one cascade sequence award 3, 5, 7 or 9 free spins for one, two, three or four of them. The Collect Zone grows to two rows, the multiplier carries over without resetting, and each spin with no win adds 1 to it. Further bonus symbols add spins.",
+        "A Super Bonus symbol reaching the zone leads to a stronger version in which the Collect Zone covers three rows. Feature purchases exist in some markets, though not in the United Kingdom."
+      ]
+    },
+    {
+      "heading": "What do the RTP and volatility figures say?",
+      "paragraphs": [
+        "The listed return to player is 94%, which the review calls below average, and operators may differ in what they offer. ELK rates volatility 6 out of 10 and the listed hit frequency is 24%. These describe long-run behaviour; individual results are random, and the game is for adults only."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do symbol positions matter in Catemple?",
+      "a": "No. It pays for matching symbols wherever they appear on the grid."
+    },
+    {
+      "q": "Is there a cash cap on Catemple wins?",
+      "a": "Yes, 1,000,000 euros, alongside a listed ceiling of 10,000 times the stake."
+    },
+    {
+      "q": "Does the Catemple win multiplier carry over?",
+      "a": "It resets each round in the base game but persists through the free spin bonus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SlotCatalog: Catemple",
+      "url": "https://slotcatalog.com/en/slots/catemple"
+    },
+    {
+      "title": "Gambling.com: Catemple",
+      "url": "https://www.gambling.com/us/online-casinos/slots/catemple"
+    }
+  ],
+  "notes": "Volatility labels differ (6/10 ELK rating; SlotCatalog attribute Medium-High). ELK game page not opened.",
+  "released": "2024-11-21",
+  "providerUrl": "https://www.elk-studios.com",
+  "layout": {
+    "reels": 5,
+    "rows": 7
+  },
+  "terms": [
+    {
+      "term": "Wild",
+      "meaning": "Substitutes for pay symbols."
+    },
+    {
+      "term": "Hot Wild",
+      "meaning": "Adds one to three more wilds or Hot Wilds."
+    },
+    {
+      "term": "Paw Strike",
+      "meaning": "Clears non-winning symbols and pushes gold coins to the Collect Zone."
+    },
+    {
+      "term": "Multiplier",
+      "meaning": "Adds its value to the global multiplier on reaching the zone."
+    },
+    {
+      "term": "Golden Coin",
+      "meaning": "Collected as an instant prize in the zone."
+    },
+    {
+      "term": "Bonus",
+      "meaning": "Starts free spins on reaching the zone."
+    },
+    {
+      "term": "Super Bonus",
+      "meaning": "Starts the enhanced free spin round."
+    }
+  ]
+}
