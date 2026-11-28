@@ -37,6 +37,25 @@ Light theme. Homepage: banner, welcome + figures, categories, newest games, What
 Blocks with game data and the `/games/` catalogue come from `scripts/home.mjs`; figures are computed from the guides, never typed.
 Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spindost-Static-backup-before-restructure`.
 
+- The homepage RTP carousel (`rtp.html`) reads each verified guide's `RTP` fact. No live RTP, player counts or winnings.
+
+## Mystery wheel
+- Homepage, beside the RTP block: `scripts/mystery-wheel.mjs`, `src/content/mystery-wheel.json`, `src/css/mystery-wheel.css`, `src/js/mystery-wheel.js`; images in `public/assets/wheel/`.
+- Decoration only. Never add prizes, "claim" wording or reward names: the popup says no prize is awarded.
+- Its popup holds a second download button (owner request), disabled while `apkUrl` is empty.
+
+## Vouchers popup
+- "Sign-In Bonus" opens the second popup there. Its picture of a sign-up screen is not a form: never add inputs that collect phone numbers, passwords or OTPs.
+- "Refer & Earn" opens the fifth popup. Never add commission rates the owner has not supplied.
+- "VIP Level Up Bonus" opens the fourth popup. Benefits depend on recharges, so keep its 18+ and spending lines.
+- "Other Freebies" opens the third popup. Keep its line saying the website's own wheel awards no prize.
+- "Promo Code & Vouchers" opens `src/components/offer-popup.html` (`src/js/offer-popup.js`, images in `public/assets/popup/`). Wording is the owner's; keep the "app still in development" line until the app is released.
+
+## Agent overview
+- `src/sim/` is a simulated dashboard with sample names, for `npm run dev` and `npm run build:demo` (owner's review deploys, noindex). The normal build must never include it, and a demo build refuses `SITE_INDEXABLE=true`.
+- Published figures come only from `src/js/agent-live.js` once `apiUrl` is set in `src/content/agent-overview.json`. `apiUrl` is `/agent-stats.json`: the owner edits `public/agent-stats.json` (total commission, agents, conversion counts, leaderboard with consent and optional `avatar` from `public/assets/agent-avatars/`). Nothing shows unless `verified` is true; otherwise the section reads "Not published yet".
+- Labels are totals ("Total commission", "Invitation leaderboard"); the leaderboard rotates one agent at a time. No source line is shown (owner decision).
+
 ## Game guides
 - One file per game in `src/content/game-pages/<Slug>.json`, served at `/<Slug>` (template: `scripts/game-pages.mjs`).
 - Run `python scripts/check-content.py` after editing content. Search targets are listed in `docs/KEYWORD_MAP.md`.

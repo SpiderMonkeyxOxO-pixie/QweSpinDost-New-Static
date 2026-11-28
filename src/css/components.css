@@ -1,5 +1,8 @@
 /* Header: utility row above the main menu on wide screens, a menu button on small ones. */
-.site-header { position: sticky; top: 0; z-index: 20; background: var(--white); box-shadow: 0 1px 0 var(--line); }
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--green-deep); color: var(--white); }
+.site-header :focus-visible { outline-color: var(--gold); }
+.site-header .brand__name { color: var(--white); }
+.site-header .menu-open { background: transparent; border-color: rgb(255 255 255 / 0.35); color: var(--white); }
 .site-header__bar { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: 0.625rem; min-height: var(--tap); text-decoration: none; }
 .brand__name { font-weight: 700; font-size: 1.375rem; letter-spacing: -0.02em; color: var(--green-deep); }
@@ -21,7 +24,7 @@
   .utility a:not(.button), .site-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); min-width: var(--tap); padding-inline: 0.875rem; text-decoration: none; }
   .utility .button { min-height: var(--tap); }
   .site-nav a { font-weight: 700; }
-  .site-nav a:hover, .site-nav a[aria-current="page"], .utility a:not(.button):hover { color: var(--green); }
+  .site-nav a:hover, .site-nav a[aria-current="page"], .utility a:not(.button):hover { color: var(--gold); }
 }
 
 /* Buttons and links */
@@ -400,8 +403,9 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
 .social ul { display: flex; justify-content: space-around; list-style: none; max-width: 28rem; margin-inline: auto; }
 .social a, .social span { display: grid; place-items: center; width: var(--tap); height: 3rem; }
 .social img { width: 2.25rem; height: 2.25rem; object-fit: contain; }
-.social a { transition: transform 200ms ease-out; }
-.social a:hover { transform: scale(1.12); }
+.social a { transition: transform 250ms cubic-bezier(0.34, 1.8, 0.64, 1); -webkit-tap-highlight-color: transparent; }
+/* Pop-up: the icon springs out of the bar when the cursor points at it. */
+.social a:is(:hover, :focus-visible) { transform: translateY(-14px) scale(1.35); }
 .social a:focus-visible { outline-color: var(--gold); outline-offset: -2px; }
 @media (min-width: 900px) {
   body { padding-bottom: 0; }
@@ -409,6 +413,7 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
   .social ul { flex-direction: column; gap: 0.125rem; }
   .social a, .social span { height: var(--tap); }
   .social img { width: 2.25rem; height: 2.25rem; }
+  .social a:is(:hover, :focus-visible) { transform: translateX(-14px) scale(1.35); }
 }
 
 /* New games carousel: two and a bit cards on phones (so it reads as swipeable), four on desktop. */
@@ -526,3 +531,239 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
 .legal li { margin-bottom: 0.35rem; }
 .legal a { color: var(--green); overflow-wrap: anywhere; }
 .legal__more { margin-top: 2.5rem; }
+
+/* Agent overview. Figures stay pending until the owner supplies sourced data (C-39 to C-42). */
+.overview { padding-block: var(--section); background: var(--green-deep); color: var(--white); }
+.overview :focus-visible { outline-color: var(--gold); }
+.overview h2 { margin-bottom: 2rem; font-size: var(--step-h1); text-align: center; text-transform: uppercase; }
+.overview h2 span { color: var(--gold); }
+.overview__panel { padding: 1.25rem; border: 1px solid rgb(255 255 255 / 0.22); }
+.overview__head { padding-bottom: 1rem; border-bottom: 1px solid rgb(255 255 255 / 0.18); font-size: var(--step-small); text-transform: uppercase; letter-spacing: 0.04em; }
+.overview__stats { display: grid; margin: 0; }
+.overview__stats div { padding-block: 1.25rem; border-bottom: 1px solid rgb(255 255 255 / 0.18); }
+.overview__stats dt { margin-bottom: 0.5rem; color: #ffe29a; font-size: var(--step-small); font-weight: 700; text-transform: uppercase; }
+.overview__stats dd { margin: 0; font-size: var(--step-lead); font-weight: 700; }
+.overview__stats .overview__main dd { font-size: 1.5rem; }
+.overview .pending { color: #cfe3da; }
+.overview__foot { display: grid; justify-items: center; gap: 0.75rem; padding-top: 1.25rem; text-align: center; }
+.overview__foot p { margin: 0; color: #cfe3da; font-size: var(--step-small); }
+.overview__points { display: grid; margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.overview__points li { padding-block: 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.18); }
+.overview__points svg { width: 1.75rem; height: 1.75rem; margin-bottom: 1rem; fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.overview__points h3 { margin-bottom: 0.5rem; font-size: 1.375rem; }
+.overview__points p { margin: 0; color: #cfe3da; }
+@media (min-width: 900px) {
+  .overview__panel { padding: 1.75rem; }
+  .overview__stats { grid-template-columns: 1.6fr 1fr 1.3fr 1fr; margin-block: 1.75rem; }
+  .overview__stats div { padding: 0.5rem 1.25rem; border-bottom: 0; border-left: 1px solid rgb(255 255 255 / 0.18); }
+  .overview__stats div:first-child { padding-left: 0; border-left: 0; }
+  .overview__foot { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgb(255 255 255 / 0.18); }
+  .overview__points { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .overview__points li { padding: 0 2rem; border-top: 0; border-left: 1px solid rgb(255 255 255 / 0.18); }
+  .overview__points li:first-child { padding-left: 0; border-left: 0; }
+}
+
+/* RTP carousel: two rows moving in opposite directions. Without motion each row is a plain sideways scroller. */
+.rtp { padding-block: var(--section); background: var(--green-deep); color: var(--white); }
+.rtp :focus-visible { outline-color: var(--gold); }
+.rtp__head { display: grid; justify-items: center; gap: 1rem; margin-bottom: 2rem; text-align: center; }
+.rtp__head h2 { margin: 0; font-size: var(--step-h1); text-transform: uppercase; }
+.rtp__head h2 span { color: var(--gold); }
+.rtp__head p { max-width: 42rem; margin: 0; color: #cfe3da; }
+.rtp__pause[hidden] { display: none; }
+.rtp__row { overflow-x: auto; padding-block: 0.5rem; scrollbar-width: thin; }
+.rtp__track { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; }
+.rtp-card { flex: none; width: 17rem; padding-right: 0.75rem; }
+.rtp-card[aria-hidden] { display: none; }
+.rtp-card a { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr) auto; grid-template-rows: 1fr auto; align-items: center; gap: 0.75rem; height: 100%; padding: 0.875rem; border: 1px solid var(--gold); border-radius: var(--radius); background: #0a4a38; color: var(--white); text-decoration: none; }
+.rtp-card a:hover { box-shadow: inset 0 0 0 1px var(--gold); }
+.rtp-card img { width: 3.5rem; height: 3.5rem; object-fit: contain; }
+.rtp-card__game { display: grid; line-height: 1.25; overflow-wrap: anywhere; }
+.rtp-card__game > span { color: #cfe3da; font-size: var(--step-small); }
+.rtp-card__figure { display: grid; justify-items: end; color: var(--gold); }
+.rtp-card__figure span { font-size: 0.75rem; }
+.rtp-card__figure b { font-size: 1.375rem; font-variant-numeric: tabular-nums; }
+.rtp-card__figure--range b { max-width: 7ch; font-size: 1rem; line-height: 1.2; text-align: right; }
+.rtp-card__note { grid-column: 1 / -1; align-self: end; padding-top: 0.625rem; border-top: 1px solid rgb(255 255 255 / 0.18); color: #cfe3da; font-size: 0.8125rem; }
+@media (min-width: 900px) { .rtp-card { width: 21rem; } }
+.rtp.is-running .rtp__row { overflow: hidden; }
+.rtp.is-running .rtp-card[aria-hidden] { display: block; }
+.rtp.is-running .rtp__track { animation: rtp-slide calc(var(--count) * 2s) linear infinite; }
+.rtp.is-running .rtp__row:last-child .rtp__track { animation-direction: reverse; }
+.rtp.is-running.is-paused .rtp__track, .rtp.is-running .rtp__row:active .rtp__track { animation-play-state: paused; }
+@media (hover: hover) { .rtp.is-running .rtp__row:hover .rtp__track { animation-play-state: paused; } }
+/* Keyboard users get a still, scrollable row so the focused card stays in view. */
+.rtp.is-running .rtp__row:has(:focus-visible) { overflow-x: auto; }
+.rtp.is-running .rtp__row:has(:focus-visible) .rtp__track { animation: none; }
+.rtp.is-running .rtp__row:has(:focus-visible) .rtp-card[aria-hidden] { display: none; }
+@keyframes rtp-slide { to { transform: translateX(-50%); } }
+
+/* Two slanted green slices. Everything RTP is cut to the first slice; .rtp__other is the empty second one.
+   Phones stack them (RTP on top). Wide screens put them side by side (RTP on the left). */
+.rtp { position: relative; padding-block: 0; background: var(--green); }
+.rtp__inner { padding-block: var(--section) calc(var(--section) + 3rem); background: var(--green-deep); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 4rem), 0 100%); }
+.rtp__other { min-height: 16rem; }
+@media (min-width: 900px) {
+  .rtp__inner { padding-block: var(--section); clip-path: polygon(0 0, 65% 0, 35% 100%, 0 100%); }
+  .rtp__other { position: absolute; top: 0; right: 0; bottom: 0; width: 35%; min-height: 0; }
+  .rtp__head.wrap { justify-items: start; width: 46%; margin-inline: 0 auto; padding-inline: var(--gutter) 0; text-align: left; }
+  .rtp__head p { max-width: 26rem; }
+  /* A still row must end inside the slice, or its last cards could never be scrolled into view. */
+  .rtp:not(.is-running) .rtp__row, .rtp.is-running .rtp__row:has(:focus-visible) { width: 38%; }
+}
+
+/* Artwork for the second slice (sources: Aa-static/Wheel/bg.png and bg-mobile.png). */
+.rtp__inner { position: relative; z-index: 1; }
+/* Phones: the artwork starts under the slant, so no flat strip is left along the cut. */
+.rtp__other { height: calc(min(208vw, 40rem) + 6rem); margin-top: -4rem; background: url("/assets/backgrounds/wheel-bg-mobile.webp") center top / cover no-repeat; }
+@media (min-width: 600px) { .rtp__other { height: calc(min(80vw, 36rem) + 4rem); background-image: url("/assets/backgrounds/wheel-bg-desk.webp"); background-position: center bottom; } }
+@media (min-width: 900px) {
+  /* The box spans from the foot of the slant to the right edge, and is cut along the same line. */
+  .rtp__other { left: 35%; width: auto; height: auto; margin-top: 0; clip-path: polygon(46.154% 0, 100% 0, 100% 100%, 0 100%); background-position: 23% bottom; }
+}
+
+/* Thin white line along the cut. It sits on the artwork side and follows the same points as the slant. */
+.rtp__other { position: relative; }
+.rtp__other::before { content: ""; position: absolute; top: 0; right: 0; left: 0; height: calc(4rem + 2px); background: var(--white); clip-path: polygon(0 4rem, 100% 0, 100% 2px, 0 calc(4rem + 2px)); }
+@media (min-width: 900px) {
+  .rtp__other { position: absolute; }
+  .rtp__other::before { bottom: 0; height: auto; clip-path: polygon(46.154% 0, calc(46.154% + 2px) 0, 2px 100%, 0 100%); }
+}
+
+/* "Promo Code & Vouchers": the whole row opens the popup through its one button. */
+.offers__list li.is-clickable { position: relative; }
+.offers__open { display: inline-flex; align-items: center; gap: 0.375rem; min-height: var(--tap); padding: 0; border: 0; background: none; color: var(--green); font-weight: 700; font-size: var(--step-small); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+.offers__open[hidden] { display: none; }
+.offers__open svg { width: 1.125rem; height: 1.125rem; }
+.offers__open::after { content: ""; position: absolute; inset: 0; }
+.offers__open:focus-visible { outline: 0; }
+.offers__open:focus-visible::after { outline: 3px solid var(--green); outline-offset: 6px; border-radius: 0.5rem; }
+
+/* Vouchers popup. --frame is the size of the board's corners. The board is cut into nine parts, so the
+   gold corners and the painted close button keep their shape at any size; only the middle stretches. */
+.offer-popup { --frame: 3.75rem; width: min(64rem, calc(100% - 0.5rem)); max-width: none; max-height: calc(100dvh - 1rem); padding: 0; border: 0; background: transparent; color: var(--white); overflow: visible; opacity: 0; scale: 0.6; translate: 0 3rem; transition: opacity 240ms ease-out, scale 450ms cubic-bezier(0.34, 1.56, 0.64, 1), translate 450ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+.offer-popup.is-open { opacity: 1; scale: 1; translate: 0 0; }
+.offer-popup::backdrop { background: rgb(2 28 20 / 0.82); backdrop-filter: blur(3px); }
+.offer-popup[open]::backdrop { animation: offer-fade 300ms ease-out; }
+.offer-popup::before { content: ""; position: absolute; z-index: -1; inset: 0; border: var(--frame) solid transparent; border-image: url("/assets/popup/board.webp") 160 160 150 150 fill stretch; }
+/* Sits over the close button painted on the board: its centre is 88px in and 89px down on the 160px corner. */
+.offer-popup__close { position: absolute; z-index: 2; top: calc(var(--frame) * 0.556); right: calc(var(--frame) * 0.55); width: max(var(--tap), calc(var(--frame) * 0.72)); aspect-ratio: 1; translate: 50% -50%; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.offer-popup__close:hover { box-shadow: 0 0 0.75rem rgb(255 226 122 / 0.9); }
+.offer-popup__close:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+.offer-popup__scroll { max-height: calc(100dvh - 1rem); overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0 1.5rem; border-block: solid transparent; border-width: calc(var(--frame) * 1.05) 0 calc(var(--frame) * 0.5); text-align: center; }
+.offer-popup h2 { margin: 0 0 1.25rem; color: var(--gold); font-size: 1.5rem; text-transform: uppercase; }
+.offer-popup__list { display: grid; gap: 1.75rem; margin: 0; padding: 0; list-style: none; }
+.offer-popup__art { position: relative; display: block; max-width: 17rem; margin-inline: auto; isolation: isolate; }
+.offer-popup__art::before { content: ""; position: absolute; z-index: -1; inset: 4%; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 205 70 / 0.5), transparent); }
+.offer-popup__art img { width: 100%; }
+.offer-popup h3 { margin: 0.5rem 0 0.375rem; color: #ffe29a; font-size: 1.1875rem; }
+.offer-popup p { margin: 0 auto; max-width: 34ch; }
+.offer-popup__list p { font-size: 0.9375rem; line-height: 1.55; }
+.offer-popup .offer-popup__terms { max-width: 62ch; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgb(255 226 122 / 0.5); font-size: var(--step-small); }
+.offer-popup .offer-popup__status { max-width: 62ch; margin-top: 0.625rem; padding-bottom: 0.25rem; color: #cfe3da; font-size: 0.8125rem; }
+@media (min-width: 760px) {
+  .offer-popup { --frame: 5.5rem; }
+  .offer-popup__scroll { padding-inline: 2.5rem; border-width: calc(var(--frame) * 0.8) 0 calc(var(--frame) * 0.5); }
+  .offer-popup h2 { font-size: 2rem; }
+  .offer-popup__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+}
+
+/* The reveal: the board pops up, then each voucher springs out in turn and its wording follows. */
+@media (prefers-reduced-motion: no-preference) {
+  .offer-popup.is-open .offer-popup__art { animation: offer-pop 700ms cubic-bezier(0.34, 1.7, 0.5, 1) both; }
+  .offer-popup.is-open .offer-popup__list :is(h3, p), .offer-popup.is-open :is(.offer-popup__terms, .offer-popup__status) { animation: offer-rise 450ms ease-out both; }
+  .offer-popup.is-open .offer-popup__art img { animation: offer-float 3.4s ease-in-out 1.3s 3; }
+  .offer-popup li:nth-child(1) { --wait: 220ms; }
+  .offer-popup li:nth-child(2) { --wait: 400ms; }
+  .offer-popup li:nth-child(3) { --wait: 580ms; }
+  .offer-popup.is-open .offer-popup__art { animation-delay: var(--wait); }
+  .offer-popup.is-open .offer-popup__list :is(h3, p) { animation-delay: calc(var(--wait) + 200ms); }
+  .offer-popup.is-open :is(.offer-popup__terms, .offer-popup__status) { animation-delay: 900ms; }
+}
+@media (prefers-reduced-motion: reduce) { .offer-popup { scale: 1; translate: 0 0; transition: opacity 120ms linear; } }
+@keyframes offer-fade { from { opacity: 0; } }
+@keyframes offer-pop { from { opacity: 0; scale: 0.2; rotate: -10deg; translate: 0 2.5rem; } to { opacity: 1; scale: 1; rotate: 0deg; translate: 0 0; } }
+@keyframes offer-rise { from { opacity: 0; translate: 0 0.75rem; } }
+@keyframes offer-float { 50% { translate: 0 -0.4rem; } }
+
+/* Sign-in bonus: picture and steps, stacked on phones and side by side on wider screens. */
+.offer-popup--signin { width: min(56rem, calc(100% - 0.5rem)); }
+.offer-popup__split { display: grid; gap: 1.25rem; align-items: center; }
+.offer-popup__picture { margin: 0; }
+.offer-popup--signin .offer-popup__art { max-width: 15rem; }
+.offer-popup__picture figcaption { margin-top: 0.5rem; color: #cfe3da; font-size: 0.8125rem; }
+.offer-popup__body { text-align: left; }
+.offer-popup__body h2 { text-align: center; }
+.offer-popup .offer-popup__body > p { max-width: 52ch; font-size: 0.9375rem; line-height: 1.55; }
+.offer-popup__body h3 { margin: 1rem 0 0.5rem; }
+.offer-popup__body :is(ol, ul) { display: grid; gap: 0.375rem; margin: 0; padding-left: 1.25rem; font-size: 0.9375rem; line-height: 1.5; }
+.offer-popup__body li::marker { color: var(--gold); font-weight: 700; }
+.offer-popup .offer-popup__body .offer-popup__terms { margin-top: 1rem; font-size: var(--step-small); }
+.offer-popup .offer-popup__body .offer-popup__status { color: #cfe3da; font-size: 0.8125rem; }
+@media (min-width: 760px) {
+  .offer-popup--signin { --frame: 4.5rem; }
+  .offer-popup__split { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 2rem; }
+  .offer-popup--signin .offer-popup__art { max-width: 18rem; }
+  .offer-popup__body h2, .offer-popup__body > p { text-align: left; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .offer-popup--signin.is-open .offer-popup__art { animation-delay: 220ms; }
+  .offer-popup--signin.is-open .offer-popup__body > *, .offer-popup--signin.is-open figcaption { animation: offer-rise 450ms ease-out 420ms both; }
+}
+@media (min-width: 760px) { .offer-popup .offer-popup__body p { margin-inline: 0; } }
+/* Freebie artwork is square, so it is held a little smaller than the wide vouchers. */
+.offer-popup--freebies .offer-popup__art { max-width: 12.5rem; }
+/* VIP popup */
+.offer-popup--vip .offer-popup__art { max-width: 16rem; }
+.offer-popup__body li strong { color: #ffe29a; }
+.offer-popup .offer-popup__body .offer-popup__after { margin-top: 0.875rem; }
+@media (min-width: 760px) { .offer-popup--vip .offer-popup__art { max-width: 18rem; } }
+
+/* Solid metallic green cards: one soft light from the top fading evenly into deep green. The close, eased
+   stops stop bands from showing. The brightest point stays dark enough for the small text to read. */
+.rtp-card a { background: radial-gradient(150% 120% at 50% 0%, rgb(22 124 86 / 1) 0%, rgb(22 124 86 / 0.92) 12%, rgb(22 124 86 / 0.76) 24%, rgb(22 124 86 / 0.56) 36%, rgb(22 124 86 / 0.36) 48%, rgb(22 124 86 / 0.19) 60%, rgb(22 124 86 / 0.08) 72%, rgb(22 124 86 / 0.02) 84%, rgb(22 124 86 / 0) 100%), linear-gradient(180deg, #0a553b 0%, #095039 25%, #084732 50%, #073e2c 75%, #063727 100%); background-origin: border-box; box-shadow: inset 0 1px 0 rgb(190 255 220 / 0.3), 0 4px 10px rgb(0 15 10 / 0.35); }
+.rtp-card a:hover { box-shadow: inset 0 0 0 1px var(--gold), 0 4px 10px rgb(0 15 10 / 0.35); }
+.rtp-card__figure span { color: #ffe29a; }
+
+/* SPIN in white, DOST in golden yellow, with no border. A neutral shadow lifts the letters off the white
+   background so SPIN can still be seen. */
+.welcome__title svg { display: block; width: min(100%, 34rem); height: auto; margin-inline: auto; overflow: visible; font-size: 100px; stroke: none; filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.6)) drop-shadow(0 2px 2px rgb(0 0 0 / 0.4)) drop-shadow(0 7px 10px rgb(0 0 0 / 0.28)); }
+.welcome__title .welcome__title-face tspan:first-child { fill: var(--white); }
+.welcome__title .welcome__title-face tspan:last-child { fill: var(--gold); }
+@media (min-width: 900px) { .welcome__title svg { width: min(100%, 40rem); } }
+
+/* Verified agent figures (src/js/agent-live.js). */
+.overview__board { height: 3.25rem; margin: 0; padding: 0; overflow: hidden; list-style: none; }
+.overview__board li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 0.75rem; align-items: center; height: 3.25rem; line-height: 1.25; }
+.overview__board li > span:not(.overview__avatar) { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.overview__avatar { grid-row: span 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; overflow: hidden; border-radius: 50%; background: var(--gold); color: var(--green-deep); font-size: 0.875rem; font-weight: 700; }
+.overview__avatar:has(img) { background: none; box-shadow: 0 0 0 0.7px var(--gold); }
+.overview__avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.overview__name { align-self: end; font-size: 1.0625rem; }
+.overview__amount { align-self: start; color: #ffe29a; font-size: 0.9375rem; }
+
+/* Agent overview panel: rounded emerald panel, gold icon badges, feature figure and conversion bar. */
+.overview__panel { border: 1px solid rgb(244 182 50 / 0.45); border-radius: 1.25rem; background: linear-gradient(160deg, #0a5039 0%, #063f2d 45%, #04382a 100%); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 18px 40px rgb(0 15 10 / 0.35); }
+.overview__head { display: flex; align-items: center; gap: 0.625rem; color: var(--gold); }
+.overview__head::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
+.overview__stats dt { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.875rem; }
+.overview__icon { display: grid; flex: none; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid rgb(244 182 50 / 0.6); border-radius: 0.75rem; background: linear-gradient(145deg, rgb(244 182 50 / 0.22), rgb(244 182 50 / 0.06)); color: var(--gold); }
+.overview__icon svg { width: 1.375rem; height: 1.375rem; }
+.overview__stats dd { padding-left: 3.25rem; }
+.overview__stats .overview__main dd { color: var(--gold); font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.125rem); letter-spacing: -0.01em; }
+.overview__stats [data-stat="leaderboard"] { padding-left: 0; }
+/* Conversion bar; drawn only once there is a figure to show. */
+.overview [data-stat="conversion"][style*="--meter"]::after { content: ""; display: block; height: 0.375rem; margin-top: 0.625rem; border-radius: 999px; background: linear-gradient(90deg, var(--gold) var(--meter), rgb(255 255 255 / 0.14) var(--meter)); }
+.overview__foot .button { padding-inline: 1.5rem; }
+@media (min-width: 900px) {
+  .overview__stats { grid-template-columns: 1.35fr 1fr 1.45fr 1fr; }
+  .overview__stats div { padding-inline: 1.5rem; }
+  .overview__stats dd { padding-left: 0; }
+  .overview__stats .overview__main { padding-right: 2rem; }
+}
+/* The agent count matches today's commission in size. */
+.overview__stats [data-stat="agents"] { color: var(--gold); font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.125rem); letter-spacing: -0.01em; }
+/* Figure headings in white. */
+.overview__stats dt { color: var(--white); }
+/* Until real figures arrive, the placeholder stays one modest size in every column. */
+.overview__stats dd .pending { font-size: var(--step-lead); white-space: nowrap; }

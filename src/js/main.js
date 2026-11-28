@@ -1,3 +1,7 @@
+import './mystery-wheel.js';
+import './offer-popup.js';
+import './agent-live.js';
+
 const menu = document.getElementById('menu');
 const opener = document.querySelector('[data-menu-open]');
 
@@ -86,7 +90,7 @@ if (inquiry) {
     event.preventDefault();
     const data = new FormData(inquiry);
     const line = (label, key) => `${label}: ${String(data.get(key) ?? '').trim()}`;
-    const body = [line('Name', 'name'), line('Company', 'company'), line('Email', 'email'), '', String(data.get('message')).trim()].join('\n');
+    const body = [line('Name', 'name'), line('Channel link', 'channel'), line('Email', 'email'), '', String(data.get('message')).trim()].join('\n');
     location.href = `mailto:SpindostOfficialAgent@gmail.com?subject=${encodeURIComponent('Agent inquiry')}&body=${encodeURIComponent(body)}`;
     inquiry.querySelector('[role=status]').textContent = 'Your email app should open now. If it does not, email SpindostOfficialAgent@gmail.com.';
   });
@@ -138,6 +142,19 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
   }, { passive: true });
 
   document.documentElement.classList.add('animate');
+}
+
+// RTP rows move only once this script has put a pause button on the page.
+const rtp = document.querySelector('.rtp');
+if (rtp && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const pause = rtp.querySelector('.rtp__pause');
+  pause.hidden = false;
+  rtp.classList.add('is-running');
+  pause.addEventListener('click', () => {
+    const paused = rtp.classList.toggle('is-paused');
+    pause.setAttribute('aria-label', paused ? 'Play RTP carousel' : 'Pause RTP carousel');
+    pause.querySelector('use').setAttribute('href', paused ? '#i-play' : '#i-pause');
+  });
 }
 
 // New games carousel: native swiping, with arrow buttons on top.

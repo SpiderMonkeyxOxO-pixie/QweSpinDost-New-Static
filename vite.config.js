@@ -18,6 +18,8 @@ writeLegalShells();
 
 // Indexing stays off unless a release build sets SITE_INDEXABLE=true.
 const indexable = process.env.SITE_INDEXABLE === 'true';
+// `npm run build:demo` adds the simulated agent dashboard, for the owner's own review deploys only.
+let demo = false;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const jsonLd = (data) => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
@@ -68,7 +70,7 @@ function head(site, page, isBuild) {
     `<meta name="description" content="${esc(page.description)}">`,
     `<meta name="robots" content="${indexable && (page.sitemap !== false || page.canonical) ? 'index,follow' : 'noindex,nofollow'}">`,
     '<meta name="referrer" content="strict-origin-when-cross-origin">',
-    '<meta name="theme-color" content="#ffffff">',
+    '<meta name="theme-color" content="#04382a">',
     page.path === '/404.html' ? '' : `<link rel="canonical" href="${url}">`,
     '<meta property="og:type" content="website">',
     `<meta property="og:site_name" content="${esc(site.name)}">`,
@@ -87,6 +89,9 @@ function head(site, page, isBuild) {
     '<link rel="stylesheet" href="/src/css/base.css">',
     '<link rel="stylesheet" href="/src/css/layout.css">',
     '<link rel="stylesheet" href="/src/css/components.css">',
+    page.path === '/' ? '<link rel="stylesheet" href="/src/css/mystery-wheel.css">' : '',
+    // The simulated agent dashboard is for local design review. It must never be added to a build.
+    (!isBuild || demo) && page.path === '/' ? '<script type="module" src="/src/sim/agent-simulation.js"></script>' : '',
     jsonLd({ '@context': 'https://schema.org', '@graph': graph }),
   ].filter(Boolean).join('\n    ');
 }
@@ -152,6 +157,9 @@ function spindost() {
     name: 'spindost-pages',
     configResolved(config) {
       isBuild = config.command === 'build';
+      demo = isBuild && config.mode === 'demo';
+      // A demo build is never the public, search-indexed site.
+      if (demo && indexable) throw new Error('npm run build:demo cannot be combined with SITE_INDEXABLE=true.');
       // Game artwork must not reach a public build until its rights are confirmed.
       if (isBuild && indexable && !readGames().rightsConfirmed) {
         throw new Error('Set rightsConfirmed in src/content/games.json only once SpinDost holds rights to the game artwork.');

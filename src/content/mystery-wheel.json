@@ -1,0 +1,16 @@
+{
+  "apkUrl": "",
+  "images": {
+    "wheel": "/assets/wheel/wheel.webp",
+    "stand": "/assets/wheel/stand.webp",
+    "pointer": "/assets/wheel/pointer.webp",
+    "gift": "/assets/wheel/reveal-gift.webp",
+    "gifts": "/assets/wheel/gifts.webp",
+    "title": "/assets/wheel/lucky-wheel-text.webp"
+  },
+  "spinSeconds": 5,
+  "rotations": 5,
+  "segments": 8,
+  "startAngle": 22.5,
+  "popupMs": 320
+}

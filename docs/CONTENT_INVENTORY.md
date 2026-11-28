@@ -28,6 +28,10 @@ Search the code for `data-content="C-xx"` to find each slot. Replace the whole `
 | C-34 | Author and publication date | `pages/blog/sample-article/index.html` |
 | C-35 | Opening paragraph | `pages/blog/sample-article/index.html` |
 | C-38 | Offer terms, eligibility and dates for each item under What We Offer, including any bonus amounts | `src/components/features.html` |
+| C-39 | Agent commission figure: only real, sourced data with its date | `src/components/agent-overview.html` |
+| C-40 | Number of agents: only real, sourced data with its date | `src/components/agent-overview.html` |
+| C-41 | Invitation leaderboard: only real results, with each agent’s consent to be shown | `src/components/agent-overview.html` |
+| C-42 | Conversion rate: only real, sourced data with its definition and date | `src/components/agent-overview.html` |
 
 Footer company description added from owner text on 2026-11-28. Owner to confirm: company legal name (the owner text says "Yono Tech Co.Ltd. Inc."; spindost.com says "SPIN DOST Tech Co.Ltd. Inc.") and the 2017 launch.
 

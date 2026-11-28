@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { readGamePages } from './game-pages.mjs';
 import { renderFaqs } from './about.mjs';
+import { mysteryWheel } from './mystery-wheel.mjs';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const icon = (g) => `/assets/games/${esc(g.slug.toLowerCase())}.webp`;
@@ -84,6 +85,28 @@ function catalogue() {
 ${shown.map(([id, name, games]) => `<section class="wrap catalogue" id="${id}" aria-labelledby="${id}-title"><h2 id="${id}-title">${name}</h2><ul class="cards">${games.map(card).join('')}</ul></section>`).join('\n')}`;
 }
 
+// RTP carousel: figures are read from each verified guide's facts, never typed here. Guides without a
+// percentage are left out. Order follows the guides, not the size of the figure.
+function rtpRows() {
+  const items = verified().flatMap((g) => {
+    const [label, value] = (g.facts ?? []).find(([key]) => /^RTP\b/.test(key)) ?? [];
+    const match = value?.match(/^\d+(?:\.\d+)?%(?: (?:to|or) \d+(?:\.\d+)?%)?/);
+    if (!match) return [];
+    const note = [label.match(/\((.*)\)/)?.[1], value.slice(match[0].length).replace(/^[,;]\s*/, '').trim()].filter(Boolean).join(' · ');
+    return [{ g, figure: match[0], note: note || 'listed in guide sources' }];
+  });
+  const item = ({ g, figure, note }, copy) => `<li class="rtp-card"${copy ? ' aria-hidden="true"' : ''}><a href="/${esc(g.slug)}"${copy ? ' tabindex="-1"' : ''}>
+    <img src="/assets/games/thumb/${esc(g.slug.toLowerCase())}.webp" width="176" height="176" alt="" loading="lazy" decoding="async">
+    <span class="rtp-card__game"><strong>${esc(g.name)}</strong><span>${esc(g.provider.replace(/\s*\(.*\)/, ''))}</span></span>
+    <span class="rtp-card__figure${figure.includes(' ') ? ' rtp-card__figure--range' : ''}"><span>RTP </span><b>${esc(figure)}</b></span>
+    <span class="rtp-card__note">${esc(note)}</span>
+  </a></li>`;
+  const half = Math.ceil(items.length / 2);
+  // Each row is written twice so the loop has no gap; the copy is hidden from keyboards and screen readers.
+  return [items.slice(0, half), items.slice(half)].map((row, i) =>
+    `<div class="rtp__row" style="--count:${row.length}"><ul class="rtp__track" aria-label="Published RTP, row ${i + 1}">${row.map((x) => item(x, false)).join('')}${row.map((x) => item(x, true)).join('')}</ul></div>`).join('\n');
+}
+
 // Social bar. An icon becomes a link once its https address is filled in src/content/social.json.
 function social() {
   const items = JSON.parse(readFileSync(new URL('../src/content/social.json', import.meta.url), 'utf8')).map((s) => {
@@ -111,6 +134,8 @@ export const renderBlocks = (html) => renderFaqs(html)
   .replace('<!-- slides -->', () => slides())
   .replace('<!-- hero-content -->', () => heroContent())
   .replace('<!-- stats -->', () => stats())
+  .replace('<!-- mystery-wheel -->', () => mysteryWheel())
+  .replace('<!-- rtp-rows -->', () => rtpRows())
   .replace('<!-- categories -->', () => categoryTiles())
   .replace('<!-- catalogue -->', () => catalogue());
 

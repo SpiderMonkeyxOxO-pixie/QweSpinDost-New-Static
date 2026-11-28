@@ -1,0 +1,186 @@
+/* Mystery wheel. Positions are percentages of the wheel's width, so the whole assembly scales together.
+   Layer order, back to front: aura, stand, wheel, rim and segment light, pointer, spin button, particles. */
+.mystery-wheel {
+  --mystery-wheel-size: min(88%, 26rem);
+  --mystery-wheel-stand-width: 86%;
+  --mystery-wheel-stand-left: 7%;
+  --mystery-wheel-stand-top: 72%;      /* of the stage height */
+  --mystery-wheel-pointer-width: 18.5%;
+  --mystery-wheel-pointer-top: 3.1%;    /* of the stage height */
+  --mystery-wheel-pointer-shift: 0%;   /* nudge left or right of 12 o'clock */
+  --mystery-wheel-gifts-width: 112%;
+  --mystery-wheel-gifts-bottom: -1%;   /* of the stage height */
+  --mystery-wheel-disc-top: 4.8%;      /* 6% of the width */
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.mystery-wheel__stage { position: relative; width: var(--mystery-wheel-size); aspect-ratio: 1 / 1.25; container-type: inline-size; }
+.mystery-wheel__stage > * { position: absolute; }
+
+.mystery-wheel__aura { top: 0; left: -8%; width: 116%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgb(168 62 255 / 0.65) 30%, rgb(122 36 220 / 0.3) 52%, transparent 70%); pointer-events: none; transition: opacity 500ms ease-out; }
+.mystery-wheel__aura::after { content: ""; position: absolute; inset: 12%; border-radius: 50%; background: radial-gradient(circle, rgb(255 205 70 / 0.9) 40%, transparent 70%); opacity: 0; transition: opacity 500ms ease-out; }
+
+.mystery-wheel__stand { z-index: 1; top: var(--mystery-wheel-stand-top); left: var(--mystery-wheel-stand-left); width: var(--mystery-wheel-stand-width); max-width: none; filter: drop-shadow(0 0.5rem 0.4rem rgb(0 20 14 / 0.45)); }
+/* Contact shadow under the pedestal. */
+.mystery-wheel__stage::before { content: ""; position: absolute; left: 8%; right: 8%; bottom: 2%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 15 10 / 0.7), transparent); }
+
+.mystery-wheel__disc { z-index: 2; top: var(--mystery-wheel-disc-top); left: 0; width: 100%; aspect-ratio: 1; }
+.mystery-wheel__disc > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The circle matches the wheel's outer edge inside the picture and trims its rough fringe. */
+.mystery-wheel__wheel { clip-path: circle(48.7% at 49.7% 49.8%); transform-origin: 49.7% 49.8%; transform: rotate(var(--mystery-wheel-start)); }
+.mystery-wheel__art { display: block; width: 100%; height: 100%; }
+.mystery-wheel__lights { position: absolute; inset: 0; width: 100%; height: 100%; stroke: none; }
+.mystery-wheel__light-off { fill: #17206b; opacity: 0; }
+.mystery-wheel__light-on { opacity: 0; }
+.mystery-wheel__light-halo { fill: rgb(70 140 255 / 0.55); }
+.mystery-wheel__light-core { fill: #e6f6ff; stroke: #4d9bff; stroke-width: 5; }
+/* One blink a second, well under the three-flashes-a-second safety limit. Still under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .mystery-wheel__light-on { animation: mystery-wheel-light-on 1s ease-in-out infinite; }
+  .mystery-wheel__light-off { animation: mystery-wheel-light-off 1s ease-in-out infinite; }
+  .mystery-wheel__light--b > *, .mystery-wheel__light--b .mystery-wheel__light-on { animation-delay: -0.5s; }
+}
+@keyframes mystery-wheel-light-on { 0%, 40% { opacity: 1; } 55%, 90% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes mystery-wheel-light-off { 0%, 40% { opacity: 0; } 55%, 90% { opacity: 0.88; } 100% { opacity: 0; } }
+.mystery-wheel__rim { border-radius: 50%; margin: 1%; width: 98%; height: 98%; box-shadow: inset 0 0 0.75rem rgb(255 255 255 / 0.55), 0 0 1rem rgb(190 150 255 / 0.45), 0 0.6rem 1.25rem rgb(0 20 14 / 0.4); pointer-events: none; }
+/* The wedge at 12 o'clock, lit once when the wheel stops. */
+.mystery-wheel__segment { background: conic-gradient(from -22.5deg at 49.7% 49.8%, rgb(255 232 120 / 0.55) 45deg, transparent 0); clip-path: circle(43% at 49.7% 49.8%); mix-blend-mode: screen; opacity: 0; pointer-events: none; }
+
+.mystery-wheel__pointer { z-index: 3; top: var(--mystery-wheel-pointer-top); left: calc(49.7% - var(--mystery-wheel-pointer-width) / 2 + var(--mystery-wheel-pointer-shift)); width: var(--mystery-wheel-pointer-width); transform-origin: 50% 22%; filter: drop-shadow(0 0.25rem 0.2rem rgb(20 0 50 / 0.45)); pointer-events: none; }
+
+/* Gift boxes on the floor, in front of the stand and the foot of the wheel. They never take taps. */
+.mystery-wheel__gifts img { width: 100%; }
+.mystery-wheel__gifts { z-index: 3; bottom: var(--mystery-wheel-gifts-bottom); left: calc(50% - var(--mystery-wheel-gifts-width) / 2); width: var(--mystery-wheel-gifts-width); max-width: none; pointer-events: none; }
+
+/* Invisible button over the green hub (29.5% of the wheel). It does not rotate. */
+.mystery-wheel__spin { z-index: 4; top: calc(var(--mystery-wheel-disc-top) + 35.1cqw); left: 35.1%; width: 29.2%; min-width: var(--tap); aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: radial-gradient(circle at 38% 30%, rgb(255 255 255 / 0.28), transparent 45%); box-shadow: 0 0 1.25rem rgb(110 255 150 / 0.55); cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.mystery-wheel__spin:disabled { cursor: default; }
+.mystery-wheel__spin:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (hover: hover) { .mystery-wheel__spin:hover:not([aria-disabled="true"]) { box-shadow: 0 0 1.75rem rgb(150 255 180 / 0.9); } }
+.mystery-wheel__spin:active:not([aria-disabled="true"]) { background-color: rgb(0 40 20 / 0.18); }
+.mystery-wheel__spin[aria-disabled="true"] { cursor: default; }
+
+.mystery-wheel__particles { z-index: 5; inset: 0; pointer-events: none; }
+.mystery-wheel__particles i { position: absolute; left: 50%; top: 40%; width: 0.5rem; height: 0.5rem; background: radial-gradient(circle, #fff 0 20%, var(--gold) 55%); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: mystery-wheel-burst 900ms ease-out forwards; }
+@keyframes mystery-wheel-burst { from { opacity: 1; translate: -50% -50%; } to { opacity: 0; translate: calc(var(--x) - 50%) calc(var(--y) - 50%); scale: 0.5; } }
+
+.mystery-wheel__bar { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.5rem 0.75rem 0; }
+.mystery-wheel__effects { display: grid; flex: none; place-items: center; width: var(--tap); height: var(--tap); padding: 0; border: 1px solid var(--gold); border-radius: 50%; background: rgb(4 40 30 / 0.82); color: var(--white); cursor: pointer; }
+.mystery-wheel__effects[hidden] { display: none; }
+.mystery-wheel__effects svg { width: 1.25rem; height: 1.25rem; }
+.mystery-wheel__effects:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.mystery-wheel__note { margin: 0; padding: 0.35rem 0.875rem; border-radius: 999px; background: rgb(4 40 30 / 0.82); color: var(--white); font-size: var(--step-small); text-align: center; }
+
+.mystery-wheel:is([data-state="revealing"], [data-state="completed"], [data-state="downloading"]) .mystery-wheel__aura::after { opacity: 0.75; }
+.mystery-wheel[data-state="revealing"] .mystery-wheel__segment { animation: mystery-wheel-segment 900ms ease-in-out; }
+@keyframes mystery-wheel-segment { 35%, 70% { opacity: 1; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mystery-wheel[data-state="idle"] .mystery-wheel__rim { animation: mystery-wheel-breathe 4s ease-in-out infinite; }
+}
+@keyframes mystery-wheel-breathe { 50% { opacity: 0.45; } }
+.mystery-wheel.is-offscreen * { animation-play-state: paused !important; }
+
+/* Where the wheel sits inside the second slice (.rtp__other). */
+.rtp__other { --mystery-wheel-bg-mobile: url("/assets/backgrounds/wheel-bg-mobile.webp"); --mystery-wheel-bg-desk: url("/assets/backgrounds/wheel-bg-desk.webp"); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 2.5rem; background-image: var(--mystery-wheel-bg-mobile); }
+@media (min-width: 600px) { .rtp__other { align-items: center; height: 42rem; padding: 4rem 0 0; background-image: var(--mystery-wheel-bg-desk); } }
+@media (min-width: 900px) {
+  /* Clear of the slant on the left and the social bar on the right. */
+  .rtp__other { justify-content: flex-end; height: auto; padding: 0; }
+  .rtp__other .mystery-wheel { --mystery-wheel-gifts-width: 105%; --mystery-wheel-size: min(100%, 32rem); width: calc(64% - 4.5rem); margin-right: 4.5rem; }
+}
+
+/* Popup */
+/* The board (public/assets/popup/wheel-board.webp) is cut into nine parts, so its gold corners and painted
+   close button keep their shape and only the middle stretches. --frame is the size of a corner. */
+.mystery-wheel-popup { --frame: 4.25rem; width: min(25rem, calc(100% - 0.75rem)); max-width: none; max-height: calc(100dvh - 1rem); padding: 0; border: 0; background: transparent; color: var(--white); overflow: visible; opacity: 0; scale: 0.9; transition: opacity var(--mystery-wheel-popup-time) ease-out, scale var(--mystery-wheel-popup-time) cubic-bezier(0.22, 1, 0.36, 1); }
+.mystery-wheel-popup::before { content: ""; position: absolute; z-index: -1; inset: 0; border: var(--frame) solid transparent; border-image: url("/assets/popup/wheel-board.webp") 170 fill / 1 / 0 stretch; }
+.mystery-wheel-popup.is-open { opacity: 1; scale: 1; }
+.mystery-wheel-popup::backdrop { background: rgb(2 28 20 / 0.82); backdrop-filter: blur(3px); }
+.mystery-wheel-popup[open]::backdrop { animation: mystery-wheel-fade var(--mystery-wheel-popup-time) ease-out; }
+@keyframes mystery-wheel-fade { from { opacity: 0; } }
+.mystery-wheel-popup__panel { display: grid; justify-items: center; gap: 0.625rem; max-height: calc(100dvh - 1rem); overflow: hidden auto; overscroll-behavior: contain; padding: 0 1.5rem; border: solid transparent; border-width: 2.25rem 0 1.5rem; text-align: center; }
+.mystery-wheel-popup h2 { margin: 0; padding-inline: 2.5rem; color: var(--gold); font-size: 1.75rem; text-transform: uppercase; }
+/* Invisible button over the painted one: its centre is 81 across and 61 down on the 170px corner. */
+.mystery-wheel-popup__close { position: absolute; z-index: 3; top: calc(var(--frame) * 0.359); right: calc(var(--frame) * 0.476); width: max(var(--tap), calc(var(--frame) * 0.69)); aspect-ratio: 1; translate: 50% -50%; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.mystery-wheel-popup__close:hover { box-shadow: 0 0 0.75rem rgb(255 226 122 / 0.9); }
+.mystery-wheel-popup :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.mystery-wheel-popup__art { position: relative; display: grid; place-items: center; width: min(100%, 15rem); isolation: isolate; }
+.mystery-wheel-popup__art::before { content: ""; position: absolute; z-index: -1; inset: -6%; border-radius: 50%; background: radial-gradient(circle, rgb(255 207 77 / 0.6), rgb(165 55 240 / 0.45) 45%, transparent 70%); }
+.mystery-wheel-popup__rays { position: absolute; z-index: -1; inset: -12%; border-radius: 50%; background: repeating-conic-gradient(rgb(255 224 130 / 0.22) 0 9deg, transparent 9deg 30deg); mask: radial-gradient(closest-side, #000 30%, transparent 100%); }
+.mystery-wheel-popup__float { position: relative; width: 100%; }
+.mystery-wheel-popup__float img { width: 100%; }
+/* The shimmer is masked by the picture's own outline, so the PNG itself is untouched. */
+.mystery-wheel-popup__shimmer { position: absolute; inset: 0; background: linear-gradient(105deg, transparent 40%, rgb(255 255 255 / 0.55) 50%, transparent 60%) 150% 0 / 250% 100% no-repeat; mask: var(--mystery-wheel-gift) center / 100% 100% no-repeat; opacity: 0; pointer-events: none; }
+.mystery-wheel-popup__sparkles i { position: absolute; width: 0.625rem; height: 0.625rem; background: radial-gradient(circle, #fff 0 20%, var(--gold) 55%); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+.mystery-wheel-popup__sparkles i:nth-child(1) { left: 6%; top: 22%; }
+.mystery-wheel-popup__sparkles i:nth-child(2) { left: 88%; top: 14%; animation-delay: -0.6s; }
+.mystery-wheel-popup__sparkles i:nth-child(3) { left: 14%; top: 68%; animation-delay: -1.2s; }
+.mystery-wheel-popup__sparkles i:nth-child(4) { left: 90%; top: 58%; animation-delay: -1.8s; }
+.mystery-wheel-popup__sparkles i:nth-child(5) { left: 2%; top: 46%; animation-delay: -2.1s; }
+.mystery-wheel-popup__sparkles i:nth-child(6) { left: 80%; top: 86%; animation-delay: -0.9s; }
+
+.mystery-wheel-popup p { margin: 0; }
+.mystery-wheel-popup__text { font-size: var(--step-lead); font-weight: 700; }
+.mystery-wheel-popup .button.mystery-wheel-popup__download { gap: 0.5rem; width: 100%; background: linear-gradient(180deg, #12b85d, #008a40); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), 0 0.375rem 0.75rem rgb(0 20 14 / 0.4); }
+.mystery-wheel-popup__download svg { width: 1.5rem; height: 1.5rem; }
+.mystery-wheel-popup .button.mystery-wheel-popup__download[aria-disabled="true"] { opacity: 0.6; }
+.mystery-wheel-popup__state { font-size: var(--step-small); }
+.mystery-wheel-popup__small { color: #cfe3da; font-size: 0.8125rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mystery-wheel-popup[open] .mystery-wheel-popup__float { animation: mystery-wheel-float 3.2s ease-in-out infinite; }
+  .mystery-wheel-popup[open] .mystery-wheel-popup__rays { animation: mystery-wheel-turn 24s linear infinite; }
+  .mystery-wheel-popup[open] .mystery-wheel-popup__shimmer { animation: mystery-wheel-shimmer 1.4s ease-in-out 500ms 2; }
+  .mystery-wheel-popup[open] .mystery-wheel-popup__sparkles i { animation-name: mystery-wheel-twinkle; animation-duration: 2.4s; animation-iteration-count: infinite; }
+}
+@media (prefers-reduced-motion: reduce) { .mystery-wheel-popup { scale: 1; transition: opacity 120ms linear; } }
+@keyframes mystery-wheel-float { 50% { translate: 0 -0.5rem; } }
+@keyframes mystery-wheel-turn { to { rotate: 1turn; } }
+@keyframes mystery-wheel-shimmer { from { opacity: 1; background-position: 150% 0; } to { opacity: 1; background-position: -50% 0; } }
+@keyframes mystery-wheel-twinkle { 0%, 100% { opacity: 0.2; scale: 0.5; } 50% { opacity: 1; scale: 1.1; translate: 0 -0.375rem; } }
+
+/* Moving stage lights behind the wheel. Four beams hang from the top and sweep at their own pace;
+   only transform is animated. The wheel stays above them and the slant line above everything. */
+.mystery-wheel { z-index: 1; }
+.rtp__other::before { z-index: 2; }
+.mystery-wheel-spotlights { position: absolute; z-index: 0; inset: 0; overflow: hidden; mix-blend-mode: screen; pointer-events: none; }
+.mystery-wheel-spotlights span { position: absolute; top: -4%; left: var(--x); width: 34%; height: 90%; margin-left: -17%; filter: blur(7px); transform-origin: 50% 0; rotate: var(--from); }
+.mystery-wheel-spotlights i { display: block; width: 100%; height: 100%; background: linear-gradient(rgb(var(--beam) / 0.8), rgb(var(--beam) / 0.28) 55%, transparent 92%); clip-path: polygon(46% 0, 54% 0, 100% 100%, 0 100%); }
+.mystery-wheel-spotlights span:nth-child(1) { --x: 14%; --from: -6deg; --to: -38deg; --beam: 170 255 225; --time: 4.2s; }
+.mystery-wheel-spotlights span:nth-child(2) { --x: 38%; --from: 20deg; --to: -16deg; --beam: 210 170 255; --time: 5.6s; }
+.mystery-wheel-spotlights span:nth-child(3) { --x: 64%; --from: -20deg; --to: 16deg; --beam: 255 224 140; --time: 4.9s; }
+.mystery-wheel-spotlights span:nth-child(4) { --x: 88%; --from: 6deg; --to: 38deg; --beam: 170 255 225; --time: 3.8s; }
+
+/* Glitter on the gift boxes. */
+.mystery-wheel__glitter { position: absolute; inset: 0; }
+.mystery-wheel__glitter i { position: absolute; width: var(--s); height: var(--s); translate: -50% -50%; background: radial-gradient(circle, #fff 0 22%, #ffe27a 48%, #f4b632 100%); clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mystery-wheel-spotlights span { animation: mystery-wheel-sweep var(--time) ease-in-out infinite alternate; }
+  .mystery-wheel__glitter i { animation: mystery-wheel-glitter var(--t) ease-in-out var(--d) infinite; }
+}
+@keyframes mystery-wheel-sweep { to { rotate: var(--to); } }
+@keyframes mystery-wheel-glitter { 0%, 100% { opacity: 0; scale: 0.2; rotate: 0deg; } 50% { opacity: 1; scale: 1.25; rotate: 45deg; } }
+
+/* Everything rests when off screen or when the visitor presses pause. */
+.rtp__other:has(.is-offscreen) .mystery-wheel-spotlights span, .rtp__other:has(.is-still) .mystery-wheel-spotlights span, .mystery-wheel.is-still :is(.mystery-wheel__glitter i, .mystery-wheel__lights *, .mystery-wheel__rim) { animation-play-state: paused !important; }
+
+/* No download yet: full-strength gold border. A muted fill, not fading, shows the button is inactive. */
+.mystery-wheel-popup .button.mystery-wheel-popup__download:disabled { opacity: 1; border: 2px solid var(--gold); background: #355e4f; box-shadow: none; }
+
+/* "Lucky Wheel" artwork. Its arrow points down and left, towards the wheel.
+   Phones and tablets: above the wheel. Wide screens: the top right corner of the slice. */
+.mystery-wheel-title { position: absolute; z-index: 2; top: 3.75rem; left: 50%; width: min(66%, 18rem); translate: -50% 0; filter: drop-shadow(0 0.4rem 0.4rem rgb(0 20 14 / 0.45)); pointer-events: none; }
+@media (min-width: 600px) and (max-width: 899px) { .rtp__other { height: 52rem; padding-top: 12rem; } }
+@media (min-width: 900px) { .mystery-wheel-title { top: 0.25rem; right: 0.5rem; left: auto; width: clamp(11rem, 18vw, 18rem); translate: none; } }
+
+/* While the wheel turns, the blinking lights and stage beams hold still. Redrawing them would make the
+   spin stutter; the wheel's own painted lights stay visible. */
+.mystery-wheel:is([data-state="spinning"], [data-state="settling"]) .mystery-wheel__lights { display: none; }
+.rtp__other:has(.mystery-wheel:is([data-state="spinning"], [data-state="settling"])) .mystery-wheel-spotlights span, .mystery-wheel:is([data-state="spinning"], [data-state="settling"]) .mystery-wheel__glitter i { animation-play-state: paused; }

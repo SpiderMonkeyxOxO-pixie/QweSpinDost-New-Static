@@ -1,0 +1,13 @@
+{
+  "_note": "Which photos in src/sim/avatars/ each first name in agents-sample.xml uses. A name in neither list keeps its initials badge. Edit freely.",
+  "groups": [
+    {
+      "photos": [1, 2, 3, 4, 5],
+      "names": ["Ananya", "Anika", "Anjali", "Divya", "Diya", "Isha", "Kavya", "Meera", "Neha", "Nisha", "Pooja", "Priya", "Ritu", "Simran", "Swati", "Tanvi"]
+    },
+    {
+      "photos": [6, 7, 8, 9],
+      "names": ["Aarav", "Abhishek", "Aditya", "Akash", "Arjun", "Deepak", "Dev", "Harsh", "Ishaan", "Kabir", "Karan", "Manish", "Mohit", "Nikhil", "Pranav", "Rahul", "Rajesh", "Ravi", "Rohan", "Rohit", "Sai", "Siddharth", "Suresh", "Varun", "Vihaan", "Vikram", "Yash"]
+    }
+  ]
+}

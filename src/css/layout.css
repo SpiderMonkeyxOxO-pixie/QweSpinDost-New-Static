@@ -9,3 +9,15 @@ main { overflow-x: clip; }
 @media (min-width: 900px) {
   .welcome { grid-template-columns: 2fr 3fr; gap: 4rem; }
 }
+
+/* Big SPIN DOST title: above the artwork on phones, top of the right column on wide screens. */
+.welcome__title { position: relative; z-index: 2; margin: 0; text-align: center; }
+@media (min-width: 900px) {
+  .welcome { grid-template-rows: auto 1fr; row-gap: 2.5rem; align-items: start; }
+  .welcome__art { grid-area: 1 / 1 / 3 / 2; align-self: center; }
+  .welcome__title { grid-area: 1 / 2; align-self: end; margin-top: 1rem; }
+  .welcome > div:not(.welcome__art) { grid-area: 2 / 2; }
+}
+/* The wording and button sit centred under the SPIN DOST title. */
+.welcome > div:not(.welcome__art) { text-align: center; }
+.welcome > div:not(.welcome__art) p { margin-inline: auto; }

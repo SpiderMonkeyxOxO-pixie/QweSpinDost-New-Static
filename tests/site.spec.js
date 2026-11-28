@@ -341,3 +341,235 @@ test('policy pages are linked from the footer and the privacy claim holds: no co
   expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
 });
 
+
+test('RTP carousel shows only guide figures, moves, and stops when paused', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  expect(await page.locator('.rtp-card:not([aria-hidden])').count()).toBeGreaterThan(0);
+  await expect(page.locator('.rtp-card', { hasText: 'Super Ace Deluxe' })).toHaveCount(0);
+  await expect(page.locator('.rtp')).toContainText('not live');
+  const track = page.locator('.rtp__track').first();
+  await expect(track).toHaveCSS('animation-name', 'rtp-slide');
+  await expect(track).toHaveCSS('animation-play-state', 'running');
+  await page.getByRole('button', { name: 'Pause RTP carousel' }).click();
+  await page.mouse.move(0, 0);
+  await expect(track).toHaveCSS('animation-play-state', 'paused');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await expect(track).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('.rtp-card[aria-hidden]').first()).toBeHidden();
+});
+
+test('mystery wheel stops on a segment, promises no prize, downloads nothing and gives focus back', async ({ page }) => {
+  test.setTimeout(60000);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  const errors = [];
+  let downloads = 0;
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('download', () => { downloads += 1; });
+  await page.goto('/');
+  const wheel = page.locator('.mystery-wheel');
+  const spin = wheel.locator('.mystery-wheel__spin');
+  const popup = page.locator('.mystery-wheel-popup');
+  await spin.focus();
+  await page.keyboard.press('Enter');
+  await expect(wheel).toHaveAttribute('data-state', 'spinning');
+  await spin.dispatchEvent('click');
+  await expect(popup).toBeVisible({ timeout: 10000 });
+  // The final angle is the centre of a 45 degree segment.
+  const turned = await page.locator('.mystery-wheel__wheel').evaluate((el) => parseFloat(el.style.transform.slice(7)));
+  expect(turned % 45).toBeCloseTo(22.5, 5);
+  expect(turned).toBeGreaterThanOrEqual(22.5 + 5 * 360 - 1);
+  await expect(popup).toContainText('No prize is awarded by this wheel');
+  await expect(popup).not.toContainText(/claim|mystery gift|you won|reward/i);
+  await expect(popup.getByRole('button', { name: 'Download Android APK' })).toBeDisabled();
+  await page.keyboard.press('Escape');
+  await expect(popup).toBeHidden();
+  await expect(wheel).toHaveAttribute('data-state', 'idle');
+  await expect(spin).toBeFocused();
+  await expect(page.locator('.mystery-wheel__particles i')).toHaveCount(0);
+  expect(downloads).toBe(0);
+  expect(errors).toEqual([]);
+});
+
+test('mystery wheel skips the spin under reduced motion and its close button works', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('.mystery-wheel__spin').focus();
+  await page.keyboard.press('Space');
+  const popup = page.locator('.mystery-wheel-popup');
+  await expect(popup).toBeVisible({ timeout: 2000 });
+  await popup.getByRole('button', { name: 'Close' }).click();
+  await expect(popup).toBeHidden();
+  await expect(page.locator('.mystery-wheel')).toHaveAttribute('data-state', 'idle');
+});
+
+test('stage lights and gift glitter move, pause together and stay still under reduced motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  const beam = page.locator('.mystery-wheel-spotlights span').first();
+  const star = page.locator('.mystery-wheel__glitter i').first();
+  await page.locator('.mystery-wheel').scrollIntoViewIfNeeded();
+  await expect(beam).toHaveCSS('animation-name', 'mystery-wheel-sweep');
+  await expect(star).toHaveCSS('animation-name', 'mystery-wheel-glitter');
+  await expect(beam).toHaveCSS('animation-play-state', 'running');
+  await page.getByRole('button', { name: 'Pause wheel lights and glitter' }).click();
+  await expect(beam).toHaveCSS('animation-play-state', 'paused');
+  await expect(star).toHaveCSS('animation-play-state', 'paused');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await expect(beam).toHaveCSS('animation-name', 'none');
+  await expect(star).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('.mystery-wheel__effects')).toBeHidden();
+});
+
+test('promo code row opens the vouchers popup, which says the app is not out yet and gives focus back', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  const errors = [];
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const popup = page.locator('#voucher-popup');
+    await expect(popup).toBeHidden();
+    // Clicking the row's heading works, not only the button.
+    const heading = page.locator('.offers h3', { hasText: 'Promo Code' });
+    await heading.scrollIntoViewIfNeeded();
+    await expect(page.locator('.offers li.is-clickable')).toHaveCount(5);
+    const box = await heading.boundingBox();
+    await page.mouse.click(box.x + 10, box.y + box.height / 2);
+    await expect(popup).toBeVisible();
+    await expect(popup.locator('.offer-popup__list h3')).toHaveText(['Free Game Voucher', 'Deposit Voucher', 'Promo Code']);
+    await expect(popup).toContainText('subject to availability, eligibility');
+    await expect(popup).toContainText('still in development');
+    await expect(popup.locator('.offer-popup__art').last()).toHaveCSS('opacity', '1');
+    const close = popup.getByRole('button', { name: 'Close' });
+    const target = await close.boundingBox();
+    expect(target.width).toBeGreaterThanOrEqual(44);
+    expect(target.x).toBeGreaterThanOrEqual(0);
+    expect(target.x + target.width).toBeLessThanOrEqual(width);
+    await close.click();
+    await expect(popup).toBeHidden();
+    await expect(page.getByRole('button', { name: 'View vouchers' })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(popup).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(popup).toBeHidden();
+  }
+  expect(errors).toEqual([]);
+});
+
+test('sign-in bonus popup shows the steps, has no inputs and gives focus back', async ({ page }) => {
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const opener = page.getByRole('button', { name: 'View details of the Sign-In Bonus' });
+    await opener.click();
+    const popup = page.locator('#signin-popup');
+    await expect(popup).toBeVisible();
+    await expect(popup.locator('ol li')).toHaveCount(5);
+    await expect(popup).toContainText('Terms and conditions apply.');
+    await expect(popup).toContainText('never asks for your password or OTP');
+    await expect(popup.locator('input, form, select, textarea')).toHaveCount(0);
+    await expect(page.locator('dialog[open]')).toHaveCount(1);
+    await popup.getByRole('button', { name: 'Close' }).click();
+    await expect(popup).toBeHidden();
+    await expect(opener).toBeFocused();
+  }
+});
+
+test('other freebies popup shows three rewards and says the website wheel awards nothing', async ({ page }) => {
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const opener = page.getByRole('button', { name: 'View freebies' });
+    await opener.click();
+    const popup = page.locator('#freebies-popup');
+    await expect(popup).toBeVisible();
+    await expect(popup.locator('.offer-popup__list h3')).toHaveText(['Mystery Bonus', 'Lucky Gullak', 'Lucky Wheel']);
+    await expect(popup).toContainText('subject to availability, eligibility');
+    await expect(popup).toContainText('still in development');
+    await expect(popup).toContainText('awards no prize');
+    for (const img of await popup.locator('img').all()) {
+      await img.scrollIntoViewIfNeeded();
+      await expect.poll(() => img.evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
+    }
+    await expect(page.locator('dialog[open]')).toHaveCount(1);
+    await popup.getByRole('button', { name: 'Close' }).click();
+    await expect(popup).toBeHidden();
+    await expect(opener).toBeFocused();
+  }
+});
+
+test('VIP popup lists the three benefits, with age and spending lines, and gives focus back', async ({ page }) => {
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const opener = page.getByRole('button', { name: 'View benefits of VIP levels' });
+    await opener.click();
+    const popup = page.locator('#vip-popup');
+    await expect(popup).toBeVisible();
+    await expect(popup.locator('.offer-popup__body li strong')).toHaveText(['Level Up Rewards', 'Weekly Rewards', 'Monthly Rewards']);
+    await expect(popup).toContainText('qualifying recharge requirements');
+    await expect(popup).toContainText('still in development');
+    await expect(popup).toContainText('18 and over');
+    await expect(popup).toContainText('spends real money');
+    await expect.poll(() => popup.locator('img').evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
+    await expect(page.locator('dialog[open]')).toHaveCount(1);
+    await popup.getByRole('button', { name: 'Close' }).click();
+    await expect(popup).toBeHidden();
+    await expect(opener).toBeFocused();
+  }
+});
+
+test('referral popup lists three levels and gives focus back', async ({ page }) => {
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const opener = page.getByRole('button', { name: 'View levels of the referral programme' });
+    await opener.click();
+    const popup = page.locator('#referral-popup');
+    await expect(popup).toBeVisible();
+    await expect(popup.locator('.offer-popup__body li strong')).toHaveText(['Level A – Direct Referrals:', 'Level B – Secondary Referrals:', 'Level C – Extended Referrals:']);
+    await expect(popup).toContainText('program terms and conditions');
+    await expect(popup).toContainText('still in development');
+    await expect.poll(() => popup.locator('img').evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
+    await expect(page.locator('dialog[open]')).toHaveCount(1);
+    await popup.getByRole('button', { name: 'Close' }).click();
+    await expect(popup).toBeHidden();
+    await expect(opener).toBeFocused();
+  }
+});
+
+test('the published build holds no simulated agent figures or sample names', async ({ page }) => {
+  const names = [...readFileSync(new URL('../src/sim/agents-sample.xml', import.meta.url), 'utf8').matchAll(/<Data ss:Type="String">([^<]+)<\/Data>/g)].map((m) => m[1]).slice(3);
+  expect(names.length).toBe(100);
+  const dist = new URL('../dist/', import.meta.url);
+  const built = readdirSync(dist, { recursive: true }).filter((f) => /\.(html|js|css|json|txt|xml|csv)$/.test(f))
+    .map((f) => readFileSync(new URL(String(f).replace(/\\/g, '/'), dist), 'utf8')).join('\n');
+  for (const text of [names[0], names[4], 'SAMPLE DATA: SIMULATION', 'spindost-agent-sim', 'agents-sample', 'avatar-groups', '13259000']) expect(built).not.toContain(text);
+  await page.goto('/');
+  await expect(page.locator('.overview dd')).toHaveText(Array(4).fill('Not published yet'));
+  expect(await page.evaluate(() => localStorage.length)).toBe(0);
+});
+
+test('verified agent data is shown with its source, conversion is calculated and unconsented names are left out', async ({ page }) => {
+  const feed = {
+    verified: true, source: 'Test feed', asOf: new Date().toISOString(), commissionTodayInr: 132590, agents: 12846,
+    qualifiedRegistrations: 233, referralVisits: 1250,
+    leaderboard: [{ name: 'Shown Person', commissionInr: 500, consent: true }, { name: 'Hidden Person', commissionInr: 900 }],
+  };
+  await page.route('**/agent-feed.json', (route) => route.fulfill({ json: feed }));
+  await page.route(/\/$/, async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({ response, body: (await response.text()).replace('<section class="overview"', '<section data-api="/agent-feed.json" class="overview"') });
+  });
+  await page.goto('/');
+  const stat = (name) => page.locator(`.overview [data-stat="${name}"]`);
+  await expect(stat('commission')).toHaveText('₹1,32,590.00');
+  await expect(stat('agents')).toHaveText('12,846');
+  await expect(stat('conversion')).toHaveText('18.64%');
+  await expect(stat('leaderboard')).toContainText('Shown Person');
+  await expect(stat('leaderboard')).not.toContainText('Hidden Person');
+  await expect(page.locator('.overview__source')).toContainText('Test feed');
+});
