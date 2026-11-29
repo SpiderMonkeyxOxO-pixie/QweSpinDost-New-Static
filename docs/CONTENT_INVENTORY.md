@@ -21,9 +21,9 @@ Search the code for `data-content="C-xx"` to find each slot. Replace the whole `
 | C-13 | Portrait artwork two caption | `src/components/media.html` |
 | C-14 | How a new visitor begins | `src/components/platform.html` |
 | C-15 | Approved account and privacy summary | `src/components/platform.html` |
-| C-21 | Lead article: title, excerpt, date | `src/components/post-list.html` |
-| C-22 | Second article: title, date | `src/components/post-list.html` |
-| C-23 | Third article: title, date | `src/components/post-list.html` |
+| C-21 | Cover image 1200x690 for "How slot, crash and fishing games work" (supplied 2026-11-29) | `public/assets/blog/how-slot-crash-fishing-games-work.webp` |
+| C-22 | Cover image 1200x690 for "Reading game numbers" (supplied 2026-11-29) | `public/assets/blog/rtp-volatility-max-win-explained.webp` |
+| C-23 | Cover image 1200x690 for "What's new on SpinDost" (supplied 2026-11-29) | `public/assets/blog/whats-new-on-spindost.webp` |
 | C-33 | Category description | `pages/blog/category/sample/index.html` |
 | C-34 | Author and publication date | `pages/blog/sample-article/index.html` |
 | C-35 | Opening paragraph | `pages/blog/sample-article/index.html` |

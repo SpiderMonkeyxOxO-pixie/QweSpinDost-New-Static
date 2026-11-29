@@ -3,7 +3,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const site = JSON.parse(readFileSync(new URL('../src/content/site.json', import.meta.url), 'utf8'));
 const legal = JSON.parse(readFileSync(new URL('../src/content/legal.json', import.meta.url), 'utf8'));
-const paths = [...Object.values(site.pages).map((p) => p.path), ...legal.pages.map((p) => `/${p.slug}/`)];
+const learn = JSON.parse(readFileSync(new URL('../src/content/learn.json', import.meta.url), 'utf8'));
+const postsList = JSON.parse(readFileSync(new URL('../src/content/posts.json', import.meta.url), 'utf8'));
+const paths = [...Object.values(site.pages).map((p) => p.path), ...legal.pages.map((p) => `/${p.slug}/`), '/learn/', ...learn.articles.map((a) => `/learn/${a.slug}/`), ...postsList.map((p) => `/blog/${p.slug}/`)];
 const guideDir = new URL('../src/content/game-pages/', import.meta.url);
 const guides = readdirSync(guideDir).map((f) => ({ ...JSON.parse(readFileSync(new URL(f, guideDir), 'utf8')), slug: f.slice(0, -5) }));
 // A few guides for the per-width layout checks: the longest name, each optional block and an unidentified game.
@@ -333,7 +335,7 @@ test('FAQ and contact pages answer without placeholders, with matching markup', 
   await expect(page.locator('.appstrip__os')).toContainText('Coming soon on');
 });
 
-test('policy pages are linked from the footer and the privacy claim holds: no cookies or stored data', async ({ page, context }) => {
+test('policy pages are linked from the footer and the privacy claim holds: no cookies, nothing stored until a feature is used', async ({ page, context }) => {
   await page.goto('/');
   for (const item of legal.pages) await expect(page.locator(`.site-footer a[href="/${item.slug}/"]`)).toHaveCount(1);
   for (const path of ['/', '/contact/', '/privacy-policy/', '/search/']) await page.goto(path);
@@ -360,49 +362,7 @@ test('RTP carousel shows only guide figures, moves, and stops when paused', asyn
   await expect(page.locator('.rtp-card[aria-hidden]').first()).toBeHidden();
 });
 
-test('mystery wheel stops on a segment, promises no prize, downloads nothing and gives focus back', async ({ page }) => {
-  test.setTimeout(60000);
-  await page.emulateMedia({ reducedMotion: 'no-preference' });
-  const errors = [];
-  let downloads = 0;
-  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
-  page.on('pageerror', (e) => errors.push(e.message));
-  page.on('download', () => { downloads += 1; });
-  await page.goto('/');
-  const wheel = page.locator('.mystery-wheel');
-  const spin = wheel.locator('.mystery-wheel__spin');
-  const popup = page.locator('.mystery-wheel-popup');
-  await spin.focus();
-  await page.keyboard.press('Enter');
-  await expect(wheel).toHaveAttribute('data-state', 'spinning');
-  await spin.dispatchEvent('click');
-  await expect(popup).toBeVisible({ timeout: 10000 });
-  // The final angle is the centre of a 45 degree segment.
-  const turned = await page.locator('.mystery-wheel__wheel').evaluate((el) => parseFloat(el.style.transform.slice(7)));
-  expect(turned % 45).toBeCloseTo(22.5, 5);
-  expect(turned).toBeGreaterThanOrEqual(22.5 + 5 * 360 - 1);
-  await expect(popup).toContainText('No prize is awarded by this wheel');
-  await expect(popup).not.toContainText(/claim|mystery gift|you won|reward/i);
-  await expect(popup.getByRole('button', { name: 'Download Android APK' })).toBeDisabled();
-  await page.keyboard.press('Escape');
-  await expect(popup).toBeHidden();
-  await expect(wheel).toHaveAttribute('data-state', 'idle');
-  await expect(spin).toBeFocused();
-  await expect(page.locator('.mystery-wheel__particles i')).toHaveCount(0);
-  expect(downloads).toBe(0);
-  expect(errors).toEqual([]);
-});
-
-test('mystery wheel skips the spin under reduced motion and its close button works', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('.mystery-wheel__spin').focus();
-  await page.keyboard.press('Space');
-  const popup = page.locator('.mystery-wheel-popup');
-  await expect(popup).toBeVisible({ timeout: 2000 });
-  await popup.getByRole('button', { name: 'Close' }).click();
-  await expect(popup).toBeHidden();
-  await expect(page.locator('.mystery-wheel')).toHaveAttribute('data-state', 'idle');
-});
+// The Dost Discovery wheel itself is covered in tests/features.spec.js.
 
 test('stage lights and gift glitter move, pause together and stay still under reduced motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
@@ -545,15 +505,20 @@ test('the published build holds no simulated agent figures or sample names', asy
   const names = [...readFileSync(new URL('../src/sim/agents-sample.xml', import.meta.url), 'utf8').matchAll(/<Data ss:Type="String">([^<]+)<\/Data>/g)].map((m) => m[1]).slice(3);
   expect(names.length).toBe(100);
   const dist = new URL('../dist/', import.meta.url);
-  const built = readdirSync(dist, { recursive: true }).filter((f) => /\.(html|js|css|json|txt|xml|csv)$/.test(f))
+  // public/agent-stats.json is the owner's own figures file (with consent flags), so it is not scanned here:
+  // the check is that the simulated dashboard and its sample data never reach a build.
+  const built = readdirSync(dist, { recursive: true }).filter((f) => /\.(html|js|css|json|txt|xml|csv)$/.test(f) && !/agent-stats\.json$/.test(String(f)))
     .map((f) => readFileSync(new URL(String(f).replace(/\\/g, '/'), dist), 'utf8')).join('\n');
   for (const text of [names[0], names[4], 'SAMPLE DATA: SIMULATION', 'spindost-agent-sim', 'agents-sample', 'avatar-groups', '13259000']) expect(built).not.toContain(text);
   await page.goto('/');
-  await expect(page.locator('.overview dd')).toHaveText(Array(4).fill('Not published yet'));
+  // The overview shows the owner's figures file when it is marked verified, and nothing otherwise.
+  const stats = JSON.parse(readFileSync(new URL('../public/agent-stats.json', import.meta.url), 'utf8'));
+  if (stats.verified === true) await expect(page.locator('.overview [data-stat="agents"]')).toHaveText(stats.agents.toLocaleString('en-IN'));
+  else await expect(page.locator('.overview dd')).toHaveText(Array(4).fill('Not published yet'));
   expect(await page.evaluate(() => localStorage.length)).toBe(0);
 });
 
-test('verified agent data is shown with its source, conversion is calculated and unconsented names are left out', async ({ page }) => {
+test('verified agent data is shown without a source line, conversion is calculated and unconsented names are left out', async ({ page }) => {
   const feed = {
     verified: true, source: 'Test feed', asOf: new Date().toISOString(), commissionTodayInr: 132590, agents: 12846,
     qualifiedRegistrations: 233, referralVisits: 1250,
@@ -571,5 +536,6 @@ test('verified agent data is shown with its source, conversion is calculated and
   await expect(stat('conversion')).toHaveText('18.64%');
   await expect(stat('leaderboard')).toContainText('Shown Person');
   await expect(stat('leaderboard')).not.toContainText('Hidden Person');
-  await expect(page.locator('.overview__source')).toContainText('Test feed');
+  // No source line is shown (owner decision).
+  await expect(page.locator('.overview__source')).toHaveCount(0);
 });

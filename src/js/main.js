@@ -1,4 +1,5 @@
 import './mystery-wheel.js';
+import './compare.js';
 import './offer-popup.js';
 import './agent-live.js';
 

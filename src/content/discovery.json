@@ -1,0 +1,192 @@
+{
+  "_readme": "Dost Discovery knowledge cards. Each card restates one section of a verified game guide (guideId = guide slug # section anchor) and links to it. sourceIds are positions in that guide's sources list (1 = first). Only cards with status 'published' reach the normal build; drafts appear only in npm run dev and npm run build:demo, labelled as drafts. Set a card to 'published' only after the content team has checked its wording against the guide and sources, and change updatedAt to that date. learnId names a Learn article (src/content/learn.json): once that article is published, the card links to it instead of the game section. Raise collectionVersion when card wording changes.",
+  "collectionVersion": "1",
+  "cards": [
+    {
+      "id": "rtp-meaning",
+      "topic": "Understanding RTP",
+      "title": "What does an RTP figure describe?",
+      "paragraphs": [
+        "RTP, or return to player, is a theoretical average worked out over a very large volume of play. SlotCatalog and Casinos.com both list 97% for Aviator by Spribe. That figure describes the long run; it does not say what one round or one session will return."
+      ],
+      "guideId": "Aviator-by-Spribe#how-should-the-97-figure-be-read",
+      "learnId": "what-rtp-means",
+      "sourceIds": [
+        1,
+        2
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "rtp-vs-session",
+      "topic": "Understanding RTP",
+      "title": "Can RTP tell you what a session will pay?",
+      "paragraphs": [
+        "No. The 95.66% listed by SlotCatalog for Coin Volcano is a long-run average that can differ between operators. It says nothing about a particular session, and results remain random whichever way the features are reached."
+      ],
+      "guideId": "Coin-Volcano#what-should-the-95-66-figure-be-taken-to-mean",
+      "learnId": "rtp-and-single-results",
+      "sourceIds": [
+        1
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "rtp-differs",
+      "topic": "Understanding RTP",
+      "title": "Why can RTP figures differ for one game?",
+      "paragraphs": [
+        "Many games are supplied with more than one return setting. For Cursed Crypt, SlotCatalog reports 96.22% as the main version and alternatives as low as 88.38%. The casino offering the game decides which one runs, so its in-game information is the figure to read."
+      ],
+      "guideId": "Cursed-Crypt#why-is-there-more-than-one-rtp",
+      "learnId": "why-rtp-figures-differ",
+      "sourceIds": [
+        2
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "same-name",
+      "topic": "Identifying Games",
+      "title": "Are games with similar names the same game?",
+      "paragraphs": [
+        "Not necessarily. SmartSoft Gaming has a separate game page for CricketerX, apart from Cricket X, and industry press covered it as a new title. Figures published for one should not be assumed for the other, so match the exact title before comparing numbers."
+      ],
+      "guideId": "Cricket-X#is-cricket-x-the-same-as-cricketerx",
+      "learnId": "same-name-same-game",
+      "sourceIds": [
+        4,
+        5
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "studio-and-site",
+      "topic": "Identifying Games",
+      "title": "Does the studio or the site decide how a game runs?",
+      "paragraphs": [
+        "Both play a part. SmartSoft Gaming builds JetX and mentions jackpot and promotional tools it offers to operators. Whether those are switched on depends on where the game is run, and third-party listings give different return figures, so check the rules inside the version in use."
+      ],
+      "guideId": "Jet-X#return-figures-and-operator-differences",
+      "learnId": "developer-and-platform",
+      "sourceIds": [
+        1,
+        5
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "sequels",
+      "topic": "Identifying Games",
+      "title": "Why should each version be checked on its own?",
+      "paragraphs": [
+        "Follow-ups often share a name but not a design. Bison Moon is a 5x3 slot with 25 paylines, while Bison Moon Megaways uses six reels with up to 117,649 ways. Figures listed for one release should not be applied to another."
+      ],
+      "guideId": "Bison-Moon#how-is-this-different-from-the-bison-moon-sequels",
+      "learnId": "versions-separately",
+      "sourceIds": [
+        1,
+        4
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "check-source",
+      "topic": "Reading Sources",
+      "title": "Who published the number you are reading?",
+      "paragraphs": [
+        "Turbo Games' own page states 96% for Crash X, while SlotCatalog lists 95%. When a developer and a database disagree, note who published each figure. Settings can vary between operators and versions, so the information panel inside the game is the one to check."
+      ],
+      "guideId": "Crash-X#why-do-sources-quote-different-return-figures",
+      "learnId": "checking-a-source",
+      "sourceIds": [
+        1,
+        2
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "not-published",
+      "topic": "Reading Sources",
+      "title": "What does it mean when a figure is not published?",
+      "paragraphs": [
+        "It means no reliable source for it was found. Review sites quote differing RTP numbers for Super Ace Deluxe, but SlotCatalog says the provider has not disclosed one. The guide therefore states no figure rather than borrowing one from the earlier Super Ace."
+      ],
+      "guideId": "Super-Ace-Deluxe#why-you-may-see-conflicting-rtp-numbers",
+      "learnId": "what-unconfirmed-means",
+      "sourceIds": [
+        1
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "dates-matter",
+      "topic": "Reading Sources",
+      "title": "Why does the date of a description matter?",
+      "paragraphs": [
+        "Games change after release. SmartSoft Gaming announced a rebuilt JetX on 14 September 2026 that allows up to four bets per round, where older descriptions give two. A description is only as current as the date it was checked."
+      ],
+      "guideId": "Jet-X#what-the-2026-version-changed",
+      "learnId": "why-dates-matter",
+      "sourceIds": [
+        2
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "read-first",
+      "topic": "Understanding Rules",
+      "title": "What should you understand first about a slot?",
+      "paragraphs": [
+        "Start with how a win is formed. Gates of Olympus has no paylines: eight or more matching symbols anywhere on the grid make a win. Winning symbols then tumble away and others drop in, all within the same paid spin."
+      ],
+      "guideId": "Gates-of-Olympus#reading-a-spin-without-paylines",
+      "learnId": "what-to-read-first",
+      "sourceIds": [
+        1,
+        2
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "feature-rules",
+      "topic": "Understanding Rules",
+      "title": "Do optional features have their own figures?",
+      "paragraphs": [
+        "They can. SlotCatalog lists Darkness at 96.14% for the base game, 96.40% with the bonus bet and 96.79% with the buy option, where that option is permitted. Read the rules for the mode in use, not only the headline number."
+      ],
+      "guideId": "Darkness#stakes-variants-and-return-figures",
+      "learnId": "feature-rules",
+      "sourceIds": [
+        1
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "past-results",
+      "topic": "Understanding Rules",
+      "title": "Can past rounds predict the next one?",
+      "paragraphs": [
+        "No. SlotCatalog describes Aviator as provably fair, so a finished round can be checked against the data it was generated from. That check confirms a past result. It does not make the next result predictable."
+      ],
+      "guideId": "Aviator-by-Spribe#can-an-aviator-result-be-checked-afterwards",
+      "learnId": "past-results",
+      "sourceIds": [
+        1
+      ],
+      "status": "published",
+      "updatedAt": "2026-11-29"
+    }
+  ]
+}

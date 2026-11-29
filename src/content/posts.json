@@ -1,5 +1,138 @@
 [
-  { "slug": "first-post", "placeholder": true, "title": "Your first blog headline goes here", "category": "Article", "date": "", "image": "/assets/blog/placeholder-1.webp", "excerpt": "", "body": [] },
-  { "slug": "second-post", "placeholder": true, "title": "Your second blog headline goes here", "category": "Interview", "date": "", "image": "/assets/blog/placeholder-2.webp", "excerpt": "", "body": [] },
-  { "slug": "third-post", "placeholder": true, "title": "Your third blog headline goes here", "category": "Update", "date": "", "image": "/assets/blog/placeholder-3.webp", "excerpt": "", "body": [] }
+  {
+    "slug": "how-slot-crash-fishing-games-work",
+    "title": "How slot, crash and fishing games work",
+    "seoTitle": "How Slot, Crash and Fishing Games Work | SpinDost",
+    "category": "Game guides & how-tos",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "image": "/assets/blog/how-slot-crash-fishing-games-work.webp",
+    "imageId": "C-21",
+    "imageAlt": "Illustration of a slot grid, a rising paper plane and a cannon aiming at fish.",
+    "excerpt": "Slots, crash games and fishing games decide results in different ways. A plain guide to paylines, cash-outs and paid shots, with sourced examples.",
+    "keywords": ["how slot, crash and fishing games work", "how do crash games work", "paylines vs ways", "how do fish shooting games work", "is fish shooting skill based"],
+    "about": ["Gates of Olympus", "Lion Saga Odyssey", "Cursed Crypt", "Boxing King", "Aviator by Spribe", "JetX", "Jackpot Fishing", "Mega Fishing", "Crazy Hunter"],
+    "lead": "Slots, crash games and fishing games all produce random results, but in different ways. A slot pays when symbols land in a winning pattern; a crash game pays only if you cash out before a rising multiplier stops; and a fishing game charges a stake for every shot you fire.",
+    "body": [
+      { "table": { "caption": "The three game types at a glance", "head": ["Game type", "How a result is decided", "Example from our guides"], "rows": [
+        ["Slot", "Symbols on paylines, ways or anywhere on the grid", "Gates of Olympus: 8 or more matching symbols anywhere on a 6 by 5 grid"],
+        ["Crash", "Cash out before the multiplier stops", "Aviator by Spribe: the stake is lost if the plane flies away first"],
+        ["Fishing and shooting", "Each shot costs a stake", "Jackpot Fishing: fire a cannon at sea creatures"]
+      ] } },
+      { "h": "How does a slot decide a win?" },
+      "A slot result is a grid of symbols, and the rules say which arrangements pay. Lion Saga Odyssey pays on 10 paylines across five reels and three rows. Cursed Crypt counts 1,024 ways, left to right. Gates of Olympus has no paylines at all: eight or more matching symbols anywhere on its 6 by 5 grid make a win.",
+      "Many slots add cascades: winning symbols disappear and new ones drop in, all within the same paid spin. In Boxing King, consecutive cascade wins raise a multiplier as high as x8.",
+      { "h": "How do crash games work?" },
+      "In a crash game, a multiplier climbs from 1x until the round ends at a random point. In Aviator by Spribe, a stake is paid back multiplied only if it's cashed out before the plane flies away; otherwise that stake is lost. JetX by SmartSoft Gaming works the same way, and its September 2026 version allows up to four bets per round.",
+      "An automatic cash-out sets your exit point in advance. It can't make the round reach it.",
+      { "h": "How do fish shooting games work?" },
+      "Fishing games swap reels for a cannon. In Jackpot Fishing, you fire at sea creatures and every shot costs a stake. Mega Fishing adds the Mega Octopus, a target linked to a bonus wheel that reaches 950x. In Crazy Hunter, the cannon fires at monsters standing on a ring of towers.",
+      { "h": "Is aiming in a fishing game a skill?" },
+      "No. They look like skill games, but as our Crazy Hunter guide puts it, the game's random system decides whether a shot succeeds, and no aiming or timing method gives an edge.",
+      { "faq": [
+        { "q": "Which is simplest to understand?", "a": "A crash game: a single decision, when to cash out, in each round." },
+        { "q": "Do paylines change the odds?", "a": "They change how a win is formed, not whether the game is random." },
+        { "q": "Can a past round tell me about the next one?", "a": "No. Each round is decided independently." }
+      ] },
+      { "h": "Read the guides behind this article" },
+      { "links": [
+        ["/Gates-of-Olympus#reading-a-spin-without-paylines", "Gates of Olympus: reading a spin without paylines"],
+        ["/Boxing-King#how-high-can-the-combo-multiplier-go", "Boxing King: the combo multiplier"],
+        ["/Aviator-by-Spribe#what-happens-between-take-off-and-fly-away", "Aviator by Spribe: from take-off to fly-away"],
+        ["/Jet-X#what-the-2026-version-changed", "JetX: what the 2026 version changed"],
+        ["/Jackpot-Fishing#not-a-slot-what-happens-when-you-fire", "Jackpot Fishing: what happens when you fire"],
+        ["/Crazy-Hunter#does-aiming-skill-change-the-return", "Crazy Hunter: does aiming change the return?"],
+        ["/games/", "All game guides"]
+      ] },
+      "Real-money versions of these games are for adults only. Results are random, and any stake can be lost."
+    ],
+    "sources": ["Lion-Saga:1", "Cursed-Crypt:2", "Gates-of-Olympus:1", "Boxing-King:1", "Aviator-by-Spribe:1", "Jet-X:2", "Jackpot-Fishing:1", "Mega-Fishing:1", "Crazy-Hunter:2"]
+  },
+  {
+    "slug": "rtp-volatility-max-win-explained",
+    "title": "Reading game numbers: RTP, volatility and maximum wins",
+    "seoTitle": "RTP, Volatility and Max Win Explained Simply | SpinDost",
+    "category": "Understanding the numbers",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "image": "/assets/blog/rtp-volatility-max-win-explained.webp",
+    "imageId": "C-22",
+    "imageAlt": "Illustration of a percentage dial, an uneven bar chart and a gauge with a ceiling line.",
+    "excerpt": "What a listed RTP describes, why one game shows several figures, and why a maximum win is a ceiling, not a target. Explained with sourced examples.",
+    "keywords": ["RTP vs volatility vs max win", "what does RTP mean in games", "why is RTP different on different sites", "what does max win mean", "does RTP predict winnings"],
+    "about": ["Return to player", "Volatility", "Aviator by Spribe", "Cursed Crypt", "Gates of Olympus", "Money Coming", "Lion Saga Odyssey", "Nightfall Hunting", "Cricket X", "Crash X"],
+    "lead": "RTP is a long-run average of what a game pays back, volatility is how unevenly those returns arrive, and maximum win is the highest result a game allows. None of them predicts your next round, and the same game can show different figures on different sites.",
+    "body": [
+      { "table": { "caption": "Three numbers and what they mean", "head": ["Number", "What it means", "What it does not mean"], "rows": [
+        ["RTP (return to player)", "Average share of stakes paid back over a very large volume of play", "What one session will return"],
+        ["Volatility", "How unevenly returns arrive", "How much a game pays overall"],
+        ["Maximum win", "The game's ceiling", "A typical or expected result"]
+      ] } },
+      { "h": "What does RTP mean?" },
+      "RTP, or return to player, is the share of all stakes a game is designed to pay back over a very large volume of play. SlotCatalog and Casinos.com both list 97% for Aviator by Spribe. That describes the average across an enormous number of rounds; it says nothing about what one round or one evening will return.",
+      { "h": "Why does the same game show different RTPs?" },
+      "Because many games ship with more than one setting, and the site offering the game chooses which one runs. SlotCatalog reports 96.22% as the main version of Cursed Crypt, with alternatives as low as 88.38%. Pragmatic Play states 96.50% for Gates of Olympus, while OLBG reports lower versions of 95.51% and 94.5% supplied to operators.",
+      "Sources disagree, too. For Money Coming, TaDa Gaming's demo listing shows 96.08%, SlotCatalog 97% and SlotsLaunch 97.5%. We keep each figure with its source, never averaging them or picking the highest. The game comparison shows the source beside every detail.",
+      { "h": "What is volatility?" },
+      "Volatility describes how unevenly returns arrive. Two games with the same RTP can feel completely different. Lion Saga Odyssey is rated high volatility, meaning results can swing widely from one session to the next. For Nightfall Hunting, it means longer quiet stretches and occasional larger results.",
+      { "h": "What does \"max win\" mean?" },
+      "It's a ceiling, not a target. A limit such as x25,000 in Cricket X marks the most the game allows, not what a round can be expected to reach. For Crash X, SlotCatalog also mentions a cash cap on profit, so a money limit can apply well before the multiplier limit.",
+      { "h": "Can any of these numbers predict a result?" },
+      "No. Even a provably fair system, which SlotCatalog says Aviator uses, only shows that a finished round matches the data it came from. It doesn't make the next round predictable.",
+      { "faq": [
+        { "q": "Is a higher RTP always better?", "a": "It means a higher long-run average, but it doesn't change how a single session goes." },
+        { "q": "Where do I find the RTP that actually applies?", "a": "In the game's own information screen, on the site where you're looking at it." },
+        { "q": "Why does SpinDost show two figures for one game?", "a": "Because sources published different ones, and we show both with their sources." }
+      ] },
+      { "h": "Go deeper" },
+      { "links": [
+        ["/Aviator-by-Spribe#how-should-the-97-figure-be-read", "Aviator by Spribe: reading the 97%"],
+        ["/Cursed-Crypt#why-is-there-more-than-one-rtp", "Cursed Crypt: more than one RTP"],
+        ["/Gates-of-Olympus#return-settings-and-the-wider-series", "Gates of Olympus: return settings"],
+        ["/Money-Coming#why-do-sources-disagree-about-money-coming", "Money Coming: why sources disagree"],
+        ["/Nightfall-Hunting#what-high-volatility-means-here", "Nightfall Hunting: high volatility"],
+        ["/Cricket-X#how-reliable-are-the-listed-figures", "Cricket X: how reliable the figures are"]
+      ], "learn": ["what-rtp-means"] },
+      "Figures are published values, not live data, and can differ between operators. Real-money games are for adults only."
+    ],
+    "sources": ["Aviator-by-Spribe:1", "Aviator-by-Spribe:2", "Cursed-Crypt:2", "Gates-of-Olympus:1", "Gates-of-Olympus:2", "Money-Coming:2", "Money-Coming:3", "Money-Coming:4", "Lion-Saga:3", "Nightfall-Hunting:2", "Cricket-X:2", "Crash-X:2"]
+  },
+  {
+    "slug": "whats-new-on-spindost",
+    "title": "What's new on SpinDost: compare games, discover tips and become an agent",
+    "seoTitle": "What's New on SpinDost: Compare Games and Agent Info",
+    "category": "SpinDost news & agents",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "image": "/assets/blog/whats-new-on-spindost.webp",
+    "imageId": "C-23",
+    "imageAlt": "Illustration of a phone showing two comparison cards beside a question-mark wheel and a handshake.",
+    "excerpt": "Compare two games side by side, discover a tip with Dost Discovery, see where the SpinDost app stands and learn how to ask about becoming an agent.",
+    "keywords": ["SpinDost news", "Spin Dost", "how to become a SpinDost agent", "is the SpinDost app available", "is SpinDost Yono SBI", "SpinDost contact"],
+    "about": ["SpinDost", "Dost Discovery", "SpinDost agents"],
+    "lead": "SpinDost has added two tools to its game guides: a side-by-side game comparison and Dost Discovery, a wheel that reveals one short tip at a time. The SpinDost Android app is still in development. To ask about becoming an agent, email SpindostOfficialAgent@gmail.com.",
+    "body": [
+      { "h": "What is the new game comparison?" },
+      "On the Games page and in the homepage's RTP section, every game with a verified guide now has a Compare button. Pick two games, and a panel opens with their developer, game type, basic gameplay, RTP and main mechanics side by side.",
+      "Each detail shows its sources and the date it was checked. Where sources disagree, the panel says so rather than choosing one number. A detail we couldn't confirm is marked \"Not confirmed\", never shown as zero.",
+      { "h": "What is Dost Discovery?" },
+      "Dost Discovery is the wheel on the homepage. Each spin reveals a short tip about reading game figures and sources, with a link to the full guide it comes from. The cards are random, and there are no prizes. Prefer less movement? Switch on Lite mode and the tip appears straight away.",
+      { "h": "Is the SpinDost app available?" },
+      "Not yet. The SpinDost Android app is still in development. The download button on the homepage stays switched off until it's ready, and we'll announce the release on this blog.",
+      { "h": "How do I become a SpinDost agent?" },
+      "Send an inquiry through the form on the homepage, or email SpindostOfficialAgent@gmail.com.",
+      { "h": "Is SpinDost the same as Yono SBI?" },
+      "No. SpinDost is part of the Yono network, but it is not connected with Yono SBI or any bank.",
+      { "h": "How do I contact SpinDost?" },
+      "For questions about the website or a game guide, email spindostcontact@gmail.com. We aim to reply within 48 hours.",
+      { "links": [
+        ["/games/", "Compare games on the Games page"],
+        ["/#discovery-title", "Try Dost Discovery"],
+        ["/contact/", "Contact us"]
+      ] },
+      "Our games content is for adults aged 18 and over."
+    ],
+    "faqFromHeadings": true,
+    "sources": []
+  }
 ]

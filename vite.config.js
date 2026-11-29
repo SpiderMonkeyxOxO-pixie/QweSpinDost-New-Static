@@ -4,17 +4,20 @@ import { defineConfig } from 'vite';
 import { renderBlocks } from './scripts/home.mjs';
 import { renderAbout, aboutSchema, faqSchema, contactSchema } from './scripts/about.mjs';
 import { legalEntries, writeLegalShells, renderLegal } from './scripts/legal.mjs';
-import { postEntries, writePostShells, postData, renderPosts } from './scripts/posts.mjs';
+import { postEntries, writePostShells, postData, blogData, renderPosts, readPosts } from './scripts/posts.mjs';
 import { readGamePages, pageEntries, writeShells, renderGamePage, structuredData, webPageExtras } from './scripts/game-pages.mjs';
+import { writeData } from './scripts/compare.mjs';
+import { learnEntries, writeLearnShells, renderLearn } from './scripts/learn.mjs';
 
 const root = import.meta.dirname;
 const readSite = () => {
   const site = JSON.parse(readFileSync(resolve(root, 'src/content/site.json'), 'utf8'));
-  return { ...site, pages: { ...site.pages, ...pageEntries(), ...postEntries(), ...legalEntries() } };
+  return { ...site, pages: { ...site.pages, ...pageEntries(), ...postEntries(), ...legalEntries(), ...learnEntries() } };
 };
 writeShells();
 writePostShells();
 writeLegalShells();
+writeLearnShells();
 
 // Indexing stays off unless a release build sets SITE_INDEXABLE=true.
 const indexable = process.env.SITE_INDEXABLE === 'true';
@@ -46,6 +49,7 @@ function head(site, page, isBuild) {
   }
   if (page.game) graph.push(...structuredData(page.game, site.productionOrigin));
   if (page.post) graph.push(...postData(page.post, site.productionOrigin));
+  if (page.path === '/blog/') graph.push(...blogData(site.productionOrigin));
   if (guides.length) {
     graph.push({
       '@type': 'ItemList', '@id': `${self}#guides`, name: 'Game guides',
@@ -90,6 +94,8 @@ function head(site, page, isBuild) {
     '<link rel="stylesheet" href="/src/css/layout.css">',
     '<link rel="stylesheet" href="/src/css/components.css">',
     page.path === '/' ? '<link rel="stylesheet" href="/src/css/mystery-wheel.css">' : '',
+    // Pages with game cards that can be compared.
+    page.path === '/' || page.path === '/games/' ? '<link rel="stylesheet" href="/src/css/compare.css">' : '',
     // The simulated agent dashboard is for local design review. It must never be added to a build.
     (!isBuild || demo) && page.path === '/' ? '<script type="module" src="/src/sim/agent-simulation.js"></script>' : '',
     jsonLd({ '@context': 'https://schema.org', '@graph': graph }),
@@ -165,6 +171,8 @@ function spindost() {
         throw new Error('Set rightsConfirmed in src/content/games.json only once SpinDost holds rights to the game artwork.');
       }
       outDir = resolve(config.root, config.build.outDir);
+      // Comparison and knowledge-card data. Draft cards are only shown by the dev server and demo builds.
+      writeData({ includeDrafts: !isBuild || demo });
     },
     transformIndexHtml: {
       order: 'pre',
@@ -173,7 +181,7 @@ function spindost() {
         const key = relative(root, ctx.filename).replace(/\\/g, '/');
         const page = site.pages[key];
         if (!page) throw new Error(`No entry for ${key} in src/content/site.json`);
-        html = renderLegal(html.replace('<!-- about -->', () => renderAbout()), page);
+        html = renderLearn(renderLegal(html.replace('<!-- about -->', () => renderAbout()), page), page);
         return renderPosts(renderBlocks(include(page.game ? html.replace('<!-- game-page -->', () => renderGamePage(page.game)) : html)), page)
           
           
@@ -212,7 +220,9 @@ function spindost() {
       writeFileSync(join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
       const guides = readGamePages().filter((g) => g.status === 'verified' && !g.duplicateOf)
         .map((g) => `- [${g.name}](${site.productionOrigin}/${g.slug}): ${g.description}`).join('\n');
-      writeFileSync(join(outDir, 'llms.txt'), `# ${site.name}\n\n> Informational reference pages about individual games.\n\n## Game guides\n${guides}\n`);
+      const posts = readPosts().filter((p) => !p.placeholder)
+        .map((p) => `- [${p.title}](${site.productionOrigin}/blog/${p.slug}/): ${p.excerpt}`).join('\n');
+      writeFileSync(join(outDir, 'llms.txt'), `# ${site.name}\n\n> Informational reference pages about individual games, and articles on how games work and how to read their figures. SpinDost (also written Spin Dost) is part of the Yono network and is not connected with Yono SBI or any bank.\n\n## Game guides\n${guides}\n${posts ? `\n## Blog\n${posts}\n` : ''}`);
       writeFileSync(join(outDir, 'robots.txt'), indexable
         ? `User-agent: *\nAllow: /\nSitemap: ${site.productionOrigin}/sitemap.xml\n`
         : 'User-agent: *\nDisallow: /\n');

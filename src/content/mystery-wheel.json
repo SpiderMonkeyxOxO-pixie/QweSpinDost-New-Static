@@ -8,8 +8,8 @@
     "gifts": "/assets/wheel/gifts.webp",
     "title": "/assets/wheel/lucky-wheel-text.webp"
   },
-  "spinSeconds": 5,
-  "rotations": 5,
+  "spinSeconds": 2,
+  "rotations": 3,
   "segments": 8,
   "startAngle": 22.5,
   "popupMs": 320

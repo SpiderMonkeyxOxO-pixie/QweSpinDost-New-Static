@@ -39,10 +39,22 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 
 - The homepage RTP carousel (`rtp.html`) reads each verified guide's `RTP` fact. No live RTP, player counts or winnings.
 
-## Mystery wheel
+## Dost Discovery wheel (was the mystery wheel)
 - Homepage, beside the RTP block: `scripts/mystery-wheel.mjs`, `src/content/mystery-wheel.json`, `src/css/mystery-wheel.css`, `src/js/mystery-wheel.js`; images in `public/assets/wheel/`.
-- Decoration only. Never add prizes, "claim" wording or reward names: the popup says no prize is awarded.
-- Its popup holds a second download button (owner request), disabled while `apkUrl` is empty.
+- A spin (about 2s, none under reduced motion) reveals a knowledge card from `src/content/discovery.json`. The card is picked before the animation starts, from a shuffle bag kept in sessionStorage. Never add prizes, "claim" wording, odds or reward names: the wording is "Random knowledge cards. No prizes."
+- Each card restates one section of a verified guide (`guideId` = `Slug#section-anchor`) and links to it. The owner approved all 12 cards on 2026-11-29 (`status: published`). A new card stays `draft` until the owner checks it: drafts show only in `npm run dev` and `build:demo`, labelled as drafts. Never fabricate a guide link for a card.
+- `learnId` names a Learn article; once that article is published, the card links to it instead of the game section.
+- "Lite mode" switch under the heading: no spin, no lights or glitter; kept in sessionStorage for the tab. Hidden when the device already asks for reduced motion.
+- The card popup still holds the second download button (owner request), disabled while `apkUrl` is empty.
+
+## Learn articles
+- `src/content/learn.json` → `/learn/` and `/learn/<slug>/` (`scripts/learn.mjs`). Twelve short explainers (what RTP means, why figures differ, ...). Every fact must come from a verified guide: `examples` are guide sections, `sources` are guide sources (`Slug:position`); the build stops if one does not resolve.
+- All are `draft` (noindex, out of the sitemap, with a visible draft note) until the owner approves each one; then set `status: published`.
+
+## Game comparison
+- "Compare" buttons sit inside the card box but beside (never inside) the card link, on `/games/` and the homepage RTP cards, for verified guides only. They are purple (#7a2fd0) with the gold border: an owner-requested exception to the green text-button rule. Up to 2 games; selection is kept in sessionStorage for the tab.
+- Data: `scripts/compare.mjs` writes `public/data/compare/<Slug>.json` and `public/data/discovery.json` (generated, gitignored) from the guides. Each detail is linked to its own source from evidence in the guide: first `factSources` in the guide file (`{ "<fact label>": [source positions] }`, set by an editor), then a source named in the fact ("listed by SlotCatalog", "developer-stated"), then a guide sentence that carries the figure and names a source. Pages about related titles ("Golden Bank 2") are left out. With no evidence the guide's whole source list is shown and labelled as such; never guess. Never average or rank RTP figures.
+- Tests: `tests/features.spec.js` (acceptance checks C01–C06, W01–W04, P01). The privacy policy mentions the session storage.
 
 ## Vouchers popup
 - "Sign-In Bonus" opens the second popup there. Its picture of a sign-up screen is not a form: never add inputs that collect phone numbers, passwords or OTPs.
@@ -64,13 +76,15 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 
 ## News / blog
 - `src/content/posts.json` drives the homepage News section, `/blog/` and one page per post (`scripts/posts.mjs`).
-- Per post: slug, title, category, date (YYYY-MM-DD), image (1200x690 in `public/assets/blog/`), excerpt, body paragraphs. `placeholder: true` keeps it noindex.
+- Per post: slug, title, seoTitle (60 chars or fewer), category (one of the three pillars in `src/content/blog-pillars.json`: Game guides & how-tos, Understanding the numbers, SpinDost news & agents), date and updated (YYYY-MM-DD), image (1200x690 in `public/assets/blog/`, with imageId and imageAlt), excerpt (meta description, 120 to 155 chars), keywords, about, lead (40 to 60 word direct answer), body blocks and sources (`GuideSlug:position`). `placeholder: true` keeps it noindex.
+- Body blocks: a string is a paragraph; `{ h }` a heading phrased as a question; `{ table }` a fact table; `{ faq }` quick answers; `{ links }` internal links only. Question headings and quick answers become FAQPage markup; each post also gets BlogPosting (author "SpinDost editorial team") and the blog page gets Blog. Posts are listed in `llms.txt`.
+- Facts in posts come only from verified guides (with their sources) or the owner facts below. Until a cover image exists the placeholder shows with a pending caption.
 - No studio list or logo wall in the footer (owner removed it). Never show regulator or certification badges without proof the owner holds them.
 - Social bar icons: `public/assets/social/*.webp`; add each https link in `src/content/social.json` (empty = icon not clickable).
 - Homepage New Games carousel: `src/content/new-games.json` + `public/assets/new-games/<image>.webp` (600x880). Set `url` to a page path to make a card clickable.
 - Hero: artwork in `src/content/banners.json` (`Aa-static/Hero-img/<image>-desk.png`, `<image>-mobile.png`, then `python scripts/build-banners.py`); wording and app strip in `src/content/hero.json`. The download button stays disabled with no URL. No winning, bonus or unverified rating/download-count claims.
 - Main logo is `src/assets-source/logo/app-icon.png` (owner decision); `python scripts/build-logo.py` writes header mark, favicons, share image.
-- The blog is labelled "Blogs" (not "News"). All text buttons: #009b49, white text, gold border, except the hero download button (no border).
+- The blog is labelled "Blogs" (not "News"). All text buttons: #009b49, white text, gold border, drawn as raised keys (shading, darker bottom edge, lift on hover, press on tap; an arrow on buttons that open another page), except the hero download button (no border).
 - Unidentified games show no label on cards and sit under "More games"; never label them confirmed without a source.
 - About page text and its schema both come from `src/content/about.json` (`scripts/about.mjs`).
 - Owner facts: Android app still in development (never say it is available); part of the Yono network, not Yono SBI or any bank; player support spindostcontact@gmail.com (48 hours); agent enquiries SpindostOfficialAgent@gmail.com. FAQ lives in `src/content/faq.json`.

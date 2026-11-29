@@ -491,10 +491,42 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
 @media (min-width: 900px) { .hero-copy .download { margin-inline: 0; } }
 @media (min-width: 900px) { .site-header .brand img { width: 2.75rem; height: 2.75rem; } }
 
-/* One button style (owner decision): the download button's green, white text, gold border. */
-.button.button, .card__action { background: #009b49; border: 2px solid var(--gold); color: #fff; }
-.button.button:hover:not(:disabled), .card a:hover .card__action { background: #00863f; color: #fff; }
+/* One button style (owner decision): the download button's green, white text, gold border.
+   Drawn as a raised key so it reads as something to press: lit from above, a solid darker edge underneath,
+   a lift on hover and a press-down when tapped. Buttons that open another page also carry a small arrow. */
+.button.button, .card__action, .compare-bar__clear, .compare-panel__clear, .compare-slot__remove {
+  --key-edge: #00602d;
+  position: relative;
+  border: 2px solid var(--gold);
+  background: linear-gradient(180deg, #1fc26a 0%, #009b49 52%, #008a40 100%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), inset 0 -2px 0 rgb(0 0 0 / 0.12), 0 4px 0 var(--key-edge), 0 6px 12px rgb(0 40 20 / 0.28);
+  color: #fff;
+  text-shadow: 0 1px 1px rgb(0 40 20 / 0.45);
+  transition: transform 120ms ease-out, box-shadow 120ms ease-out, filter 160ms ease-out;
+}
+.button.button:hover:not(:disabled, [aria-disabled="true"]), .card a:hover .card__action,
+:is(.compare-bar__clear, .compare-panel__clear, .compare-slot__remove):hover {
+  background: linear-gradient(180deg, #2bd078 0%, #04a851 52%, #00923f 100%);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 -2px 0 rgb(0 0 0 / 0.12), 0 6px 0 var(--key-edge), 0 10px 16px rgb(0 40 20 / 0.3);
+}
+.button.button:active:not(:disabled, [aria-disabled="true"]), .card a:active .card__action,
+:is(.compare-bar__clear, .compare-panel__clear, .compare-slot__remove):active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 3px rgb(0 0 0 / 0.2), 0 1px 0 var(--key-edge), 0 2px 4px rgb(0 40 20 / 0.25);
+}
+/* Not available: flat, no edge, no movement. */
+.button.button:disabled, .button.button[aria-disabled="true"] { background: #4d8f6b; box-shadow: none; transform: none; text-shadow: none; }
+/* An arrow on buttons that go somewhere else (links, and the card's Game info). */
+a.button.button::after, .card__action::after { content: ""; flex: none; width: 0.45em; height: 0.45em; margin-left: 0.6em; border: solid currentColor; border-width: 2px 2px 0 0; rotate: 45deg; transition: translate 160ms ease-out; }
+a.button.button:hover::after, .card a:hover .card__action::after { translate: 0.15em 0; }
 .button.button:focus-visible { outline: 3px solid var(--green-deep); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .button.button, .card__action, .compare-bar__clear, .compare-panel__clear, .compare-slot__remove, a.button.button::after, .card__action::after { transition: none; }
+  .button.button:hover:not(:disabled), .card a:hover .card__action, a.button.button:hover::after, .card a:hover .card__action::after,
+  :is(.compare-bar__clear, .compare-panel__clear, .compare-slot__remove):hover { transform: none; translate: none; }
+}
 .agent .button.button:focus-visible, .site-footer .button.button:focus-visible { outline-color: #fff; }
 
 /* Game icons are 170px originals, so they are not stretched much beyond that. */
@@ -767,3 +799,37 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
 .overview__stats dt { color: var(--white); }
 /* Until real figures arrive, the placeholder stays one modest size in every column. */
 .overview__stats dd .pending { font-size: var(--step-lead); white-space: nowrap; }
+
+/* Learn articles (scripts/learn.mjs) */
+.learn__topic { color: var(--green); font-weight: 700; font-size: var(--step-small); }
+.learn__summary { font-size: var(--step-lead); }
+.learn-draft { padding: 0.5rem 0.875rem; border: 1px dashed var(--gold); border-radius: 0.5rem; background: #fff8e6; font-size: var(--step-small); }
+.learn__examples, .learn__sources, .learn__list { display: grid; gap: 0.5rem; margin-bottom: 1.5rem; padding-left: 1.25rem; }
+.learn__examples a, .learn__list a { font-weight: 700; color: var(--green); }
+.learn__list p { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: var(--step-small); }
+.learn__badge { display: inline-block; margin-left: 0.375rem; padding: 0 0.5rem; border: 1px solid var(--gold); border-radius: 999px; font-size: 0.75rem; }
+.learn__note { color: var(--ink-soft); font-size: var(--step-small); }
+.learn__examples a, .learn__sources a, .learn__list a { display: inline-block; padding-block: 0.5625rem; }
+
+/* Blog posts and pillars (scripts/posts.mjs) */
+.pillar { margin-bottom: 3rem; }
+.pillar h2 { margin-bottom: 0.5rem; font-size: 1.75rem; }
+.pillar__lead { color: var(--ink-soft); }
+.post-lead { font-size: var(--step-lead); font-weight: 700; line-height: 1.5; }
+.post-cover-figure { margin-bottom: 1.5rem; }
+.post-cover-figure figcaption { margin-top: 0.375rem; font-size: var(--step-small); }
+.post h2 { margin-top: 2rem; font-size: 1.5rem; }
+.post-table { overflow-x: auto; margin-bottom: 1.5rem; }
+.post-table table { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: 0.9375rem; }
+.post-table caption { margin-bottom: 0.5rem; font-weight: 700; text-align: left; }
+.post-table th, .post-table td { padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.post-table thead th { background: var(--green-deep); color: var(--white); }
+.post-table tbody th { color: var(--green); }
+.post-faq { margin: 2rem 0; padding: 1.25rem 1.5rem; border-left: 4px solid var(--gold); background: var(--tint); }
+.post-faq h2 { margin-top: 0; }
+.post-faq dl { display: grid; gap: 0.875rem; margin: 0; }
+.post-faq dt { font-weight: 700; }
+.post-faq dd { margin: 0.125rem 0 0; }
+.post-links, .post-sources ul { display: grid; gap: 0.25rem; margin-bottom: 1.5rem; padding-left: 1.25rem; }
+.post-links a, .post-sources a { display: inline-block; padding-block: 0.5625rem; font-weight: 700; color: var(--green); }
+.post-byline { color: var(--ink-soft); font-size: var(--step-small); }

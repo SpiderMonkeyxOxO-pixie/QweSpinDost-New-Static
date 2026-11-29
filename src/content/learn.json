@@ -1,0 +1,185 @@
+{
+  "_readme": "Learn articles, served at /learn/<slug>/ (scripts/learn.mjs). Every fact is taken from a verified game guide; 'examples' are guide sections (Slug#section-anchor) and 'sources' are guide sources (Slug:position, 1 = first). Drafts are noindex and out of the sitemap. Set status to 'published' once the owner has approved the article: Dost Discovery cards whose learnId points here then link to the article instead of the game section.",
+  "articles": [
+    {
+      "slug": "what-rtp-means",
+      "topic": "Understanding RTP",
+      "title": "What RTP means",
+      "description": "RTP, or return to player, is a long-run theoretical average. Here is what a listed figure such as 97% does and does not describe.",
+      "summary": "RTP, short for return to player, is the share of all stakes a game is designed to pay back on average over a very large volume of play. It is a property of the game's design, not a forecast for a visit.",
+      "sections": [
+        { "heading": "A long-run average", "paragraphs": ["Game databases list a figure for most titles. SlotCatalog and Casinos.com both give 97% for Aviator by Spribe, and Pragmatic Play states 96.50% for Gates of Olympus. These numbers describe the average across an enormous number of rounds.", "The Aviator guide puts it plainly: the number describes the average over a very large volume of play and does not say what one round or one session will return."] },
+        { "heading": "What the figure leaves out", "paragraphs": ["RTP says nothing about how unevenly returns arrive. A game listed as high volatility, such as Nightfall Hunting, tends to spread returns unevenly, with longer quiet stretches and occasional larger results. Two games with the same RTP can therefore feel very different.", "The figure can also change from one site to another, because many games are supplied with more than one setting. That is covered in Why RTP figures can differ."] }
+      ],
+      "examples": ["Aviator-by-Spribe#how-should-the-97-figure-be-read", "Gates-of-Olympus#return-settings-and-the-wider-series", "Nightfall-Hunting#what-high-volatility-means-here"],
+      "sources": ["Aviator-by-Spribe:1", "Aviator-by-Spribe:2", "Gates-of-Olympus:1", "Nightfall-Hunting:2"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "rtp-and-single-results",
+      "topic": "Understanding RTP",
+      "title": "RTP and a single result",
+      "description": "A listed RTP describes millions of rounds, not your next one. Why one session can land far from the figure, and what a maximum win means.",
+      "summary": "An RTP figure is measured across a very large volume of play. A single round, or a single evening, can land far above or far below it.",
+      "sections": [
+        { "heading": "One session is too short", "paragraphs": ["SlotCatalog lists 95.66% for Coin Volcano. The guide notes that this is a long-run average that can differ between operators and says nothing about a particular session.", "Volatility adds to the gap. Lion Saga Odyssey is rated high volatility, meaning results can be very uneven from one session to another."] },
+        { "heading": "A ceiling is not an expectation", "paragraphs": ["Listed maximum wins are limits, not typical outcomes. A ceiling such as x25,000 in Cricket X marks the limit of the game, not what a round can be expected to reach. For Crash X, SlotCatalog also mentions a cash cap on profit, so money limits may apply well before the multiplier limit.", "Results are random in every case. No figure on a guide page predicts what a particular round will pay."] }
+      ],
+      "examples": ["Coin-Volcano#what-should-the-95-66-figure-be-taken-to-mean", "Lion-Saga#which-return-setting-is-running", "Cricket-X#how-reliable-are-the-listed-figures", "Crash-X#why-do-sources-quote-different-return-figures"],
+      "sources": ["Coin-Volcano:1", "Lion-Saga:3", "Cricket-X:2", "Crash-X:2"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "why-rtp-figures-differ",
+      "topic": "Understanding RTP",
+      "title": "Why RTP figures can differ",
+      "description": "One game can carry several return settings, and sources may quote different ones. How to read two numbers for the same title.",
+      "summary": "Seeing two RTP figures for one game is common. Usually either the studio supplies more than one setting, or different sources describe different versions.",
+      "sections": [
+        { "heading": "More than one setting", "paragraphs": ["SlotCatalog reports 96.22% as the main version of Cursed Crypt and says the provider told them of alternatives at 94.29%, 92.30% and 88.38%. For Gates of Olympus, Pragmatic Play states 96.50%, while OLBG reports lower versions of 95.51% and 94.5% supplied to operators.", "Which setting runs depends on the casino offering the game, so the figure in that site's game information is the one that applies there."] },
+        { "heading": "Different sources, different numbers", "paragraphs": ["Sometimes the sources simply disagree. For Money Coming, TaDa Gaming's demo listing shows 96.08%, SlotCatalog 97% and SlotsLaunch 97.5%. For Lion Saga Odyssey, Casinos.com gives 96.58% as the default while Gambling.com quotes 95.58%.", "Guides on this site keep each figure with its source rather than averaging them or picking the highest."] }
+      ],
+      "examples": ["Cursed-Crypt#why-is-there-more-than-one-rtp", "Gates-of-Olympus#return-settings-and-the-wider-series", "Money-Coming#why-do-sources-disagree-about-money-coming", "Lion-Saga#which-return-setting-is-running"],
+      "sources": ["Cursed-Crypt:2", "Gates-of-Olympus:1", "Gates-of-Olympus:2", "Money-Coming:2", "Money-Coming:3", "Money-Coming:4", "Lion-Saga:3", "Lion-Saga:4"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "same-name-same-game",
+      "topic": "Identifying Games",
+      "title": "Are games with the same name the same game?",
+      "description": "Sequels, spin-offs and look-alike titles often share most of a name. Why figures for one title should not be applied to another.",
+      "summary": "A shared name is a weak guide to a shared design. Studios release sequels and variants under similar titles, and each has its own rules and figures.",
+      "sections": [
+        { "heading": "Similar names, separate games", "paragraphs": ["SmartSoft Gaming has a separate game page for CricketerX, apart from Cricket X. 3 Coin Volcanoes is a later 3 Oaks release from November 2024 with an extended grid, not the original Coin Volcano. Golden Bank 2 has its own developer page, a 10,000x listed maximum and a different bonus structure from the 2020 Golden Bank.", "Jackpot Joker Fever shares part of its name with Jackpot Joker but is its own release with a different layout."] },
+        { "heading": "How to tell them apart", "paragraphs": ["Match the exact title before comparing any number, and look for the studio credit in the game's own information screen rather than relying on the icon. Figures published for one title should not be assumed for another."] }
+      ],
+      "examples": ["Cricket-X#is-cricket-x-the-same-as-cricketerx", "Coin-Volcano#is-it-the-same-as-3-coin-volcanoes", "Golden-Bank#golden-bank-or-golden-bank-2", "Jackpot-Joker#why-two-maximum-win-figures-circulate"],
+      "sources": ["Cricket-X:4", "Cricket-X:5", "Coin-Volcano:2", "Golden-Bank:3", "Jackpot-Joker:4"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "developer-and-platform",
+      "topic": "Identifying Games",
+      "title": "The developer and the site that runs a game",
+      "description": "A studio builds a game; the casino or app offering it chooses some settings. Why that split matters when you read a figure.",
+      "summary": "The studio that makes a game and the operator that offers it are usually different companies, and some choices belong to the operator.",
+      "sections": [
+        { "heading": "What the operator decides", "paragraphs": ["For Cursed Crypt, which return setting runs depends on the casino offering the game, and bonus purchase options are enabled at some operators and disabled at others. SmartSoft Gaming mentions jackpot and promotional tools it offers operators for JetX; whether they are switched on depends on where the game is run."] },
+        { "heading": "Credits can vary too", "paragraphs": ["Distribution adds another layer. Print Studios, which made Darkness, is a partner studio of Relax Gaming. Kitsune Adventure is filed under Microgaming by VegasSlotsOnline and under Games Global by SlotCatalog.", "The game's own rules or information screen, on the site where it is offered, is the best record of both the studio and the settings in use."] }
+      ],
+      "examples": ["Cursed-Crypt#why-is-there-more-than-one-rtp", "Jet-X#return-figures-and-operator-differences", "Kitsune-Adventure#why-the-credits-and-numbers-vary"],
+      "sources": ["Cursed-Crypt:2", "Jet-X:1", "Darkness:2", "Kitsune-Adventure:1", "Kitsune-Adventure:2"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "versions-separately",
+      "topic": "Identifying Games",
+      "title": "Why each version should be checked on its own",
+      "description": "Sequels, rebuilds and casino versus online editions change grids, bets and figures. Examples of versions that differ.",
+      "summary": "A game can exist in several versions at once: sequels, rebuilt editions, and land-based and online releases. Each needs its own check.",
+      "sections": [
+        { "heading": "Sequels and rebuilds", "paragraphs": ["Bison Moon is a 5x3 slot with 25 paylines; Bison Moon Megaways uses six reels with up to 117,649 ways. Gates of Olympus 1000 and Gates of Olympus Super Scatter are separate releases from the 2021 original, with their own rules and limits. SmartSoft Gaming's rebuilt JetX allows up to four bets per round, where older descriptions give two."] },
+        { "heading": "Casino and online editions", "paragraphs": ["Mystery of the Lamp debuted in land-based casinos in 2023 and reached some US online markets in 2024. Casinos.com cites an RTP range of 87% to 94% for land-based machines and about 96% online, so the edition matters as much as the name."] }
+      ],
+      "examples": ["Bison-Moon#how-is-this-different-from-the-bison-moon-sequels", "Gates-of-Olympus#return-settings-and-the-wider-series", "Jet-X#what-the-2026-version-changed", "Mystery-of-the-Lamp#do-the-figures-differ-between-casino-and-online-play"],
+      "sources": ["Bison-Moon:1", "Bison-Moon:4", "Jet-X:2", "Mystery-of-the-Lamp:3"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "checking-a-source",
+      "topic": "Reading Sources",
+      "title": "How to check the source of a figure",
+      "description": "A developer page, a game database and a review can quote different numbers. How to see who published a figure and which one applies.",
+      "summary": "Before trusting a number, look at who published it. A developer's own page, a game database and a review site do not always agree.",
+      "sections": [
+        { "heading": "Developer pages and databases", "paragraphs": ["Turbo Games' own page states 96% for Crash X, while SlotCatalog lists 95%. For Cricket X, SlotCatalog gives 98.8% and PokerListings 99%, while SmartSoft Gaming's own page states neither a return nor a multiplier cap. For JetX, no return figure was found on the developer's pages at all; third-party listings give 97% in some places and 98.9% in others."] },
+        { "heading": "How the guides show it", "paragraphs": ["Each figure on a game guide carries its origin in the label, such as developer-stated or listed by SlotCatalog, and the sources are listed at the end of the page. The game comparison shows the same sources beside each detail.", "Where figures differ, the information panel inside the game, on the site in use, is the one to check."] }
+      ],
+      "examples": ["Crash-X#why-do-sources-quote-different-return-figures", "Cricket-X#how-reliable-are-the-listed-figures", "Jet-X#return-figures-and-operator-differences"],
+      "sources": ["Crash-X:1", "Crash-X:2", "Cricket-X:1", "Cricket-X:2", "Cricket-X:3", "Jet-X:1"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "what-unconfirmed-means",
+      "topic": "Reading Sources",
+      "title": "What \"unconfirmed\" means",
+      "description": "When a guide or the comparison says a detail is not confirmed, no reliable source was found. It does not mean zero or that a feature is missing.",
+      "summary": "\"Not confirmed\" means no reliable source for that detail has been found yet. It is not a zero, and it is not evidence that a game lacks something.",
+      "sections": [
+        { "heading": "Left blank rather than borrowed", "paragraphs": ["Review sites quote differing RTP figures for Super Ace Deluxe, but SlotCatalog says the provider has not disclosed one and cannot be certain it matches the earlier Super Ace. The guide therefore states no figure. Borrowing the number from a related game would look precise while being unsupported."] },
+        { "heading": "Unconfirmed is not the same as not applicable", "paragraphs": ["In the game comparison, \"Not confirmed\" and \"Not applicable\" are shown separately. Not applicable means a detail does not fit the game at all; not confirmed means it may exist but has no reliable source yet. Neither is shown as zero.", "Some game pages could not be traced to a studio at all. They sit under More games and show no developer label."] }
+      ],
+      "examples": ["Super-Ace-Deluxe#why-you-may-see-conflicting-rtp-numbers"],
+      "sources": ["Super-Ace-Deluxe:1"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "why-dates-matter",
+      "topic": "Reading Sources",
+      "title": "Why the last update date matters",
+      "description": "Games are rebuilt and re-listed after release, and sources disagree on dates. Why every description is only as current as its check.",
+      "summary": "A game description is a snapshot. Games change after release, and the date a page was checked tells you how old that snapshot is.",
+      "sections": [
+        { "heading": "Games change", "paragraphs": ["SmartSoft Gaming announced a rebuilt JetX on 14 September 2026. It allows up to four bets per round, where older descriptions give two, and adds expanded autoplay and automatic cash-out settings. A description written before that date is out of date on those points."] },
+        { "heading": "Dates disagree too", "paragraphs": ["Release dates are not always consistent between listings. SlotCatalog gives November 2021 for Money Coming, while the JILI and SlotsLaunch listings point to December 2023. Kitsune Adventure is dated 1 September 2022 by VegasSlotsOnline and 29 August 2022 by SlotCatalog.", "Every game guide shows the date it was researched, and the comparison shows the date each detail was checked."] }
+      ],
+      "examples": ["Jet-X#what-the-2026-version-changed", "Money-Coming#why-do-sources-disagree-about-money-coming", "Kitsune-Adventure#why-the-credits-and-numbers-vary"],
+      "sources": ["Jet-X:2", "Money-Coming:1", "Money-Coming:3", "Money-Coming:4", "Kitsune-Adventure:1", "Kitsune-Adventure:2"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "what-to-read-first",
+      "topic": "Understanding Rules",
+      "title": "What to read first in a game's rules",
+      "description": "Start with how a win is formed: paylines, ways, pay-anywhere grids, cash-outs or paid shots. The features only make sense after that.",
+      "summary": "Before any feature, find out how a single result is decided. Games differ more in this basic rule than their artwork suggests.",
+      "sections": [
+        { "heading": "Lines, ways or anywhere", "paragraphs": ["Lion Saga Odyssey pays on 10 paylines across five reels and three rows. Cursed Crypt counts 1,024 ways, left to right. Gates of Olympus has no paylines: eight or more matching symbols anywhere on the grid make a win. Catemple also pays anywhere, with counts from 7 up to 15 or more."] },
+        { "heading": "Not every game spins reels", "paragraphs": ["In Aviator by Spribe a multiplier climbs from 1x and a stake is returned multiplied only if it is cashed out before the plane flies away. In Jackpot Fishing players fire a cannon at sea creatures, and each shot costs a stake.", "Once this basic rule is clear, features such as free spins, multipliers and bonus rounds are easier to follow."] }
+      ],
+      "examples": ["Gates-of-Olympus#reading-a-spin-without-paylines", "Catemple#how-are-wins-counted-without-paylines", "Jackpot-Fishing#does-aim-or-timing-improve-the-odds"],
+      "sources": ["Lion-Saga:1", "Cursed-Crypt:2", "Gates-of-Olympus:1", "Catemple:1", "Aviator-by-Spribe:1", "Jackpot-Fishing:1"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "feature-rules",
+      "topic": "Understanding Rules",
+      "title": "Why extra features need their own rule check",
+      "description": "Bonus bets, buy features and extra-bet modes change the cost, the figures or the game itself. Examples from the guides.",
+      "summary": "Optional features are not decoration. They change what a spin costs, how a bonus is reached and sometimes the listed figures.",
+      "sections": [
+        { "heading": "Different modes, different figures", "paragraphs": ["SlotCatalog lists Darkness at 96.14% for the base game, 96.40% with the bonus bet, which raises the stake by half, and 96.79% with the buy option at 100 times the stake, where it is permitted. Sugar Bang Bang offers 1,024 ways to win, or 2,000 with Extra Bet switched on."] },
+        { "heading": "Buying entry is not buying a result", "paragraphs": ["Gates of Olympus offers an Ante Bet in some versions that costs 25% extra and raises the chance of triggering free spins, and OLBG lists a direct purchase at 100 times the bet that is not offered in the United Kingdom. Cursed Crypt lists five purchases from 3x to 200x the bet. As its guide says, a purchase buys entry to a mode, not a better result."] }
+      ],
+      "examples": ["Darkness#stakes-variants-and-return-figures", "Gates-of-Olympus#getting-into-the-free-spins-round", "Cursed-Crypt#why-is-there-more-than-one-rtp"],
+      "sources": ["Darkness:1", "Sugar-Bang-Bang:1", "Gates-of-Olympus:2", "Cursed-Crypt:2"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "slug": "past-results",
+      "topic": "Understanding Rules",
+      "title": "Why past results cannot predict the next round",
+      "description": "Result histories, jackpot meters and verification tools describe what already happened. None of them makes the next result predictable.",
+      "summary": "Each round is decided independently. A record of past rounds, however detailed, does not make the next one predictable.",
+      "sections": [
+        { "heading": "Checking the past is not seeing the future", "paragraphs": ["SlotCatalog describes Aviator as provably fair: results come from SHA-512 hashes that players can verify. Verification shows that a finished result matches the data it was generated from. It does not make future results predictable."] },
+        { "heading": "Nothing is ever due", "paragraphs": ["The Mystery of the Lamp guide notes that a jackpot meter does not signal that a prize is due. In JetX, an automatic cash-out fixes a target in advance but cannot make the plane reach it. In Boxing King, each spin is random and no strategy or timing changes the odds.", "These are gambling products for adults, and any stake can be lost."] }
+      ],
+      "examples": ["Aviator-by-Spribe#can-an-aviator-result-be-checked-afterwards", "Mystery-of-the-Lamp#do-the-figures-differ-between-casino-and-online-play", "Jet-X#points-to-keep-in-mind", "Boxing-King#do-the-boxing-animations-affect-results"],
+      "sources": ["Aviator-by-Spribe:1", "Mystery-of-the-Lamp:3", "Jet-X:1", "Boxing-King:1"],
+      "status": "draft",
+      "updatedAt": "2026-11-29"
+    }
+  ]
+}

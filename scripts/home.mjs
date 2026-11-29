@@ -22,6 +22,12 @@ const newest = (n) => verified().filter((g) => /^\d{4}/.test(g.released ?? ''))
 // Studio names vary between listings ("JILI", "TaDa Gaming (JILI)"), so JILI and TaDa count once.
 const studios = () => new Set(verified().map((g) => (/jili|tada/i.test(g.provider) ? 'JILI / TaDa' : g.provider.replace(/\s*\(.*\)/, '')))).size;
 
+// Compare control, a sibling of the card link so selecting never opens the guide. Only verified guides can be
+// compared. It stays hidden until src/js/compare.js runs, so without script the card is a plain link.
+const compareButton = (g, copy = false) => g.status === 'verified' && !g.duplicateOf
+  ? `<button type="button" class="compare-toggle" data-compare="${esc(g.slug)}" aria-pressed="false" hidden${copy ? ' tabindex="-1"' : ''}><span class="compare-toggle__box" aria-hidden="true"></span>Compare<span class="visually-hidden"> ${esc(g.name)}</span></button>`
+  : '';
+
 const card = (g) => `<li class="card">
   <a href="/${esc(g.slug)}">
     <img src="${icon(g)}" width="360" height="360" alt="" loading="lazy" decoding="async">
@@ -29,6 +35,7 @@ const card = (g) => `<li class="card">
     <span class="card__meta">${g.status === 'verified' ? esc(g.provider.replace(/\s*\(.*\)/, '')) : ''}</span>
     <span class="card__action">Game info</span>
   </a>
+  ${compareButton(g)}
 </li>`;
 
 const readContent = (file) => JSON.parse(readFileSync(new URL(`../src/content/${file}`, import.meta.url), 'utf8'));
@@ -100,7 +107,7 @@ function rtpRows() {
     <span class="rtp-card__game"><strong>${esc(g.name)}</strong><span>${esc(g.provider.replace(/\s*\(.*\)/, ''))}</span></span>
     <span class="rtp-card__figure${figure.includes(' ') ? ' rtp-card__figure--range' : ''}"><span>RTP </span><b>${esc(figure)}</b></span>
     <span class="rtp-card__note">${esc(note)}</span>
-  </a></li>`;
+  </a>${compareButton(g, copy)}</li>`;
   const half = Math.ceil(items.length / 2);
   // Each row is written twice so the loop has no gap; the copy is hidden from keyboards and screen readers.
   return [items.slice(0, half), items.slice(half)].map((row, i) =>

@@ -8,6 +8,8 @@ const shellDir = resolve(root, 'pages/guides');
 export const researchedOn = '2026-11-28';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Stable anchor for a guide section, used by the Dost Discovery cards ("Why is there more than one RTP?" → why-is-there-more-than-one-rtp).
+export const sectionId = (heading) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : '');
 
 export function readGamePages() {
@@ -111,7 +113,7 @@ export function renderGamePage(slug) {
   // The composition follows what the page has to show.
   const layout = g.steps?.length ? 'story' : g.layout ? 'board' : ['dossier', 'spread'][index % 2];
   const facts = g.facts?.length ? `<dl class="game-facts">${g.facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>` : '';
-  const sections = g.sections.map((x) => `<section class="game-section"><h2>${esc(x.heading)}</h2>${(x.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}${x.list?.length ? `<ul>${x.list.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}</section>`);
+  const sections = g.sections.map((x) => `<section class="game-section" id="${sectionId(x.heading)}"><h2>${esc(x.heading)}</h2>${(x.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}${x.list?.length ? `<ul>${x.list.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}</section>`);
   // Visual blocks sit at different depths depending on the layout.
   const extras = [steps(g), grid(g), terms(g)].filter(Boolean);
   extras.forEach((block, i) => sections.splice(Math.min(sections.length, (layout === 'board' ? 0 : 1) + i * 2), 0, block));

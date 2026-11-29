@@ -1,0 +1,17 @@
+[
+  {
+    "id": "game-guides",
+    "name": "Game guides & how-tos",
+    "description": "How slot, crash and fishing games work, explained from our verified game guides."
+  },
+  {
+    "id": "numbers",
+    "name": "Understanding the numbers",
+    "description": "RTP, volatility, maximum wins and why sources disagree: what each figure means and what it cannot tell you."
+  },
+  {
+    "id": "news",
+    "name": "SpinDost news & agents",
+    "description": "What is new on SpinDost, how the app is coming along and how to become an agent."
+  }
+]
