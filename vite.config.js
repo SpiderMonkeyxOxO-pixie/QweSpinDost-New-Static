@@ -19,8 +19,9 @@ writePostShells();
 writeLegalShells();
 writeLearnShells();
 
-// Indexing stays off unless a release build sets SITE_INDEXABLE=true.
-const indexable = process.env.SITE_INDEXABLE === 'true';
+// Every page is index,follow (owner decision, 2026-11-29). SITE_INDEXABLE=false turns it off for a build;
+// demo builds stay noindex because they carry the simulated agent dashboard with sample names.
+let indexable = process.env.SITE_INDEXABLE !== 'false';
 // `npm run build:demo` adds the simulated agent dashboard, for the owner's own review deploys only.
 let demo = false;
 
@@ -72,7 +73,7 @@ function head(site, page, isBuild) {
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}">`,
-    `<meta name="robots" content="${indexable && (page.sitemap !== false || page.canonical) ? 'index,follow' : 'noindex,nofollow'}">`,
+    `<meta name="robots" content="${indexable ? 'index,follow' : 'noindex,nofollow'}">`,
     '<meta name="referrer" content="strict-origin-when-cross-origin">',
     '<meta name="theme-color" content="#04382a">',
     page.path === '/404.html' ? '' : `<link rel="canonical" href="${url}">`,
@@ -165,10 +166,10 @@ function spindost() {
       isBuild = config.command === 'build';
       demo = isBuild && config.mode === 'demo';
       // A demo build is never the public, search-indexed site.
-      if (demo && indexable) throw new Error('npm run build:demo cannot be combined with SITE_INDEXABLE=true.');
-      // Game artwork must not reach a public build until its rights are confirmed.
+      if (demo) indexable = false;
+      // Game artwork rights are still unconfirmed: the owner chose to index anyway, so this is a reminder only.
       if (isBuild && indexable && !readGames().rightsConfirmed) {
-        throw new Error('Set rightsConfirmed in src/content/games.json only once SpinDost holds rights to the game artwork.');
+        console.warn('Note: rightsConfirmed is false in src/content/games.json. Game artwork rights are not yet confirmed.');
       }
       outDir = resolve(config.root, config.build.outDir);
       // Comparison and knowledge-card data. Draft cards are only shown by the dev server and demo builds.
@@ -215,7 +216,8 @@ function spindost() {
         }
         rmSync(pagesDir, { recursive: true });
       }
-      const urls = Object.values(site.pages).filter((p) => p.sitemap !== false)
+      // Every page except the 404 page and duplicates, whose canonical points at their main page.
+      const urls = Object.values(site.pages).filter((p) => p.path !== '/404.html' && !p.canonical)
         .map((p) => `  <url><loc>${site.productionOrigin}${p.path}</loc></url>`).join('\n');
       writeFileSync(join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
       const guides = readGamePages().filter((g) => g.status === 'verified' && !g.duplicateOf)

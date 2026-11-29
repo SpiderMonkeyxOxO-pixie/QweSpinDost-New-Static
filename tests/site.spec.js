@@ -37,7 +37,7 @@ for (const width of widths) {
   });
 }
 
-test('pages are noindex, have one h1, sized images and no external or failed requests', async ({ page }) => {
+test('pages are index,follow, have one h1, sized images and no external or failed requests', async ({ page }) => {
   const problems = [];
   page.on('console', (m) => m.type() === 'error' && problems.push(m.text()));
   page.on('pageerror', (e) => problems.push(e.message));
@@ -45,7 +45,7 @@ test('pages are noindex, have one h1, sized images and no external or failed req
   page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`));
   for (const path of paths) {
     await page.goto(path, { waitUntil: 'networkidle' });
-    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex,nofollow');
+    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'index,follow');
     await expect(page.locator('h1')).toHaveCount(1);
     if (path === '/404.html') await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
     else await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', site.productionOrigin + path);
@@ -165,7 +165,7 @@ test('homepage news and the blog share one post list, and each card opens its ar
   for (const post of posts) {
     await page.goto(`/blog/${post.slug}/`);
     await expect(page.locator('h1')).toHaveText(post.title);
-    if (post.placeholder) await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex,nofollow');
+    await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'index,follow');
   }
   await page.goto('/blog/');
   // The title link covers the whole card, so click the picture by position.

@@ -40,7 +40,7 @@ export const learnEntries = () => {
       crumbs: [['Learn', '/learn/']], sitemap: list.some((a) => a.published),
     },
     ...Object.fromEntries(list.map((a) => [`pages/learn/${a.slug}/index.html`, {
-      path: `/learn/${a.slug}/`, title: `${a.title} | SpinDost Learn`, description: a.description,
+      path: `/learn/${a.slug}/`, title: a.seoTitle || `${a.title} | SpinDost Learn`, description: a.description,
       crumbs: [['Learn', '/learn/'], [a.title, `/learn/${a.slug}/`]],
       // Drafts stay out of search and the sitemap until the owner approves them.
       sitemap: a.published,

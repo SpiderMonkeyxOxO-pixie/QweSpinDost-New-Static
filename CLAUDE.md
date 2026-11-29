@@ -19,7 +19,7 @@ Mobile-first static brand site (primary viewport 390px). Local prototype; WordPr
 - Do not invent a logo, app screenshots, ratings, statistics, affiliations or brand claims. Unknown content is marked `class="pending"` with an ID from `docs/CONTENT_INVENTORY.md`.
 - Use only artwork SpinDost owns or has licensed. Reference sites are for layout study; copy no code or art.
 - No download mechanisms, fingerprinting or restriction-bypass features. No external deployment without the owner's instruction.
-- Builds stay `noindex` unless `SITE_INDEXABLE=true`.
+- Every page is `index,follow` and `robots.txt` allows crawling (owner decision, 2026-11-29). The sitemap lists every page except the 404 page and duplicates with a canonical. `SITE_INDEXABLE=false` turns indexing off for a build; demo builds are always noindex.
 - Brand: night #071410, deep emerald #092E25, green #058D76, gold #F4B632, white #F5F5F5. Gold is for actions and the reel/diamond accents.
 - Anti-generic: no repeated equal card rows, glassmorphism, decorative glows, eyebrow labels or emoji icons.
 - Touch targets at least 44px; no horizontal overflow from 320 to 1920px.
@@ -30,7 +30,7 @@ Not installed here. Read as guidance from `D:\SpinDost-Site\.claude\skills\` (im
 ## Top games
 - `python scripts/build-games.py` builds the site icons from `icons/*.webp`; name differences are listed in `scripts/icon_map.py`.
 - No download buttons on the homepage (owner decision). Never fill ratings, sizes or versions without a source.
-- Artwork rights are unconfirmed: keep `rightsConfirmed` false.
+- Artwork rights are unconfirmed: keep `rightsConfirmed` false. The build only prints a reminder; the owner chose to index regardless.
 
 ## Layout (restructured 2026-11-28, following the structure of tadagaming.com; no code, art or copy taken from it)
 Light theme. Homepage: banner, welcome + figures, categories, newest games, What We Offer, News, Agent banner, contact form. Offer amounts and terms are never invented (C-38).
@@ -49,7 +49,7 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 
 ## Learn articles
 - `src/content/learn.json` → `/learn/` and `/learn/<slug>/` (`scripts/learn.mjs`). Twelve short explainers (what RTP means, why figures differ, ...). Every fact must come from a verified guide: `examples` are guide sections, `sources` are guide sources (`Slug:position`); the build stops if one does not resolve.
-- All are `draft` (noindex, out of the sitemap, with a visible draft note) until the owner approves each one; then set `status: published`.
+- All are `draft` (with a visible draft note, but indexed like every page) until the owner approves each one; then set `status: published`.
 
 ## Game comparison
 - "Compare" buttons sit inside the card box but beside (never inside) the card link, on `/games/` and the homepage RTP cards, for verified guides only. They are purple (#7a2fd0) with the gold border: an owner-requested exception to the green text-button rule. Up to 2 games; selection is kept in sessionStorage for the tab.
@@ -64,19 +64,19 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 - "Promo Code & Vouchers" opens `src/components/offer-popup.html` (`src/js/offer-popup.js`, images in `public/assets/popup/`). Wording is the owner's; keep the "app still in development" line until the app is released.
 
 ## Agent overview
-- `src/sim/` is a simulated dashboard with sample names, for `npm run dev` and `npm run build:demo` (owner's review deploys, noindex). The normal build must never include it, and a demo build refuses `SITE_INDEXABLE=true`.
+- `src/sim/` is a simulated dashboard with sample names, for `npm run dev` and `npm run build:demo` (owner's review deploys, noindex). The normal build must never include it, and a demo build is always noindex.
 - Published figures come only from `src/js/agent-live.js` once `apiUrl` is set in `src/content/agent-overview.json`. `apiUrl` is `/agent-stats.json`: the owner edits `public/agent-stats.json` (total commission, agents, conversion counts, leaderboard with consent and optional `avatar` from `public/assets/agent-avatars/`). Nothing shows unless `verified` is true; otherwise the section reads "Not published yet".
 - Labels are totals ("Total commission", "Invitation leaderboard"); the leaderboard rotates one agent at a time. No source line is shown (owner decision).
 
 ## Game guides
 - One file per game in `src/content/game-pages/<Slug>.json`, served at `/<Slug>` (template: `scripts/game-pages.mjs`).
 - Run `python scripts/check-content.py` after editing content. Search targets are listed in `docs/KEYWORD_MAP.md`.
-- Only sourced facts. Pages with `status` other than `verified` stay noindex and out of the sitemap.
+- Only sourced facts. Unverified pages are indexed too (owner decision) but keep their unconfirmed wording and no studio label.
 - Game pages have a "Visit home" button and no download button; the only download button on the site is in the homepage hero.
 
 ## News / blog
 - `src/content/posts.json` drives the homepage News section, `/blog/` and one page per post (`scripts/posts.mjs`).
-- Per post: slug, title, seoTitle (60 chars or fewer), category (one of the three pillars in `src/content/blog-pillars.json`: Game guides & how-tos, Understanding the numbers, SpinDost news & agents), date and updated (YYYY-MM-DD), image (1200x690 in `public/assets/blog/`, with imageId and imageAlt), excerpt (meta description, 120 to 155 chars), keywords, about, lead (40 to 60 word direct answer), body blocks and sources (`GuideSlug:position`). `placeholder: true` keeps it noindex.
+- Per post: slug, title, seoTitle (60 chars or fewer), category (one of the three pillars in `src/content/blog-pillars.json`: Game guides & how-tos, Understanding the numbers, SpinDost news & agents), date and updated (YYYY-MM-DD), image (1200x690 in `public/assets/blog/`, with imageId and imageAlt), excerpt (meta description, 120 to 155 chars), keywords, about, lead (40 to 60 word direct answer), body blocks and sources (`GuideSlug:position`). `placeholder: true` marks a post as unfinished.
 - Body blocks: a string is a paragraph; `{ h }` a heading phrased as a question; `{ table }` a fact table; `{ faq }` quick answers; `{ links }` internal links only. Question headings and quick answers become FAQPage markup; each post also gets BlogPosting (author "SpinDost editorial team") and the blog page gets Blog. Posts are listed in `llms.txt`.
 - Facts in posts come only from verified guides (with their sources) or the owner facts below. Until a cover image exists the placeholder shows with a pending caption.
 - No studio list or logo wall in the footer (owner removed it). Never show regulator or certification badges without proof the owner holds them.
