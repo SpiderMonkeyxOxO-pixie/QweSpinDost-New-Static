@@ -1,0 +1,10 @@
+# Never convert line endings in binary files (a converted PDF or image is corrupted).
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
