@@ -2,6 +2,12 @@
 // The normal build publishes no knowledge cards yet (all are drafts), so wheel tests serve a card
 // collection built from src/content/discovery.json through a route, the same shape the build writes.
 import { test, expect } from '@playwright/test';
+
+// Google Tag Manager is the one allowed outside script. Tests answer it locally so nothing leaves the machine.
+const tagManager = 'https://www.googletagmanager.com/';
+test.beforeEach(async ({ page }) => {
+  await page.route(`${tagManager}**`, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
+});
 import { readFileSync, readdirSync } from 'node:fs';
 
 const guideDir = new URL('../src/content/game-pages/', import.meta.url);
@@ -331,6 +337,6 @@ test('P01: an untouched homepage requests no comparison or card data and nothing
   page.on('request', (r) => requests.push(r.url()));
   await page.goto('/', { waitUntil: 'networkidle' });
   expect(requests.filter((u) => u.includes('/data/'))).toEqual([]);
-  expect(requests.filter((u) => !u.startsWith('http://127.0.0.1:4173'))).toEqual([]);
+  expect(requests.filter((u) => !u.startsWith('http://127.0.0.1:4173') && !u.startsWith(tagManager))).toEqual([]);
   expect(await page.evaluate(() => sessionStorage.length)).toBe(0);
 });

@@ -15,7 +15,7 @@ Mobile-first static brand site (primary viewport 390px). Local prototype; WordPr
 - `src/content/` – page metadata, nav and asset manifest
 
 ## Rules
-- HTML, CSS, vanilla JS. Ask before adding any dependency. No frameworks, no remote scripts, fonts or trackers.
+- HTML, CSS, vanilla JS. Ask before adding any dependency. No frameworks, no remote scripts, fonts or trackers, except Google Tag Manager (owner decision, 2026-11-30): `gtmId` in `src/content/site.json`, set-up in `public/gtm-init.js`, added to normal builds only (not dev or demo), with the CSP opened for Google's domains. The privacy policy names it; update it if the tags in the container change what is collected.
 - Do not invent a logo, app screenshots, ratings, statistics, affiliations or brand claims. Unknown content is marked `class="pending"` with an ID from `docs/CONTENT_INVENTORY.md`.
 - Use only artwork SpinDost owns or has licensed. Reference sites are for layout study; copy no code or art.
 - No download mechanisms, fingerprinting or restriction-bypass features. No external deployment without the owner's instruction.

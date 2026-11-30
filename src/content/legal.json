@@ -5,13 +5,14 @@
       "slug": "privacy-policy",
       "label": "Privacy policy",
       "title": "Privacy Policy | SpinDost",
-      "description": "What information the SpinDost website handles, including session storage for site features, why we use it, who receives it and how to ask for changes.",
+      "description": "What information the SpinDost website handles, including Google Tag Manager and session storage, why we use it, who receives it and how to ask for changes.",
       "intro": "This policy explains how the SpinDost website (spindostofficial.com) handles personal information. SpinDost is a brand of Yono Tech Co. Ltd. It covers this website only. An Android app is in development and will need its own privacy notice.",
       "sections": [
         [
           "What this website collects",
           [
-            "The website does not ask you to create an account, take payments or run advertising or analytics trackers, and it does not set cookies of its own.",
+            "The website does not ask you to create an account or take payments.",
+            "The website uses Google Tag Manager, a Google service that loads the measurement tags we choose. These tags may set cookies and send Google details of your visit, such as the pages you view, your device and browser type and an approximate location based on your IP address. We use this to understand how the website is used. Google handles this information under its own privacy policy, and you can block it with your browser's cookie or tracker settings.",
             "If you use the game comparison or the Dost Discovery tips, your browser keeps the games you picked, the order of the tips or your Lite mode choice in its session storage for that tab only. This is not sent to us and is cleared when you close the tab.",
             "Like most websites, the server that hosts it may record technical details of each visit, such as your IP address, browser type, the page requested and the time, to deliver pages and protect the service."
           ]

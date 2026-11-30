@@ -1,4 +1,10 @@
 import { test, expect } from '@playwright/test';
+
+// Google Tag Manager is the one allowed outside script. Tests answer it locally so nothing leaves the machine.
+const tagManager = 'https://www.googletagmanager.com/';
+test.beforeEach(async ({ page }) => {
+  await page.route(`${tagManager}**`, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
+});
 import { readFileSync, readdirSync } from 'node:fs';
 
 const site = JSON.parse(readFileSync(new URL('../src/content/site.json', import.meta.url), 'utf8'));
@@ -41,7 +47,7 @@ test('pages are index,follow, have one h1, sized images and no external or faile
   const problems = [];
   page.on('console', (m) => m.type() === 'error' && problems.push(m.text()));
   page.on('pageerror', (e) => problems.push(e.message));
-  page.on('request', (r) => !r.url().startsWith('http://127.0.0.1:4173') && problems.push(`external ${r.url()}`));
+  page.on('request', (r) => !r.url().startsWith('http://127.0.0.1:4173') && !r.url().startsWith(tagManager) && problems.push(`external ${r.url()}`));
   page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`));
   for (const path of paths) {
     await page.goto(path, { waitUntil: 'networkidle' });

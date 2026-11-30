@@ -65,11 +65,18 @@ function head(site, page, isBuild) {
       })),
     });
   }
-  const csp = "default-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'";
+  // Google Tag Manager (owner decision, 2026-11-30): normal builds only, never dev or demo review deploys.
+  const gtm = isBuild && !demo && site.gtmId;
+  const g = 'https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com';
+  const csp = gtm
+    ? `default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src-attr 'unsafe-inline'; img-src 'self' data: ${g}; connect-src 'self' ${g}; object-src 'none'; base-uri 'self'; form-action 'self'`
+    : "default-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'";
   return [
     '<meta charset="utf-8">',
     // CSP is added to builds only; the dev server needs inline styles and a websocket.
     isBuild ? `<meta http-equiv="Content-Security-Policy" content="${csp}">` : '',
+    gtm ? '<script src="/gtm-init.js"></script>' : '',
+    gtm ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${esc(site.gtmId)}"></script>` : '',
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}">`,
