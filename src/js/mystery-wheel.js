@@ -330,14 +330,14 @@ if (root && typeof HTMLDialogElement === 'function') {
     if (!document.hidden && is('spinning', 'settling') && (!motion || motion.playState === 'finished')) reveal();
   });
 
-  // The link downloads in the browser's usual way. Repeat clicks are ignored for a few seconds.
+  // The link opens the download page. Repeat clicks are ignored for a few seconds.
   download?.addEventListener('click', (event) => {
     if (download.getAttribute('aria-disabled') === 'true') {
       event.preventDefault();
       return;
     }
     download.setAttribute('aria-disabled', 'true');
-    find('[data-mystery-download-state]').textContent = 'Download requested. Check your browser’s downloads.';
+    find('[data-mystery-download-state]').textContent = 'Opening the SpinDost download page.';
     later(() => download.removeAttribute('aria-disabled'), 4000);
   });
 

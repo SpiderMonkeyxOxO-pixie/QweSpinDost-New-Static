@@ -49,18 +49,24 @@ const slides = () => readContent('banners.json').map((b, i) => `<li class="slide
 </li>`).join('\n');
 
 // Hero wording and app strip from src/content/hero.json. Empty values are left out.
-// The download button has no address and stays disabled.
+// The download button links to `downloadUrl` (https only); empty keeps it disabled.
 function heroContent() {
   const h = readContent('hero.json');
+  if (h.downloadUrl && !/^https:\/\/\S+$/.test(h.downloadUrl)) throw new Error('downloadUrl in src/content/hero.json must be an https address');
+  const inner = `${h.ribbon ? `<span class="download__ribbon" aria-hidden="true">${esc(h.ribbon)}</span>` : ''}
+    <svg class="download__android" aria-hidden="true"><use href="#i-android"/></svg>Download Android App`;
   const facts = [h.rating && `${esc(h.rating)} Rating`, h.downloads && `${esc(h.downloads)} Downloads`].filter(Boolean);
   return `<div class="hero-copy">
   <h1>${h.headline.map((line) => `<span>${esc(line)}</span>`).join(' ')}</h1>
   <p class="hero-copy__lead">${esc(h.description)}</p>
-  <button type="button" class="download" disabled aria-describedby="download-state">
-    ${h.ribbon ? `<span class="download__ribbon" aria-hidden="true">${esc(h.ribbon)}</span>` : ''}
-    <svg class="download__android" aria-hidden="true"><use href="#i-android"/></svg>Download Android App
+  ${h.downloadUrl
+    ? `<a class="download" href="${esc(h.downloadUrl)}" rel="noopener">
+    ${inner}
+  </a>`
+    : `<button type="button" class="download" disabled aria-describedby="download-state">
+    ${inner}
   </button>
-  <span class="visually-hidden" id="download-state">Download is not available yet</span>
+  <span class="visually-hidden" id="download-state">Download is not available yet</span>`}
   ${h.announcement ? `<p class="hero-copy__news"><svg aria-hidden="true"><use href="#i-fire"/></svg>${esc(h.announcement)}</p>` : ''}
   <div class="appstrip">
     <img src="/assets/brand/logo-mark.webp" width="40" height="40" alt="SpinDost logo">

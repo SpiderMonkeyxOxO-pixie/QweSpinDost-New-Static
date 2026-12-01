@@ -238,7 +238,7 @@ test('W02: repeated presses and a hidden tab still give exactly one kept card', 
   expect(turned % 45).toBeCloseTo(22.5, 5);
   await expect(card(page)).toContainText('No prize is awarded by this wheel');
   await expect(card(page)).not.toContainText(/claim|you won|reward|jackpot for you/i);
-  await expect(card(page).getByRole('button', { name: 'Download Android APK' })).toBeDisabled();
+  await expect(card(page).getByRole('link', { name: 'Download Android APK' })).toHaveAttribute('href', JSON.parse(readFileSync(new URL('../src/content/mystery-wheel.json', import.meta.url), 'utf8')).apkUrl);
   await page.keyboard.press('Escape');
   await expect(card(page)).toBeHidden();
   await expect(start(page)).toBeFocused();

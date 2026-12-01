@@ -270,7 +270,7 @@ test('glitter twinkles, stops with the artwork pause button and sits behind no t
   await expect(page.locator('.welcome > div:not(.welcome__art)')).toHaveCSS('z-index', '1');
 });
 
-test('hero shows the headline, an inactive download button and the app strip without overlap', async ({ page }) => {
+test('hero shows the headline, the download link and the app strip without overlap', async ({ page }) => {
   const hero = JSON.parse(readFileSync(new URL('../src/content/hero.json', import.meta.url), 'utf8'));
   const errors = [];
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
@@ -278,8 +278,8 @@ test('hero shows the headline, an inactive download button and the app strip wit
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
     await expect(page.locator('h1')).toHaveText(hero.headline.join(' '));
-    const button = page.getByRole('button', { name: 'Download Android App' });
-    await expect(button).toBeDisabled();
+    const button = page.getByRole('link', { name: 'Download Android App' });
+    await expect(button).toHaveAttribute('href', hero.downloadUrl);
     const box = await button.boundingBox();
     expect(box.height).toBeGreaterThanOrEqual(60);
     // Centred on phones and tablets, and a modest logo in the header.

@@ -26,11 +26,11 @@ const glitter = [
 ];
 const sparkle = ([x, y, size, delay, length]) => `<i style="left:${x}%;top:${y}%;--s:${size}px;--d:${delay}s;--t:${length}s"></i>`;
 
-// Only an .apk file on this site or on an https address is accepted. Anything else stops the build.
+// Only an https address or a page on this site is accepted. Anything else stops the build.
 function apkLink(url) {
   if (!url) return '';
-  if (!/^(https:\/\/|\/(?!\/))[^\s]+\.apk$/.test(url)) {
-    throw new Error('apkUrl in src/content/mystery-wheel.json must be an https or site-relative address ending in .apk');
+  if (!/^(https:\/\/|\/(?!\/))\S+$/.test(url)) {
+    throw new Error('apkUrl in src/content/mystery-wheel.json must be an https or site-relative address');
   }
   return url;
 }
@@ -41,7 +41,7 @@ export function mysteryWheel() {
   const url = apkLink(c.apkUrl);
   const icon = '<svg aria-hidden="true"><use href="#i-android"/></svg>';
   const download = url
-    ? `<a class="button mystery-wheel-popup__download" href="${esc(url)}" download rel="noopener" data-mystery-download>${icon}Download Android APK</a>`
+    ? `<a class="button mystery-wheel-popup__download" href="${esc(url)}" rel="noopener" data-mystery-download>${icon}Download Android APK</a>`
     : `<button type="button" class="button mystery-wheel-popup__download" disabled>${icon}Download Android APK</button>`;
 
   return `<div class="mystery-wheel-spotlights" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
@@ -91,7 +91,7 @@ export function mysteryWheel() {
       <button type="button" class="button discovery-card__next">Discover another tip</button>
       <p class="mystery-wheel-popup__text">Random knowledge cards. No prize is awarded by this wheel.</p>
       ${download}
-      <p class="mystery-wheel-popup__state" data-mystery-download-state role="status">${url ? 'Downloads the SpinDost Android APK file.' : 'Not available yet. The Android app is still in development.'}</p>
+      <p class="mystery-wheel-popup__state" data-mystery-download-state role="status">${url ? 'Opens the SpinDost Android download page.' : 'Not available yet. The Android app is still in development.'}</p>
       <p class="mystery-wheel-popup__small">APK files are for Android devices only and do not install on iPhone or iPad. For adults 18 and over.</p>
     </div>
   </dialog>

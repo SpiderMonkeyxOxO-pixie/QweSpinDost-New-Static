@@ -54,7 +54,7 @@
 .hero-copy h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 1.2rem + 4vw, 2.5rem); font-weight: 700; line-height: 1.25; letter-spacing: 0; }
 .hero-copy h1 span { display: block; }
 .hero-copy__lead { margin-bottom: 1.75rem; color: #a6dfd4; font-size: clamp(1.125rem, 0.8rem + 1.6vw, 1.5rem); line-height: 1.4; }
-.download { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 0.625rem; width: 100%; max-width: 23.75rem; min-height: 3.75rem; padding: 0.5rem 1rem 0.5rem 2.25rem; border: 0; border-radius: 5px; background: linear-gradient(100deg, #009b49 0 22%, #4fbf84 40%, #009b49 60%); box-shadow: 0 6px 16px rgb(0 0 0 / 0.18); color: #fff; font-size: clamp(1.0625rem, 0.8rem + 1.2vw, 1.25rem); font-weight: 700; cursor: pointer; transition: filter 160ms ease-out, transform 160ms ease-out; }
+.download { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 0.625rem; width: 100%; max-width: 23.75rem; min-height: 3.75rem; padding: 0.5rem 1rem 0.5rem 2.25rem; border: 0; border-radius: 5px; background: linear-gradient(100deg, #009b49 0 22%, #4fbf84 40%, #009b49 60%); box-shadow: 0 6px 16px rgb(0 0 0 / 0.18); color: #fff; text-decoration: none; font-size: clamp(1.0625rem, 0.8rem + 1.2vw, 1.25rem); font-weight: 700; cursor: pointer; transition: filter 160ms ease-out, transform 160ms ease-out; }
 .download:hover:not(:disabled) { filter: brightness(1.08); }
 .download:active:not(:disabled) { transform: translateY(1px); filter: brightness(0.94); }
 .download:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }

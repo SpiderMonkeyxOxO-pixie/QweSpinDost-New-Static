@@ -45,7 +45,7 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 - Each card restates one section of a verified guide (`guideId` = `Slug#section-anchor`) and links to it. The owner approved all 12 cards on 2026-11-29 (`status: published`). A new card stays `draft` until the owner checks it: drafts show only in `npm run dev` and `build:demo`, labelled as drafts. Never fabricate a guide link for a card.
 - `learnId` names a Learn article; once that article is published, the card links to it instead of the game section.
 - "Lite mode" switch under the heading: no spin, no lights or glitter; kept in sessionStorage for the tab. Hidden when the device already asks for reduced motion.
-- The card popup still holds the second download button (owner request), disabled while `apkUrl` is empty.
+- The card popup still holds the second download button (owner request), disabled while `apkUrl` is empty. Since 2026-12-01 both download buttons open the owner's download page (`downloadUrl` in `hero.json`, `apkUrl` in `mystery-wheel.json`; https only).
 
 ## Learn articles
 - `src/content/learn.json` → `/learn/` and `/learn/<slug>/` (`scripts/learn.mjs`). Twelve short explainers (what RTP means, why figures differ, ...). Every fact must come from a verified guide: `examples` are guide sections, `sources` are guide sources (`Slug:position`); the build stops if one does not resolve.
@@ -82,7 +82,7 @@ Inner pages use a plain green `.page-hero`. Previous design is kept in `D:\Spind
 - No studio list or logo wall in the footer (owner removed it). Never show regulator or certification badges without proof the owner holds them.
 - Social bar icons: `public/assets/social/*.webp`; add each https link in `src/content/social.json` (empty = icon not clickable).
 - Homepage New Games carousel: `src/content/new-games.json` + `public/assets/new-games/<image>.webp` (600x880). Set `url` to a page path to make a card clickable.
-- Hero: artwork in `src/content/banners.json` (`Aa-static/Hero-img/<image>-desk.png`, `<image>-mobile.png`, then `python scripts/build-banners.py`); wording and app strip in `src/content/hero.json`. The download button stays disabled with no URL. No winning, bonus or unverified rating/download-count claims.
+- Hero: artwork in `src/content/banners.json` (`Aa-static/Hero-img/<image>-desk.png`, `<image>-mobile.png`, then `python scripts/build-banners.py`); wording and app strip in `src/content/hero.json`. The download button links to `downloadUrl` and stays disabled when it is empty. No winning, bonus or unverified rating/download-count claims.
 - Main logo is `src/assets-source/logo/app-icon.png` (owner decision); `python scripts/build-logo.py` writes header mark, favicons, share image.
 - The blog is labelled "Blogs" (not "News"). All text buttons: #009b49, white text, gold border, drawn as raised keys (shading, darker bottom edge, lift on hover, press on tap; an arrow on buttons that open another page), except the hero download button (no border).
 - Unidentified games show no label on cards and sit under "More games"; never label them confirmed without a source.
