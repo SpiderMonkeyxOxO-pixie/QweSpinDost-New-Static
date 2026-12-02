@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, renameSync, mkdirSync, rmSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, dirname, join, relative } from 'node:path';
 import { defineConfig } from 'vite';
-import { heroPreload, renderBlocks } from './scripts/home.mjs';
+import { heroPreload, holdLazyImages, renderBlocks } from './scripts/home.mjs';
 import { renderAbout, aboutSchema, faqSchema, contactSchema } from './scripts/about.mjs';
 import { legalEntries, writeLegalShells, renderLegal } from './scripts/legal.mjs';
 import { postEntries, writePostShells, postData, blogData, renderPosts, readPosts } from './scripts/posts.mjs';
@@ -78,9 +78,8 @@ function head(site, page, isBuild) {
     isBuild ? `<meta http-equiv="Content-Security-Policy" content="${csp}">` : '',
     // The first hero slide is the homepage's largest paint; start it before the stylesheets and scripts.
     page.path === '/' ? heroPreload() : '',
-    // Both load without blocking the first paint; nothing on the page calls gtag(), so their order does not matter.
-    gtm ? '<script async src="/gtm-init.js"></script>' : '',
-    gtm ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${esc(site.gtmId)}"></script>` : '',
+    // gtm-init.js sets up the data layer and starts GTM once the hero has painted (see that file).
+    gtm ? `<script async src="/gtm-init.js" data-gtm-id="${esc(site.gtmId)}"></script>` : '',
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}">`,
     `<meta name="robots" content="${indexable ? 'index,follow' : 'noindex,nofollow'}">`,
@@ -193,9 +192,10 @@ function spindost() {
         const page = site.pages[key];
         if (!page) throw new Error(`No entry for ${key} in src/content/site.json`);
         html = renderLearn(renderLegal(html.replace('<!-- about -->', () => renderAbout()), page), page);
-        return renderPosts(renderBlocks(include(page.game ? html.replace('<!-- game-page -->', () => renderGamePage(page.game)) : html)), page)
-          
-          
+        html = renderPosts(renderBlocks(include(page.game ? html.replace('<!-- game-page -->', () => renderGamePage(page.game)) : html)), page);
+        // Homepage: lazy images wait until the hero has been painted (see holdLazyImages in scripts/home.mjs).
+        if (page.path === '/') html = holdLazyImages(html);
+        return html
           .replaceAll('<!-- head -->', head(site, page, isBuild))
           .replaceAll('<!-- nav-links -->', navLinks(site, page))
           .replaceAll('<!-- breadcrumb -->', breadcrumb(page))

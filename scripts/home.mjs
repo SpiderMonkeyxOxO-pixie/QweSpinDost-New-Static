@@ -42,7 +42,7 @@ const readContent = (file) => JSON.parse(readFileSync(new URL(`../src/content/${
 
 // Banner artwork from src/content/banners.json: wide art on desktop, tall art on phones.
 // Phones show a square cut from the top of the tall art; scripts/build-banners.py writes it at these widths.
-const MOBILE_WIDTHS = [480, 720, 1080];
+const MOBILE_WIDTHS = [480, 828, 1080];
 const MOBILE_SIZES = '100vw'; // below 900px the art fills the screen width
 const publicFile = (path) => existsSync(new URL(`../public${path}`, import.meta.url));
 const variants = (image, ext) => {
@@ -82,6 +82,13 @@ export const heroPreload = () => {
     : `<link rel="preload" as="image" href="${m.src}"${m.srcset ? ` imagesrcset="${m.srcset}" imagesizes="${MOBILE_SIZES}"` : ''} media="(max-width: 899px)" fetchpriority="high">`;
   return [phone, `<link rel="preload" as="image" href="/assets/banners/${image}-desktop.webp" media="(min-width: 900px)" fetchpriority="high">`].join('\n    ');
 };
+
+// Homepage only: every loading="lazy" image (and the <source> elements of its <picture>) gets its address in
+// data-src / data-srcset instead. Chrome starts lazy images that are within a screen or two of view at once, so
+// they shared bandwidth with the hero; src/js/main.js sets the addresses once the hero has been painted.
+export const holdLazyImages = (html) => html
+  .replace(/<picture>[\s\S]*?<\/picture>/g, (pic) => (/loading="lazy"/.test(pic) ? pic.replace(/(<source\b[^>]*?) srcset="/g, '$1 data-srcset="') : pic))
+  .replace(/<img\b[^>]*\bloading="lazy"[^>]*>/g, (img) => img.replace(/ src="/, ' data-src="').replace(/ srcset="/, ' data-srcset="'));
 
 // Hero wording and app strip from src/content/hero.json. Empty values are left out.
 // The download button links to `downloadUrl` (https only); empty keeps it disabled.

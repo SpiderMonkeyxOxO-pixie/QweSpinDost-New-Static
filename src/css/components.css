@@ -840,3 +840,5 @@ a.button.button:hover::after, .card a:hover .card__action::after { translate: 0.
 
 /* The wheel background waits for the hero image too (src/js/main.js adds .decor-ready). */
 :root:not(.decor-ready) .rtp__other { background-image: none; }
+/* Held-back images (data-src) have no address yet; keep their alt text from flashing up meanwhile. */
+img[data-src]:not([src]) { visibility: hidden; }

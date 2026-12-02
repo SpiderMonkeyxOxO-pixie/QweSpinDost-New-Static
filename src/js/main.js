@@ -40,14 +40,20 @@ if (status) {
   }
 }
 
-// Decorative artwork (welcome illustrations, the New Games light, the wheel background) waits until the hero
-// image, the homepage's largest paint, has loaded, so on a slow connection it does not share bandwidth with it.
-// The addresses sit in data-src / data-srcset / data-art; CSS hides the wheel background until .decor-ready.
-// Without script these decorations are not shown; they carry no content.
+// Homepage images below the hero (lazy images, the welcome art, the New Games light, the wheel background) wait
+// until the hero, the homepage's largest paint, is on screen, so they do not share bandwidth with it. Their
+// addresses sit in data-src / data-srcset / data-art (scripts/home.mjs holdLazyImages); CSS hides the wheel
+// background until .decor-ready. Without script these images are not shown.
 const releaseDecor = () => {
   const root = document.documentElement;
   if (root.classList.contains('decor-ready')) return;
   root.classList.add('decor-ready');
+  document.dispatchEvent(new Event('spindost:painted')); // public/gtm-init.js starts Tag Manager on this
+  // <source> first, so each <picture> picks its file once.
+  document.querySelectorAll('source[data-srcset]').forEach((source) => {
+    source.srcset = source.dataset.srcset;
+    source.removeAttribute('data-srcset');
+  });
   document.querySelectorAll('img[data-src]').forEach((img) => {
     if (img.dataset.srcset) img.srcset = img.dataset.srcset;
     img.src = img.dataset.src;
@@ -59,13 +65,29 @@ const releaseDecor = () => {
     el.classList.add('has-art');
   });
 };
+// Released once the hero has been painted, not merely downloaded: on a fast connection the image arrives well
+// before the first paint, and anything requested before that paint competes with it.
 const heroImage = document.querySelector('.slide__image');
-if (heroImage && !heroImage.complete) {
-  heroImage.addEventListener('load', () => requestAnimationFrame(releaseDecor), { once: true });
+if (!heroImage) {
+  releaseDecor();
+} else {
+  const release = () => setTimeout(releaseDecor, 0);
+  if (PerformanceObserver.supportedEntryTypes?.includes('largest-contentful-paint')) {
+    new PerformanceObserver((list, observer) => {
+      if (list.getEntries().some((entry) => entry.element === heroImage)) {
+        observer.disconnect();
+        release();
+      }
+    }).observe({ type: 'largest-contentful-paint', buffered: true });
+  } else if (heroImage.complete) {
+    requestAnimationFrame(release); // browsers without the paint timing API: after the next frame
+  } else {
+    heroImage.addEventListener('load', () => requestAnimationFrame(release), { once: true });
+  }
   heroImage.addEventListener('error', releaseDecor, { once: true });
   addEventListener('scroll', releaseDecor, { once: true, passive: true }); // never hold back what the visitor scrolls to
-} else {
-  releaseDecor();
+  // Safety net, in case the hero is not the largest paint (an unusual screen) or never reports one.
+  addEventListener('load', () => setTimeout(releaseDecor, 2500), { once: true });
 }
 
 // Banner slides: native sideways scrolling, with arrows and a slow auto-advance on top.
@@ -201,7 +223,10 @@ if (posters) {
   });
   track.addEventListener('scroll', update, { passive: true });
   addEventListener('resize', update);
-  update();
+  // Measuring now would force a layout of the whole page before its first paint; the carousel starts at the
+  // beginning, so "previous" is off until the first measurement, taken after the page has painted.
+  previous.disabled = true;
+  requestAnimationFrame(() => setTimeout(update, 0));
 
   // Moves on by one card every three seconds and returns to the start after the last one.
   const section = posters.closest('.newest');

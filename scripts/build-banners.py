@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 root = Path(__file__).resolve().parent.parent
 out = root / 'public/assets/banners'
-MOBILE_WIDTHS = (480, 720, 1080)  # keep in step with scripts/home.mjs
+MOBILE_WIDTHS = (480, 828, 1080)  # keep in step with scripts/home.mjs
 shades = [(4, 99, 83), (4, 56, 42), (7, 82, 64), (3, 70, 58), (6, 60, 52)]
 
 def font(size):
