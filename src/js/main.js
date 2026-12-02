@@ -40,6 +40,34 @@ if (status) {
   }
 }
 
+// Decorative artwork (welcome illustrations, the New Games light, the wheel background) waits until the hero
+// image, the homepage's largest paint, has loaded, so on a slow connection it does not share bandwidth with it.
+// The addresses sit in data-src / data-srcset / data-art; CSS hides the wheel background until .decor-ready.
+// Without script these decorations are not shown; they carry no content.
+const releaseDecor = () => {
+  const root = document.documentElement;
+  if (root.classList.contains('decor-ready')) return;
+  root.classList.add('decor-ready');
+  document.querySelectorAll('img[data-src]').forEach((img) => {
+    if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+    img.src = img.dataset.src;
+    img.removeAttribute('data-src');
+    img.removeAttribute('data-srcset');
+  });
+  document.querySelectorAll('[data-art]').forEach((el) => {
+    el.style.setProperty('--art', `url("${el.dataset.art}")`);
+    el.classList.add('has-art');
+  });
+};
+const heroImage = document.querySelector('.slide__image');
+if (heroImage && !heroImage.complete) {
+  heroImage.addEventListener('load', () => requestAnimationFrame(releaseDecor), { once: true });
+  heroImage.addEventListener('error', releaseDecor, { once: true });
+  addEventListener('scroll', releaseDecor, { once: true, passive: true }); // never hold back what the visitor scrolls to
+} else {
+  releaseDecor();
+}
+
 // Banner slides: native sideways scrolling, with arrows and a slow auto-advance on top.
 const banner = document.querySelector('.banner');
 if (banner) {

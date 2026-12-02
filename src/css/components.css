@@ -109,6 +109,8 @@
 .welcome__art { position: relative; width: min(100%, 26rem); margin-inline: auto; padding-block: 0.5rem; }
 .welcome__art img { filter: drop-shadow(0 18px 16px rgb(4 56 42 / 0.25)); }
 .welcome__hero { position: relative; z-index: 1; width: 72%; margin-inline: auto; }
+/* Its address is set by script after the hero loads (src/js/main.js); the ratio keeps its space meanwhile. */
+.welcome__hero { aspect-ratio: 720 / 1070; }
 .welcome__float { position: absolute; height: auto; }
 .welcome__float--1 { z-index: 2; width: 21%; left: 4%; bottom: 14%; }
 .welcome__float--2 { z-index: 0; width: 22%; right: 3%; top: 12%; }
@@ -445,6 +447,8 @@ body { padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
 .poster { position: relative; isolation: isolate; padding: 8px; }
 .poster img { position: relative; }
 .poster__light { position: absolute; inset: 8px; z-index: -1; pointer-events: none; }
+/* No mask until script sets --art (after the hero loads): without it the light would fill the whole card. */
+.poster:not(.has-art) .poster__light { display: none; }
 .poster__light::before { content: ""; position: absolute; inset: 0; scale: 1.012; background: conic-gradient(from var(--angle), #ffd54a, #a63cff, #ffd54a 50%, #a63cff 75%, #ffd54a); -webkit-mask: var(--art) center / contain no-repeat; mask: var(--art) center / contain no-repeat; animation: light-run 3.5s linear infinite paused; }
 .poster__light--glow { filter: blur(4px); opacity: 0.7; }
 .poster__light--glow::before { scale: 1.022; }
@@ -833,3 +837,6 @@ a.button.button:hover::after, .card a:hover .card__action::after { translate: 0.
 .post-links, .post-sources ul { display: grid; gap: 0.25rem; margin-bottom: 1.5rem; padding-left: 1.25rem; }
 .post-links a, .post-sources a { display: inline-block; padding-block: 0.5625rem; font-weight: 700; color: var(--green); }
 .post-byline { color: var(--ink-soft); font-size: var(--step-small); }
+
+/* The wheel background waits for the hero image too (src/js/main.js adds .decor-ready). */
+:root:not(.decor-ready) .rtp__other { background-image: none; }

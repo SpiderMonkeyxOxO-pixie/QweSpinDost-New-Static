@@ -177,7 +177,7 @@ function posters() {
     const art = `<img src="${hasSmall ? small : full}"${hasSmall ? ` srcset="${small} 300w, ${full} 600w" sizes="(min-width: 1024px) 250px, (min-width: 600px) 200px, 140px"` : ''} width="600" height="880" alt="${esc(g.name)}" loading="lazy" decoding="async">`;
     // Two layers cut to the card's own outline carry the travelling gold and purple light.
     const light = '<span class="poster__light poster__light--glow" aria-hidden="true"></span><span class="poster__light" aria-hidden="true"></span>';
-    return `<li class="poster" style="--art:url('${hasSmall ? small : full}')">${light}${/^\/[A-Za-z0-9-]+\/?$/.test(g.url) ? `<a href="${esc(g.url)}">${art}</a>` : art}</li>`;
+    return `<li class="poster" data-art="${hasSmall ? small : full}">${light}${/^\/[A-Za-z0-9-]+\/?$/.test(g.url) ? `<a href="${esc(g.url)}">${art}</a>` : art}</li>`;
   }).join('');
 }
 
