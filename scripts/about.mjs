@@ -28,7 +28,7 @@ export function renderAbout() {
 export function aboutSchema(origin) {
   const a = read('about.json');
   const url = `${origin}/about/`;
-  const profiles = read('social.json').map((s) => s.url).filter((u) => /^https:\/\/(x\.com|[a-z]+\.pinterest\.com)\//.test(u));
+  const profiles = read('social.json').map((s) => s.url).filter((u) => /^https:\/\/(x\.com|www\.instagram\.com|[a-z]+\.pinterest\.com)\//.test(u));
   return {
     page: { '@type': 'AboutPage', dateModified: a.updated, about: { '@id': `${origin}/#organization` }, mainEntity: { '@id': `${origin}/#organization` } },
     graph: [
