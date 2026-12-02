@@ -135,7 +135,7 @@
 /* Category tiles */
 .categories { list-style: none; display: grid; gap: 1rem; }
 .category { display: grid; justify-items: center; gap: 0.25rem; padding: 1.5rem 1rem; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; text-align: center; }
-.category__art { display: flex; justify-content: center; margin-bottom: 0.75rem; }
+.category__art { display: flex; align-items: center; justify-content: center; margin-bottom: 0.75rem; } /* center: stretching made the smaller side thumbnails tall and squashed */
 .category__art img { width: 5rem; margin-inline: -0.5rem; filter: drop-shadow(0 8px 8px rgb(0 0 0 / 0.25)); }
 .category__art img:nth-child(2) { width: 6.25rem; position: relative; z-index: 1; }
 .category__name { font-weight: 700; font-size: 1.25rem; }
