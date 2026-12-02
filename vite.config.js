@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, renameSync, mkdirSync, rmSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, dirname, join, relative } from 'node:path';
 import { defineConfig } from 'vite';
-import { renderBlocks } from './scripts/home.mjs';
+import { heroPreload, renderBlocks } from './scripts/home.mjs';
 import { renderAbout, aboutSchema, faqSchema, contactSchema } from './scripts/about.mjs';
 import { legalEntries, writeLegalShells, renderLegal } from './scripts/legal.mjs';
 import { postEntries, writePostShells, postData, blogData, renderPosts, readPosts } from './scripts/posts.mjs';
@@ -73,11 +73,14 @@ function head(site, page, isBuild) {
     : "default-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'";
   return [
     '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
     // CSP is added to builds only; the dev server needs inline styles and a websocket.
     isBuild ? `<meta http-equiv="Content-Security-Policy" content="${csp}">` : '',
-    gtm ? '<script src="/gtm-init.js"></script>' : '',
+    // The first hero slide is the homepage's largest paint; start it before the stylesheets and scripts.
+    page.path === '/' ? heroPreload() : '',
+    // Both load without blocking the first paint; nothing on the page calls gtag(), so their order does not matter.
+    gtm ? '<script async src="/gtm-init.js"></script>' : '',
     gtm ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${esc(site.gtmId)}"></script>` : '',
-    '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}">`,
     `<meta name="robots" content="${indexable ? 'index,follow' : 'noindex,nofollow'}">`,

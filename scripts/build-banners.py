@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 root = Path(__file__).resolve().parent.parent
 out = root / 'public/assets/banners'
+MOBILE_WIDTHS = (480, 720, 1080)  # keep in step with scripts/home.mjs
 shades = [(4, 99, 83), (4, 56, 42), (7, 82, 64), (3, 70, 58), (6, 60, 52)]
 
 def font(size):
@@ -36,4 +37,13 @@ for n, banner in enumerate(json.loads((root / 'src/content/banners.json').read_t
         else:
             img = placeholder(size, art, shades[n % len(shades)], banner['image'].replace('-', ' ').title())
         img.save(out / f'{stem}.webp', quality=82, method=6)
+        if kind == 'mobile':
+            # Phones show the art as a square cut from the top (.slide__image: aspect-ratio 1,
+            # object-position top), so the srcset variants are that square at three widths.
+            square = img.crop((0, 0, size[0], size[0]))
+            for w in MOBILE_WIDTHS:
+                small = square.resize((w, w), Image.LANCZOS)
+                small.save(out / f'{stem}-{w}.webp', quality=80, method=6)
+                # AVIF is about half the size at the same look; it is the phone hero, the homepage LCP image.
+                small.save(out / f'{stem}-{w}.avif', quality=50)
         print(stem, 'supplied' if supplied.exists() else 'placeholder')

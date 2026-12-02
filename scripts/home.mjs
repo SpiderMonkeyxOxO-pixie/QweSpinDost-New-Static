@@ -1,5 +1,5 @@
 // Homepage and game-catalogue blocks, built from the game guide content so every number and name is real.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { readGamePages } from './game-pages.mjs';
 import { renderFaqs } from './about.mjs';
 import { mysteryWheel } from './mystery-wheel.mjs';
@@ -41,12 +41,47 @@ const card = (g) => `<li class="card">
 const readContent = (file) => JSON.parse(readFileSync(new URL(`../src/content/${file}`, import.meta.url), 'utf8'));
 
 // Banner artwork from src/content/banners.json: wide art on desktop, tall art on phones.
-const slides = () => readContent('banners.json').map((b, i) => `<li class="slide">
+// Phones show a square cut from the top of the tall art; scripts/build-banners.py writes it at these widths.
+const MOBILE_WIDTHS = [480, 720, 1080];
+const MOBILE_SIZES = '100vw'; // below 900px the art fills the screen width
+const publicFile = (path) => existsSync(new URL(`../public${path}`, import.meta.url));
+const variants = (image, ext) => {
+  const files = MOBILE_WIDTHS.map((w) => [w, `/assets/banners/${image}-mobile-${w}.${ext}`]);
+  return files.every(([, path]) => publicFile(path)) ? files : null;
+};
+const srcset = (files) => files.map(([w, path]) => `${path} ${w}w`).join(', ');
+// AVIF first (about half the bytes), WebP for browsers without it, the original tall WebP if no variants exist.
+const mobileArt = (image) => {
+  const webp = variants(image, 'webp');
+  const avif = variants(image, 'avif');
+  return webp
+    ? { src: webp[1][1], srcset: srcset(webp), avif: avif && srcset(avif), avifSrc: avif?.[1][1], width: 1080, height: 1080 }
+    : { src: `/assets/banners/${image}-mobile.webp`, srcset: '', avif: null, width: 1080, height: 1350 };
+};
+const slides = () => readContent('banners.json').map((b, i) => {
+  const m = mobileArt(esc(b.image));
+  return `<li class="slide">
   <picture>
     <source media="(min-width: 900px)" srcset="/assets/banners/${esc(b.image)}-desktop.webp" width="1920" height="640">
-    <img class="slide__image" src="/assets/banners/${esc(b.image)}-mobile.webp" width="1080" height="1350" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>
+    ${m.avif ? `<source type="image/avif" srcset="${m.avif}" sizes="${MOBILE_SIZES}" width="${m.width}" height="${m.height}">
+    ` : ''}<img class="slide__image" src="${m.src}"${m.srcset ? ` srcset="${m.srcset}" sizes="${MOBILE_SIZES}"` : ''} width="${m.width}" height="${m.height}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>
   </picture>
-</li>`).join('\n');
+</li>`;
+}).join('\n');
+
+// Preload for the first hero slide (the homepage LCP image), so it starts downloading before the CSS and
+// scripts are parsed. The media queries and type match the <picture> above, so a device fetches one file only.
+// It must come after <meta name="viewport">, or phones evaluate the media queries at a 980px default width.
+export const heroPreload = () => {
+  const first = readContent('banners.json')[0];
+  if (!first) return '';
+  const image = esc(first.image);
+  const m = mobileArt(image);
+  const phone = m.avif
+    ? `<link rel="preload" as="image" type="image/avif" href="${m.avifSrc}" imagesrcset="${m.avif}" imagesizes="${MOBILE_SIZES}" media="(max-width: 899px)" fetchpriority="high">`
+    : `<link rel="preload" as="image" href="${m.src}"${m.srcset ? ` imagesrcset="${m.srcset}" imagesizes="${MOBILE_SIZES}"` : ''} media="(max-width: 899px)" fetchpriority="high">`;
+  return [phone, `<link rel="preload" as="image" href="/assets/banners/${image}-desktop.webp" media="(min-width: 900px)" fetchpriority="high">`].join('\n    ');
+};
 
 // Hero wording and app strip from src/content/hero.json. Empty values are left out.
 // The download button links to `downloadUrl` (https only); empty keeps it disabled.
@@ -134,10 +169,15 @@ function social() {
 // New games carousel from src/content/new-games.json. A card links only when it has a page to open.
 function posters() {
   return JSON.parse(readFileSync(new URL('../src/content/new-games.json', import.meta.url), 'utf8')).map((g) => {
-    const art = `<img src="/assets/new-games/${esc(g.image)}.webp" width="600" height="880" alt="${esc(g.name)}" loading="lazy" decoding="async">`;
+    // A 300px copy (scripts/build-responsive.py) serves phones and is also the card-outline mask, which the
+    // browser fetches straight away whatever loading="lazy" says, so it must stay small.
+    const full = `/assets/new-games/${esc(g.image)}.webp`;
+    const small = `/assets/new-games/${esc(g.image)}-300.webp`;
+    const hasSmall = publicFile(small);
+    const art = `<img src="${hasSmall ? small : full}"${hasSmall ? ` srcset="${small} 300w, ${full} 600w" sizes="(min-width: 1024px) 250px, (min-width: 600px) 200px, 140px"` : ''} width="600" height="880" alt="${esc(g.name)}" loading="lazy" decoding="async">`;
     // Two layers cut to the card's own outline carry the travelling gold and purple light.
     const light = '<span class="poster__light poster__light--glow" aria-hidden="true"></span><span class="poster__light" aria-hidden="true"></span>';
-    return `<li class="poster" style="--art:url('/assets/new-games/${esc(g.image)}.webp')">${light}${/^\/[A-Za-z0-9-]+\/?$/.test(g.url) ? `<a href="${esc(g.url)}">${art}</a>` : art}</li>`;
+    return `<li class="poster" style="--art:url('${hasSmall ? small : full}')">${light}${/^\/[A-Za-z0-9-]+\/?$/.test(g.url) ? `<a href="${esc(g.url)}">${art}</a>` : art}</li>`;
   }).join('');
 }
 
