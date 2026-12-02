@@ -154,7 +154,7 @@ test('inquiry form requires an email and question, then offers the message to an
   const form = page.locator('[data-inquiry]');
   await form.getByRole('button', { name: 'Submit' }).click();
   expect(await form.evaluate((el) => el.checkValidity())).toBe(false);
-  await expect(page.locator('a[href="https://t.me/SpindostOfficialAgent"]')).toBeVisible();
+  await expect(page.locator('a[href="https://t.me/spindostpromoagent"]')).toBeVisible();
   await expect(page.locator('a[href="mailto:SpindostOfficialAgent@gmail.com"]')).toBeVisible();
   await form.getByLabel('Email (required)').fill('visitor@example.com');
   await form.getByLabel('Your question (required)').fill('Hello');

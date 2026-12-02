@@ -2,7 +2,7 @@
 from pathlib import Path
 import cv2
 
-link = 'https://t.me/SpindostOfficialAgent'
+link = 'https://t.me/spindostpromoagent'
 out = Path(__file__).resolve().parent.parent / 'public/assets/social/telegram-agent-qr.png'
 code = cv2.QRCodeEncoder_create().encode(link)
 code = code if code.ndim == 2 else cv2.cvtColor(code, cv2.COLOR_BGR2GRAY)
